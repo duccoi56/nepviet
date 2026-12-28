@@ -1044,7 +1044,7 @@
       background: var(--ios-fill-secondary);
     }
   
-    /* Đợt 13 (v6.4.0): So sánh 3 miền song song & Dòng thời gian Lịch sử */
+    /* Đợt 13 (v6.4.1): So sánh 3 miền song song & Dòng thời gian Lịch sử */
     .region-compare-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1097,7 +1097,7 @@
     }
 
   
-    /* Đợt 14 (v6.4.0): Chế độ Đọc tập trung (Zen Mode) & Share Card */
+    /* Đợt 14 (v6.4.1): Chế độ Đọc tập trung (Zen Mode) & Share Card */
     body[data-zen="true"] .sidebar-pane,
     body[data-zen="true"] .mobile-tabbar,
     body[data-zen="true"] #mobile-tabbar {
@@ -1154,7 +1154,7 @@
     }
 
   
-    /* Đợt 15 (v6.4.0): Văn khấn tùy biến, Xuất .ics & Podcast Mode */
+    /* Đợt 15 (v6.4.1): Văn khấn tùy biến, Xuất .ics & Podcast Mode */
     .prayer-personalizer-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1199,7 +1199,7 @@
     }
 
   
-    /* Đợt 16 (v6.4.0): Thẻ ghi nhớ 3D Flashcard & Thử thách hằng ngày */
+    /* Đợt 16 (v6.4.1): Thẻ ghi nhớ 3D Flashcard & Thử thách hằng ngày */
     .fc-scene {
       perspective: 1000px;
       width: 100%;
@@ -1399,16 +1399,18 @@
         <div class="flex items-center gap-2.5 w-full pt-1" style="border-top: 0.5px solid var(--ios-separator);">
           <input id="tts-seek-slider" type="range" min="0" max="0" value="0" class="flex-1 h-1.5 accent-[#9E2A2B] cursor-pointer" aria-label="Tua đoạn đọc" />
           <span id="tts-chunk-badge" class="text-[11px] font-semibold tabular-nums shrink-0" style="color: var(--ios-secondary);">0/0</span>
-          <select id="tts-voice-quick" class="text-[11px] px-2 py-0.5 rounded-lg border-0 max-w-[138px]" style="background: var(--ios-fill); color: var(--ios-label);" aria-label="Chọn nhanh giọng đọc">
+          <select id="tts-voice-quick" class="text-[11px] px-2 py-0.5 rounded-lg border-0 max-w-[148px]" style="background: var(--ios-fill); color: var(--ios-label);" aria-label="Chọn nhanh giọng đọc">
+            <option value="vi-VN-Chirp3-HD-Achernar">Nữ HD (Chirp 3)</option>
+            <option value="vi-VN-Chirp3-HD-Achird">Nam HD (Chirp 3)</option>
+            <option value="vi-VN-Neural2-A">Google Neural2 (Nữ)</option>
+            <option value="vi-VN-Neural2-D">Google Neural2 (Nam)</option>
+            <option value="vi-VN-Wavenet-A">WaveNet (Nữ · 4M)</option>
+            <option value="vi-VN-Wavenet-B">WaveNet (Nam · 4M)</option>
             <option value="duyen-ha-my">Duyên Hà My (Bắc)</option>
             <option value="Ngọc Lan">Ngọc Lan (Bắc)</option>
             <option value="Mai Anh">Mai Anh (Trung)</option>
             <option value="Hải Đăng">Hải Đăng (Nam)</option>
             <option value="Phạm Tuyên">Phạm Tuyên (Nam)</option>
-                      <option value="vi-VN-HoaiMyNeural">Hoài My (Azure)</option>
-            <option value="vi-VN-NamMinhNeural">Nam Minh (Azure)</option>
-            <option value="vi-VN-Neural2-A">Google Neural2 (Nữ)</option>
-            <option value="vi-VN-Neural2-D">Google Neural2 (Nam)</option>
           </select>
           <button id="btn-tts-autoplay" type="button" class="tts-podcast-pill" aria-pressed="false" title="Tự động đọc bài tiếp theo kiểu Podcast"><i data-lucide="list-music" class="w-3 h-3"></i><span>Podcast</span></button>
           <button id="btn-tts-sleep" type="button" class="tts-podcast-pill" title="Hẹn giờ tự động tắt đọc (15/30/60 phút)"><i data-lucide="moon" class="w-3 h-3"></i><span id="tts-sleep-badge">Hẹn giờ</span></button>
@@ -1542,15 +1544,17 @@
               <div class="flex items-center justify-between gap-3">
                 <label for="vieneu-voice-select" class="text-[14px] font-medium shrink-0">Giọng đọc mẫu</label>
                 <select id="vieneu-voice-select" class="flex-1 max-w-[210px] px-2.5 py-2 rounded-lg text-[13.5px] outline-none" style="background: var(--ios-fill); color: var(--ios-label);">
-                  <option value="duyen-ha-my">Duyên Hà My (Bắc · Mặc định)</option>
-                  <option value="Ngọc Lan">Ngọc Lan (Miền Bắc)</option>
-                  <option value="Hải Đăng">Hải Đăng (Miền Nam)</option>
-                  <option value="Mai Anh">Mai Anh (Miền Trung)</option>
-                  <option value="Phạm Tuyên">Phạm Tuyên (Miền Nam)</option>
-                  <option value="vi-VN-HoaiMyNeural">Hoài My (Azure Neural · Nữ Bắc)</option>
-                  <option value="vi-VN-NamMinhNeural">Nam Minh (Azure Neural · Nam Bắc)</option>
+                  <option value="vi-VN-Chirp3-HD-Achernar">Nữ Việt HD (Google Chirp 3 · Tự nhiên nhất)</option>
+                  <option value="vi-VN-Chirp3-HD-Achird">Nam Việt HD (Google Chirp 3 · Trầm ấm)</option>
                   <option value="vi-VN-Neural2-A">Google Neural2-A (Nữ Việt)</option>
                   <option value="vi-VN-Neural2-D">Google Neural2-D (Nam Việt)</option>
+                  <option value="vi-VN-Wavenet-A">Google WaveNet-A (Nữ · 4M miễn phí)</option>
+                  <option value="vi-VN-Wavenet-B">Google WaveNet-B (Nam · 4M miễn phí)</option>
+                  <option value="duyen-ha-my">Duyên Hà My (VieNeu · Bắc)</option>
+                  <option value="Ngọc Lan">Ngọc Lan (VieNeu · Bắc)</option>
+                  <option value="Mai Anh">Mai Anh (VieNeu · Trung)</option>
+                  <option value="Hải Đăng">Hải Đăng (VieNeu · Nam)</option>
+                  <option value="Phạm Tuyên">Phạm Tuyên (VieNeu · Nam)</option>
                 </select>
               </div>
 
@@ -1558,9 +1562,10 @@
               <div class="flex items-center justify-between gap-3">
                 <label for="tts-provider-select" class="text-[14px] font-medium shrink-0">Nguồn giọng AI</label>
                 <select id="tts-provider-select" class="flex-1 max-w-[210px] px-2.5 py-2 rounded-lg text-[13px] outline-none" style="background: var(--ios-fill); color: var(--ios-label);">
-                  <option value="auto">Tự động (VieNeu → Azure → Google)</option>
-                  <option value="azure">Ưu tiên Azure Neural</option>
+                  <option value="auto">Tự động (Chirp 3 HD → Neural2 → WaveNet)</option>
+                  <option value="google-chirp3">Ưu tiên Google Chirp 3: HD</option>
                   <option value="google">Ưu tiên Google Neural2</option>
+                  <option value="google-wavenet">Ưu tiên Google WaveNet (4M free)</option>
                   <option value="vieneu">Ưu tiên VieNeu (3 miền)</option>
                 </select>
               </div>
@@ -1677,13 +1682,13 @@
   <!-- Gói 3: Interactive Quiz Sheet -->
   
   
-  <!-- Đợt 14 (v6.4.0): Nút thoát Chế độ Đọc tập trung (Zen) -->
+  <!-- Đợt 14 (v6.4.1): Nút thoát Chế độ Đọc tập trung (Zen) -->
   <button id="zen-exit-pill" type="button" aria-label="Thoát chế độ đọc tập trung">
     <i data-lucide="minimize-2" class="w-3.5 h-3.5"></i>
     <span>Thoát đọc tập trung</span>
   </button>
 
-  <!-- Đợt 14 (v6.4.0): Tạo & Chia sẻ Thẻ Trích dẫn / Ca dao thành ảnh PNG -->
+  <!-- Đợt 14 (v6.4.1): Tạo & Chia sẻ Thẻ Trích dẫn / Ca dao thành ảnh PNG -->
   <div id="sharecard-backdrop" class="ios-sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="sharecard-sheet-title">
     <div class="ios-sheet" style="max-width: 520px;">
       <div class="ios-nav px-4 py-3 flex items-center justify-between shrink-0">
@@ -1724,7 +1729,7 @@
     </div>
   </div>
 
-  <!-- Đợt 13 (v6.4.0): Dòng thời gian Lịch sử Văn hóa tương tác -->
+  <!-- Đợt 13 (v6.4.1): Dòng thời gian Lịch sử Văn hóa tương tác -->
   <div id="timeline-backdrop" class="ios-sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="timeline-sheet-title">
     <div class="ios-sheet" style="max-width: 560px;">
       <div class="ios-nav px-4 py-3 flex items-center justify-between shrink-0">
@@ -3950,7 +3955,7 @@
       selectedMapHeritage: 'all',
       zenMode: false,
       ttsAutoPlay: false,
-      ttsProvider: (function(){ try { return localStorage.getItem('nepviet_tts_provider') || 'auto'; } catch(_) { return 'auto'; } })(),
+      ttsProvider: (function(){ try { const p = localStorage.getItem('nepviet_tts_provider') || 'auto'; return p === 'azure' ? 'google-chirp3' : p; } catch(_) { return 'auto'; } })(),
       ttsSleepMins: 0,
       prayerProfile: (function(){ try { return JSON.parse(localStorage.getItem('nepviet_prayer_profile') || '{}'); } catch(_) { return {}; } })(),
       selectedHubId: 'phu-tho',
@@ -3967,7 +3972,7 @@
       fontFamily: 'sans',
       ttsEngine: 'vieneu',
       vieneuEndpoint: 'https://vieneu-proxy.lolwildriftthail.workers.dev',
-      vieneuVoice: 'duyen-ha-my',
+      vieneuVoice: 'vi-VN-Chirp3-HD-Achernar',
       vieneuApiKey: '',
       fontSize: 'md',
       savedIds: [],
@@ -5681,7 +5686,7 @@
         return `<g>${dots}<text x="${lx.toFixed(1)}" y="${(ly + 10).toFixed(1)}" text-anchor="middle" font-size="8.5" font-style="italic" fill="${seaLabelColor}">${a.name}</text></g>`;
       }).join('');
 
-      // Đợt 14 (v6.4.0): Smart 6-slot label de-collision so 23 hubs never overlap
+      // Đợt 14 (v6.4.1): Smart 6-slot label de-collision so 23 hubs never overlap
       const placedBoxes = [];
       const overlaps = (b) => {
         if (b.x0 < 4 || b.x1 > width - 4 || b.y0 < 8 || b.y1 > height - 4) return true;
@@ -6480,7 +6485,7 @@
     }
 
 
-    // === v6.4.0: Đồng bộ đọc TTS toàn bộ mọi đoạn & chuyên mục trong bài viết ===
+    // === v6.4.1: Đồng bộ đọc TTS toàn bộ mọi đoạn & chuyên mục trong bài viết ===
     function cleanTtsText(str) {
       return String(str || '').replace(/\[\d+\]/g, '').replace(/\s+/g, ' ').trim();
     }
@@ -7501,7 +7506,7 @@
     })();
 
   
-    // === Đợt 13 (v6.4.0): Dòng thời gian Lịch sử Văn hóa ===
+    // === Đợt 13 (v6.4.1): Dòng thời gian Lịch sử Văn hóa ===
     const timelineBackdropEl = document.getElementById('timeline-backdrop');
     const timelineBodyEl = document.getElementById('timeline-body');
     const btnOpenTimeline = document.getElementById('btn-open-timeline');
@@ -7601,7 +7606,7 @@
     }
 
   
-    // === Đợt 14 (v6.4.0): Bản đồ lọc loại Di sản, Chế độ Đọc tập trung (Zen) & Thẻ Trích dẫn PNG ===
+    // === Đợt 14 (v6.4.1): Bản đồ lọc loại Di sản, Chế độ Đọc tập trung (Zen) & Thẻ Trích dẫn PNG ===
     const MAP_HERITAGE_FILTERS = [
       { id: 'all', name: 'Tất cả' },
       { id: 'unesco', name: 'Di sản UNESCO' },
@@ -7919,7 +7924,7 @@
     }
 
   
-    // === Đợt 15 (v6.4.0): Văn khấn cá nhân hóa, Xuất lịch .ics 5 năm & Chế độ Podcast ===
+    // === Đợt 15 (v6.4.1): Văn khấn cá nhân hóa, Xuất lịch .ics 5 năm & Chế độ Podcast ===
 
     // 1. Personalized Prayer Builder helpers
     function loadPrayerProfile() {
@@ -7983,7 +7988,7 @@
         <h1>${safeTitle}</h1>
         <div class="sub">Nếp Việt — Cẩm nang Phong tục & Gia lễ Việt Nam</div>
         <div class="body">${safeBody}</div>
-        <div class="foot">Biên soạn từ kho tư liệu Nếp Việt (v6.4.0)</div>
+        <div class="foot">Biên soạn từ kho tư liệu Nếp Việt (v6.4.1)</div>
         </body></html>`);
       w.document.close();
       setTimeout(() => { try { w.focus(); w.print(); } catch (_) {} }, 250);
@@ -8230,7 +8235,7 @@
     }
 
   
-    // === Đợt 16 (v6.4.0): Thẻ ghi nhớ 3D Flashcard (92 thuật ngữ) & Thử thách hằng ngày ===
+    // === Đợt 16 (v6.4.1): Thẻ ghi nhớ 3D Flashcard (92 thuật ngữ) & Thử thách hằng ngày ===
     const studyState = {
       mode: 'quiz', // 'quiz' | 'flashcard' | 'daily'
       fcKeys: [],
@@ -8467,7 +8472,7 @@
     });
 
   
-    // === v6.4.0: Bộ nhớ đệm âm thanh AI ngoại tuyến (Cache API + SHA-256) & Đa nguồn Neural TTS ===
+    // === v6.4.1: Bộ nhớ đệm âm thanh AI ngoại tuyến (Cache API + SHA-256) & Đa nguồn Neural TTS ===
     const TTS_AUDIO_CACHE_NAME = 'nep-viet-tts-audio-v1';
 
     async function computeTtsCacheKey(provider, voice, text) {
@@ -8560,6 +8565,9 @@
     }
 
     const ttsProviderSelectEl = document.getElementById('tts-provider-select');
+    if (state.vieneuVoice === 'vi-VN-HoaiMyNeural') state.vieneuVoice = 'vi-VN-Chirp3-HD-Achernar';
+    if (state.vieneuVoice === 'vi-VN-NamMinhNeural') state.vieneuVoice = 'vi-VN-Chirp3-HD-Achird';
+    if (state.ttsProvider === 'azure') state.ttsProvider = 'google-chirp3';
     if (ttsProviderSelectEl) {
       ttsProviderSelectEl.value = state.ttsProvider || 'auto';
       ttsProviderSelectEl.addEventListener('change', () => {

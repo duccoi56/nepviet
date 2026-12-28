@@ -1,18 +1,17 @@
 /**
- * Nếp Việt v6.4.0 — Multi-Tier Vietnamese Neural TTS Cloudflare Worker
+ * Nếp Việt v6.4.1 — Multi-Tier Vietnamese Neural TTS Cloudflare Worker
  * -------------------------------------------------------------------
- * Tự động chuyển tầng dự phòng chất lượng cao (không rơi về giọng máy trình duyệt):
- *   Tầng 1: VieNeu-TTS (3 miền Bắc – Trung – Nam)
- *   Tầng 2: Azure AI Speech Neural (vi-VN-HoaiMyNeural / vi-VN-NamMinhNeural, SSML chuẩn)
- *   Tầng 3: Google Cloud TTS Neural2 (vi-VN-Neural2-A / vi-VN-Neural2-D)
+ * Tối ưu hóa cho 1 khóa duy nhất GOOGLE_TTS_API_KEY (tổng 6.000.000 ký tự miễn phí/tháng):
+ *   Tầng 1: Google Cloud Chirp 3: HD (vi-VN-Chirp3-HD-Achernar / Achird — 1M ký tự miễn phí/tháng)
+ *   Tầng 2: Google Cloud Neural2    (vi-VN-Neural2-A / Neural2-D — 1M ký tự miễn phí/tháng)
+ *   Tầng 3: Google Cloud WaveNet    (vi-VN-Wavenet-A / Wavenet-B — 4M ký tự miễn phí/tháng)
+ *   Tầng 4: VieNeu-TTS              (3 miền Bắc – Trung – Nam dự phòng)
  *
  * Kết hợp Cache theo mã băm SHA-256 (Cloudflare Edge Cache + tùy chọn R2 Bucket env.TTS_BUCKET)
  * giúp mỗi đoạn văn bản chỉ tốn đúng 1 lần gọi API duy nhất.
  *
  * Biến môi trường (Secrets) trong Cloudflare Dashboard -> Settings -> Variables:
- *   - AZURE_SPEECH_KEY      (Tùy chọn — Free F0: 500.000 ký tự/tháng)
- *   - AZURE_SPEECH_REGION   (VD: southeastasia hoặc eastasia)
- *   - GOOGLE_TTS_API_KEY    (Tùy chọn — Free: 1.000.000 ký tự Neural2/tháng)
+ *   - GOOGLE_TTS_API_KEY    (Bắt buộc cho 3 tầng Google — tổng 6M ký tự miễn phí/tháng)
  *   - VIENEU_API_KEY        (Tùy chọn — nếu dùng VieNeu Cloud trả phí)
  *   - TTS_BUCKET            (Tùy chọn — R2 Bucket binding để lưu vĩnh viễn audio)
  */
@@ -24,15 +23,6 @@ const CORS_HEADERS = {
   'Access-Control-Expose-Headers': 'X-TTS-Provider, X-TTS-Cache'
 };
 
-function escapeXml(str) {
-  return String(str || '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&apos;');
-}
-
 async function sha256Hex(str) {
   const data = new TextEncoder().encode(str);
   const hash = await crypto.subtle.digest('SHA-256', data);
@@ -41,22 +31,79 @@ async function sha256Hex(str) {
     .join('');
 }
 
-function mapVoiceToAzure(voice) {
+function isMaleVoice(voice) {
   const v = String(voice || '').toLowerCase();
-  if (v === 'vi-vn-hoaimyneural' || v === 'vi-vn-namminhneural') return voice;
-  if (v.includes('nam') || v.includes('đăng') || v.includes('dang') || v.includes('tuyên') || v.includes('tuyen') || v.endsWith('-d')) {
-    return 'vi-VN-NamMinhNeural';
-  }
-  return 'vi-VN-HoaiMyNeural';
+  return (
+    v.includes('achird') ||
+    v.includes('nam') ||
+    v.includes('đăng') ||
+    v.includes('dang') ||
+    v.includes('tuyên') ||
+    v.includes('tuyen') ||
+    v.endsWith('-d') ||
+    v.endsWith('-b')
+  );
 }
 
-function mapVoiceToGoogle(voice) {
-  const v = String(voice || '').toLowerCase();
-  if (v.startsWith('vi-vn-neural2-') || v.startsWith('vi-vn-wavenet-')) return voice;
-  if (v.includes('nam') || v.includes('đăng') || v.includes('dang') || v.includes('tuyên') || v.includes('tuyen')) {
-    return 'vi-VN-Neural2-D';
+function mapVoiceToChirp3(voice) {
+  const v = String(voice || '').trim();
+  if (v.startsWith('vi-VN-Chirp3-HD-')) return v;
+  return isMaleVoice(v) ? 'vi-VN-Chirp3-HD-Achird' : 'vi-VN-Chirp3-HD-Achernar';
+}
+
+function mapVoiceToNeural2(voice) {
+  const v = String(voice || '').trim();
+  if (v.startsWith('vi-VN-Neural2-')) return v;
+  return isMaleVoice(v) ? 'vi-VN-Neural2-D' : 'vi-VN-Neural2-A';
+}
+
+function mapVoiceToWaveNet(voice) {
+  const v = String(voice || '').trim();
+  if (v.startsWith('vi-VN-Wavenet-')) return v;
+  return isMaleVoice(v) ? 'vi-VN-Wavenet-B' : 'vi-VN-Wavenet-A';
+}
+
+async function callGoogleTts(text, voiceName, env, includeRate, providerTag) {
+  if (!env.GOOGLE_TTS_API_KEY) {
+    throw new Error('Google TTS key not configured');
   }
-  return 'vi-VN-Neural2-A';
+  const endpoint = `https://texttospeech.googleapis.com/v1/text:synthesize?key=${encodeURIComponent(env.GOOGLE_TTS_API_KEY.trim())}`;
+  const audioConfig = includeRate
+    ? { audioEncoding: 'MP3', speakingRate: 1.0 }
+    : { audioEncoding: 'MP3' };
+
+  const resp = await fetch(endpoint, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      input: { text },
+      voice: { languageCode: 'vi-VN', name: voiceName },
+      audioConfig
+    })
+  });
+  if (!resp.ok) {
+    const errText = await resp.text().catch(() => '');
+    throw new Error(`${providerTag} HTTP ${resp.status}: ${errText.slice(0, 120)}`);
+  }
+  const json = await resp.json();
+  if (!json.audioContent) throw new Error(`${providerTag} empty audioContent`);
+  const bin = atob(json.audioContent);
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  if (bytes.byteLength < 200) throw new Error(`${providerTag} audio too short`);
+  return { buffer: bytes.buffer, contentType: 'audio/mpeg', provider: providerTag };
+}
+
+async function synthGoogleChirp3(text, voice, env) {
+  return callGoogleTts(text, mapVoiceToChirp3(voice), env, false, 'google-chirp3');
+}
+
+async function synthGoogleNeural2(text, voice, env) {
+  return callGoogleTts(text, mapVoiceToNeural2(voice), env, true, 'google-neural2');
+}
+
+async function synthGoogleWaveNet(text, voice, env) {
+  return callGoogleTts(text, mapVoiceToWaveNet(voice), env, true, 'google-wavenet');
 }
 
 async function synthVieNeu(text, voice, env) {
@@ -78,53 +125,6 @@ async function synthVieNeu(text, voice, env) {
   return { buffer: buf, contentType: resp.headers.get('Content-Type') || 'audio/mpeg', provider: 'vieneu' };
 }
 
-async function synthAzure(text, voice, env) {
-  if (!env.AZURE_SPEECH_KEY || !env.AZURE_SPEECH_REGION) {
-    throw new Error('Azure credentials not configured');
-  }
-  const azureVoice = mapVoiceToAzure(voice);
-  const ssml = `<speak version="1.0" xml:lang="vi-VN"><voice name="${azureVoice}"><prosody rate="0%">${escapeXml(text)}</prosody></voice></speak>`;
-  const endpoint = `https://${env.AZURE_SPEECH_REGION}.tts.speech.microsoft.com/cognitiveservices/v1`;
-  const resp = await fetch(endpoint, {
-    method: 'POST',
-    headers: {
-      'Ocp-Apim-Subscription-Key': env.AZURE_SPEECH_KEY.trim(),
-      'Content-Type': 'application/ssml+xml',
-      'X-Microsoft-OutputFormat': 'audio-24khz-48kbitrate-mono-mp3',
-      'User-Agent': 'NepViet-PWA/6.4'
-    },
-    body: ssml
-  });
-  if (!resp.ok) throw new Error(`Azure HTTP ${resp.status}`);
-  const buf = await resp.arrayBuffer();
-  if (buf.byteLength < 200) throw new Error('Azure empty audio');
-  return { buffer: buf, contentType: 'audio/mpeg', provider: 'azure' };
-}
-
-async function synthGoogle(text, voice, env) {
-  if (!env.GOOGLE_TTS_API_KEY) {
-    throw new Error('Google TTS key not configured');
-  }
-  const gVoice = mapVoiceToGoogle(voice);
-  const endpoint = `https://texttospeech.googleapis.com/v1/text:synthesize?key=${encodeURIComponent(env.GOOGLE_TTS_API_KEY.trim())}`;
-  const resp = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      input: { text },
-      voice: { languageCode: 'vi-VN', name: gVoice },
-      audioConfig: { audioEncoding: 'MP3', speakingRate: 1.0 }
-    })
-  });
-  if (!resp.ok) throw new Error(`Google TTS HTTP ${resp.status}`);
-  const json = await resp.json();
-  if (!json.audioContent) throw new Error('Google TTS empty audioContent');
-  const bin = atob(json.audioContent);
-  const bytes = new Uint8Array(bin.length);
-  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-  return { buffer: bytes.buffer, contentType: 'audio/mpeg', provider: 'google' };
-}
-
 export default {
   async fetch(request, env, ctx) {
     if (request.method === 'OPTIONS') {
@@ -138,17 +138,23 @@ export default {
     try {
       payload = await request.json();
     } catch (_) {
-      return new Response(JSON.stringify({ error: 'Invalid JSON' }), { status: 400, headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' } });
+      return new Response(JSON.stringify({ error: 'Invalid JSON' }), {
+        status: 400,
+        headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' }
+      });
     }
 
     const text = String(payload.input || '').trim().slice(0, 1500);
-    const voice = String(payload.voice || 'duyen-ha-my').trim();
+    const voice = String(payload.voice || 'vi-VN-Chirp3-HD-Achernar').trim();
     const requestedProvider = String(payload.provider || 'auto').toLowerCase();
     if (!text) {
-      return new Response(JSON.stringify({ error: 'Empty input' }), { status: 400, headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' } });
+      return new Response(JSON.stringify({ error: 'Empty input' }), {
+        status: 400,
+        headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' }
+      });
     }
 
-    const cacheKeyHash = await sha256Hex(`${requestedProvider}|${voice}|${text}`);
+    const cacheKeyHash = await sha256Hex(`v2|${requestedProvider}|${voice}|${text}`);
     const cacheUrl = new URL(`https://tts-cache.nepviet.internal/${cacheKeyHash}.mp3`);
     const edgeCache = caches.default;
 
@@ -183,23 +189,26 @@ export default {
       } catch (_) {}
     }
 
-    // 3. Build failover chain based on requested provider & voice prefix
-    let chain = ['vieneu', 'azure', 'google'];
-    if (requestedProvider === 'azure' || voice.startsWith('vi-VN-HoaiMy') || voice.startsWith('vi-VN-NamMinh')) {
-      chain = ['azure', 'google', 'vieneu'];
-    } else if (requestedProvider === 'google' || voice.startsWith('vi-VN-Neural2') || voice.startsWith('vi-VN-Wavenet')) {
-      chain = ['google', 'azure', 'vieneu'];
+    // 3. Build failover chain (Chirp 3 HD -> Neural2 -> WaveNet -> VieNeu)
+    let chain = ['google-chirp3', 'google-neural2', 'google-wavenet', 'vieneu'];
+    if (requestedProvider === 'google' || requestedProvider === 'google-neural2' || voice.startsWith('vi-VN-Neural2-')) {
+      chain = ['google-neural2', 'google-chirp3', 'google-wavenet', 'vieneu'];
+    } else if (requestedProvider === 'google-wavenet' || voice.startsWith('vi-VN-Wavenet-')) {
+      chain = ['google-wavenet', 'google-neural2', 'google-chirp3', 'vieneu'];
     } else if (requestedProvider === 'vieneu') {
-      chain = ['vieneu', 'azure', 'google'];
+      chain = ['vieneu', 'google-chirp3', 'google-neural2', 'google-wavenet'];
+    } else if (requestedProvider === 'google-chirp3' || voice.startsWith('vi-VN-Chirp3-HD-')) {
+      chain = ['google-chirp3', 'google-neural2', 'google-wavenet', 'vieneu'];
     }
 
     let result = null;
     const errors = [];
     for (const provider of chain) {
       try {
-        if (provider === 'vieneu') result = await synthVieNeu(text, voice, env);
-        else if (provider === 'azure') result = await synthAzure(text, voice, env);
-        else if (provider === 'google') result = await synthGoogle(text, voice, env);
+        if (provider === 'google-chirp3') result = await synthGoogleChirp3(text, voice, env);
+        else if (provider === 'google-neural2') result = await synthGoogleNeural2(text, voice, env);
+        else if (provider === 'google-wavenet') result = await synthGoogleWaveNet(text, voice, env);
+        else if (provider === 'vieneu') result = await synthVieNeu(text, voice, env);
         if (result) break;
       } catch (err) {
         errors.push(`${provider}: ${err.message}`);

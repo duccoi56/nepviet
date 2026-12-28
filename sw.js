@@ -4,12 +4,12 @@
  * HƯỚNG DẪN CẬP NHẬT:
  * Mỗi khi bạn thay đổi nội dung index.html hoặc tài nguyên,
  * chỉ cần tăng số phiên bản ở dòng CACHE_VERSION bên dưới
- * (ví dụ: 'nep-viet-v6.4.0' -> 'nep-viet-v6.4.0').
+ * (ví dụ: 'nep-viet-v6.4.1' -> 'nep-viet-v6.4.1').
  * Trình duyệt sẽ tự động tải bản mới, xóa cache cũ và bật thông báo
  * "Đã có phiên bản mới của Nếp Việt" cho người dùng bấm Cập nhật.
  */
 
-const CACHE_VERSION = 'nep-viet-v6.4.0';
+const CACHE_VERSION = 'nep-viet-v6.4.1';
 const CORE_CACHE = `${CACHE_VERSION}-core`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
