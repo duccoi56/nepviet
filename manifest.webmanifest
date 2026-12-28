@@ -1,0 +1,26 @@
+{
+  "name": "Nếp Việt — Phong tục Tập quán Việt Nam",
+  "short_name": "Nếp Việt",
+  "description": "Cẩm nang khảo cứu phong tục tập quán Việt Nam đối chiếu 22 nguồn học thuật uy tín và di sản UNESCO.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F4EE",
+  "theme_color": "#9E2A2B",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
