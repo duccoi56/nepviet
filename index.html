@@ -10,18 +10,49 @@
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <meta name="description" content="Cẩm nang khảo cứu 60 phong tục tập quán Việt Nam đối chiếu 42 nguồn học thuật uy tín và di sản UNESCO, kèm Lịch Âm–Dương, bản đồ văn hóa, văn khấn và giọng đọc AI." />
+  <meta name="keywords" content="Nếp Việt, phong tục Việt Nam, tập quán cổ truyền, di sản UNESCO, lịch âm dương, văn khấn, lễ tết Việt Nam" />
+  <meta name="author" content="Nếp Việt" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="vi_VN" />
+  <meta property="og:site_name" content="Nếp Việt" />
+  <meta property="og:title" content="Nếp Việt — Phong tục Tập quán Việt Nam" />
+  <meta property="og:description" content="Cẩm nang khảo cứu 60 phong tục tập quán Việt Nam đối chiếu 42 nguồn học thuật uy tín và di sản UNESCO." />
+  <meta property="og:image" content="./icons/icon-512.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nếp Việt — Phong tục Tập quán Việt Nam" />
+  <meta name="twitter:description" content="Cẩm nang khảo cứu 60 phong tục tập quán Việt Nam đối chiếu 42 nguồn học thuật uy tín và di sản UNESCO." />
+  <meta name="twitter:image" content="./icons/icon-512.png" />
   <title>Nếp Việt — Phong tục Tập quán Việt Nam</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Nếp Việt",
+    "alternateName": "Nếp Việt — Phong tục Tập quán Việt Nam",
+    "description": "Cẩm nang khảo cứu 60 phong tục tập quán Việt Nam đối chiếu 42 nguồn học thuật uy tín và di sản UNESCO, kèm Lịch Âm–Dương, bản đồ văn hóa, văn khấn cá nhân hóa và giọng đọc AI.",
+    "applicationCategory": "ReferenceApplication",
+    "inLanguage": "vi",
+    "operatingSystem": "Any",
+    "isAccessibleForFree": true
+  }
+  </script>
   <link rel="stylesheet" href="./styles.min.css" />
-  <script src="./lucide.min.js"></script>
+  <script src="./lucide-lite.js"></script>
   <style>
     :root {
       --ios-bg: #F7F4EE;
       --ios-card: #FCFBF8;
+      --ios-surface: #FCFBF8;
       --ios-card-elevated: #FFFFFF;
       --ios-fill: rgba(28, 25, 23, 0.065);
       --ios-fill-secondary: rgba(28, 25, 23, 0.038);
       --ios-label: #1C1917;
       --ios-secondary: #57534E;
+      --ios-label-2: #57534E;
       --ios-tertiary: #A8A29E;
       --ios-separator: rgba(28, 25, 23, 0.11);
       --ios-nav-bg: rgba(247, 244, 238, 0.88);
@@ -46,11 +77,13 @@
     html.dark {
       --ios-bg: #181412;
       --ios-card: #221D1A;
+      --ios-surface: #221D1A;
       --ios-card-elevated: #2C2622;
       --ios-fill: rgba(239, 232, 220, 0.10);
       --ios-fill-secondary: rgba(239, 232, 220, 0.055);
       --ios-label: #EFE8DC;
       --ios-secondary: #B9AFA2;
+      --ios-label-2: #B9AFA2;
       --ios-tertiary: #7F766C;
       --ios-separator: rgba(212, 175, 55, 0.16);
       --ios-nav-bg: rgba(24, 20, 18, 0.90);
@@ -330,15 +363,23 @@
       padding-left: 18px;
       border-left: 1.5px solid var(--ios-separator);
     }
-    .timeline-dot {
+    .timeline-rail > div {
+      position: relative;
+    }
+    .timeline-rail .timeline-dot {
       position: absolute;
-      left: -5.5px;
-      top: 5px;
-      width: 9px;
-      height: 9px;
+      left: -23.75px;
+      top: 4px;
+      width: 10px;
+      height: 10px;
       border-radius: 999px;
       background: var(--ios-tint);
       border: 2px solid var(--ios-card);
+      box-sizing: border-box;
+    }
+    .timeline-rail > div.tts-readable .timeline-dot {
+      left: -15.75px;
+      top: 8px;
     }
     details.tts-advanced > summary::-webkit-details-marker {
       display: none;
@@ -502,6 +543,7 @@
     .app-shell {
       display: flex;
       height: 100vh;
+      height: 100dvh;
       width: 100%;
       overflow: hidden;
     }
@@ -835,11 +877,13 @@
     html.sepia {
       --ios-bg: #EFE6D5;
       --ios-card: #F7F0E2;
+      --ios-surface: #F7F0E2;
       --ios-card-elevated: #FBF6EC;
       --ios-fill: rgba(92, 72, 48, 0.10);
       --ios-fill-secondary: rgba(92, 72, 48, 0.06);
       --ios-label: #2A2118;
       --ios-secondary: #5C4D3D;
+      --ios-label-2: #5C4D3D;
       --ios-tertiary: #968572;
       --ios-separator: rgba(92, 72, 48, 0.18);
       --ios-nav-bg: rgba(239, 230, 213, 0.90);
@@ -848,6 +892,12 @@
       --ios-tint-soft: rgba(142, 36, 36, 0.10);
       --ios-jade: #1F5752;
       --ios-jade-soft: rgba(31, 87, 82, 0.11);
+    }
+    html.sepia .ios-seg-btn.active {
+      background-color: #FFFFFF;
+      color: #2A2118;
+      border: 0.5px solid rgba(92, 72, 48, 0.24);
+      box-shadow: 0 1px 3px rgba(42, 33, 24, 0.14);
     }
 
     /* Gói 4: Serif Book Typography */
@@ -886,7 +936,7 @@
         background: #FFFFFF !important;
         color: #000000 !important;
       }
-      .app-shell, .ios-toast, #settings-backdrop, #action-sheet-backdrop, #glossary-backdrop, #quiz-backdrop {
+      .app-shell, .ios-toast, #settings-backdrop, #action-sheet-backdrop, #glossary-backdrop, #quiz-backdrop, #sharecard-backdrop, #timeline-backdrop, #lightbox-backdrop, #quick-reader-popover, #zen-exit-pill, .sw-update-banner, .tts-mini-bar {
         display: none !important;
       }
       #print-backdrop {
@@ -1085,7 +1135,7 @@
       position: relative;
       margin-bottom: 18px;
     }
-    .timeline-dot {
+    .timeline-spine .timeline-dot {
       position: absolute;
       left: -27px;
       top: 4px;
@@ -1207,9 +1257,9 @@
       cursor: pointer;
     }
     .fc-card {
-      position: relative;
+      display: grid;
       width: 100%;
-      min-height: 215px;
+      min-height: 220px;
       transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
       transform-style: preserve-3d;
     }
@@ -1217,8 +1267,10 @@
       transform: rotateY(180deg);
     }
     .fc-face {
-      position: absolute;
-      inset: 0;
+      grid-area: 1 / 1;
+      width: 100%;
+      min-height: 220px;
+      overflow-wrap: break-word;
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
       border-radius: 16px;
@@ -1232,12 +1284,344 @@
       border: 1px solid var(--ios-separator);
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
     }
+    .fc-front {
+      transform: rotateY(0deg);
+    }
     .fc-back {
       transform: rotateY(180deg);
-      background: var(--ios-fill-secondary);
+      background: var(--ios-surface);
       border-color: var(--ios-tint);
     }
 
+    /* P0: Mobile Safe-Area Insets (viewport-fit=cover) */
+    #sidebar-header {
+      padding-top: calc(12px + env(safe-area-inset-top, 0px));
+      padding-left: calc(16px + env(safe-area-inset-left, 0px));
+      padding-right: calc(16px + env(safe-area-inset-right, 0px));
+    }
+    .detail-pane > header.ios-nav {
+      height: auto;
+      min-height: calc(54px + env(safe-area-inset-top, 0px));
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-left: calc(16px + env(safe-area-inset-left, 0px));
+      padding-right: calc(16px + env(safe-area-inset-right, 0px));
+    }
+    .ios-tab-bar {
+      padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+      padding-left: calc(6px + env(safe-area-inset-left, 0px));
+      padding-right: calc(6px + env(safe-area-inset-right, 0px));
+    }
+    .tts-mini-bar {
+      bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    }
+    #zen-exit-pill {
+      bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+      right: calc(22px + env(safe-area-inset-right, 0px));
+    }
+    .sw-update-banner {
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    }
+    .ios-toast {
+      bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+    }
+    .ios-action-sheet-wrap {
+      padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+    }
+    @media (max-width: 639px) {
+      .ios-sheet {
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        max-height: calc(88dvh - env(safe-area-inset-top, 0px));
+      }
+    }
+
+    /* P0: Accessibility — Keyboard Focus & Reduced Motion */
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    summary:focus-visible,
+    [role="button"]:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 2px solid var(--ios-tint);
+      outline-offset: 2px;
+    }
+    .ios-search:focus-within {
+      box-shadow: 0 0 0 2px var(--ios-tint-soft);
+    }
+    .ios-search input:focus-visible {
+      outline: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+
+    /* P1 (v6.5.0): Search Highlight, Quick Filter Chips, Map Zoom & Quick Reader Popover */
+    mark.search-hl {
+      background: var(--ios-amber-soft);
+      color: var(--ios-tint);
+      font-weight: 600;
+      border-radius: 3px;
+      padding: 0 2px;
+    }
+    .quick-filter-chip {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 500;
+      color: var(--ios-secondary);
+      background: var(--ios-fill);
+      border: 0.5px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .quick-filter-chip.active {
+      background: var(--ios-jade);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .vn-map-box.expanded {
+      height: 440px;
+    }
+    #btn-toggle-map-zoom {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 8;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background: var(--ios-card-elevated);
+      color: var(--ios-label);
+      border: 0.5px solid var(--ios-separator);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+      cursor: pointer;
+    }
+    #quick-reader-popover {
+      position: fixed;
+      top: calc(58px + env(safe-area-inset-top, 0px));
+      right: calc(12px + env(safe-area-inset-right, 0px));
+      z-index: 55;
+      width: 276px;
+      max-width: calc(100vw - 24px);
+      background: var(--ios-card-elevated);
+      border: 0.5px solid var(--ios-separator);
+      border-radius: 16px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
+      padding: 14px;
+      display: none;
+    }
+    #quick-reader-popover.open {
+      display: block;
+    }
+    .detail-header-btn {
+      min-width: 36px;
+      min-height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      transition: background-color 0.14s ease;
+    }
+    .detail-header-btn:hover {
+      background: var(--ios-fill-secondary);
+    }
+    .quiz-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      background: var(--ios-jade-soft);
+      color: var(--ios-jade);
+      border: none;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+    .quiz-link-btn:hover {
+      opacity: 0.88;
+    }
+    .related-reason-pill {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--ios-fill);
+      color: var(--ios-secondary);
+      margin-bottom: 4px;
+    }
+
+    /* P2 (v6.6.0): Lunar Month Grid & Multidimensional Tags */
+    .lunar-cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 3px;
+    }
+    .lunar-cal-dow {
+      text-align: center;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--ios-secondary);
+      padding: 2px 0 4px 0;
+    }
+    .lunar-cal-cell {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 3px 1px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ios-label);
+      cursor: pointer;
+      transition: background-color 0.14s ease, border-color 0.14s ease;
+    }
+    .lunar-cal-cell:hover {
+      background: var(--ios-fill-secondary);
+    }
+    .lunar-cal-cell.is-muted {
+      opacity: 0.36;
+    }
+    .lunar-cal-cell.is-today {
+      border-color: var(--ios-tint);
+      background: var(--ios-tint-soft);
+    }
+    .lunar-cal-cell.is-selected {
+      background: var(--ios-tint);
+      color: #FFFFFF;
+    }
+    .lunar-cal-cell.is-selected .lc-lunar,
+    .lunar-cal-cell.is-selected .lc-lunar-special {
+      color: rgba(255, 255, 255, 0.92) !important;
+    }
+    .lc-solar {
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+    .lc-lunar {
+      font-size: 9.5px;
+      line-height: 1.15;
+      color: var(--ios-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+    .lc-lunar-special {
+      color: var(--ios-tint);
+      font-weight: 700;
+    }
+    .lc-dots {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      min-height: 5px;
+      margin-top: 1px;
+    }
+    .lc-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 999px;
+    }
+    .custom-tag-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--ios-fill);
+      color: var(--ios-secondary);
+      cursor: pointer;
+      border: none;
+      transition: background-color 0.14s ease, color 0.14s ease;
+    }
+    .custom-tag-pill:hover {
+      background: var(--ios-tint-soft);
+      color: var(--ios-tint);
+    }
+    .custom-tag-pill.tag-unesco {
+      background: var(--ios-amber-soft);
+      color: var(--ios-amber);
+    }
+    /* Deep Audit: Missing purged Tailwind utilities & layout polish */
+    .inline-flex { display: inline-flex; }
+    .inline-block { display: inline-block; }
+    .gap-4 { gap: 1rem; }
+    .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .whitespace-nowrap { white-space: nowrap; }
+    .whitespace-pre-line { white-space: pre-line; }
+    .tracking-widest { letter-spacing: 0.1em; }
+    .w-1\.5 { width: 0.375rem; }
+    .max-w-\[148px\] { max-width: 148px; }
+    .space-y-3\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.875rem; }
+    .text-\[17px\] { font-size: 17px; }
+    .text-\[17\.5px\] { font-size: 17.5px; }
+    .text-\[26px\] { font-size: 26px; }
+    .hover\:opacity-90:hover { opacity: 0.9; }
+    @media (min-width: 640px) {
+      .sm\:flex { display: flex; }
+      .sm\:inline-flex { display: inline-flex; }
+      .sm\:gap-2\.5 { gap: 0.625rem; }
+    }
+    .lc-dot {
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .lunar-legend {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 8px;
+      font-size: 11px;
+      color: var(--ios-secondary);
+    }
+    .lunar-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+    #sidebar-header .top-pill-btn {
+      white-space: nowrap;
+      flex-shrink: 0;
+      padding: 4px 8px;
+    }
+    #btn-mobile-back {
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .lunar-rev-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .lunar-rev-field label {
+      display: block;
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ios-secondary);
+      margin-bottom: 2px;
+    }
   </style>
   <script src="./data/nepviet-data.js"></script>
   <script src="./vn-map.js"></script>
@@ -1249,30 +1633,30 @@
       <!-- Top Navigation Bar -->
       <header id="sidebar-header" class="ios-nav sidebar-header-transition px-4 pt-3 pb-2.5 shrink-0">
         <div class="flex items-center justify-between mb-1.5">
-          <div class="flex items-center gap-2">
-            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-white text-sm font-semibold" style="background: var(--ios-tint);">
+          <div class="flex items-center gap-1.5 min-w-0">
+            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-white text-sm font-semibold shrink-0" style="background: var(--ios-tint);">
               <i data-lucide="scroll-text" class="w-4 h-4"></i>
             </span>
-            <span class="text-xs font-medium" style="color: var(--ios-secondary);">Cẩm nang Văn hóa</span>
+            <span class="text-xs font-medium whitespace-nowrap truncate" style="color: var(--ios-secondary);">Nếp Việt</span>
           </div>
-          <div class="flex items-center gap-1.5">
-            <button id="btn-open-timeline" type="button" class="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium transition" style="background: var(--ios-tint-soft); color: var(--ios-tint);" title="Dòng thời gian Lịch sử Văn hóa">
-              <i data-lucide="history" class="w-3.5 h-3.5"></i>
+          <div class="flex items-center gap-1 shrink-0">
+            <button id="btn-open-timeline" type="button" class="top-pill-btn inline-flex items-center gap-1 rounded-full text-xs font-medium transition" style="background: var(--ios-tint-soft); color: var(--ios-tint);" title="Dòng thời gian Lịch sử Văn hóa">
+              <i data-lucide="history" class="w-3.5 h-3.5 shrink-0"></i>
               <span>Lịch sử</span>
             </button>
-            <button id="btn-open-quiz" type="button" class="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium transition" style="background: var(--ios-jade-soft); color: var(--ios-jade);" title="Trắc nghiệm nhanh kiến thức phong tục">
-              <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+            <button id="btn-open-quiz" type="button" class="top-pill-btn inline-flex items-center gap-1 rounded-full text-xs font-medium transition" style="background: var(--ios-jade-soft); color: var(--ios-jade);" title="Trắc nghiệm nhanh kiến thức phong tục">
+              <i data-lucide="graduation-cap" class="w-3.5 h-3.5 shrink-0"></i>
               <span>Ôn tập</span>
             </button>
-            <button id="btn-open-settings" type="button" class="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium transition" style="background: var(--ios-fill); color: var(--ios-label);" title="Cài đặt hiển thị & trích dẫn">
-              <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5" style="color: var(--ios-tint);"></i>
+            <button id="btn-open-settings" type="button" class="top-pill-btn inline-flex items-center gap-1 rounded-full text-xs font-medium transition" style="background: var(--ios-fill); color: var(--ios-label);" title="Cài đặt hiển thị & trích dẫn">
+              <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 shrink-0" style="color: var(--ios-tint);"></i>
               <span>Tùy chỉnh</span>
             </button>
           </div>
         </div>
         <div class="flex items-baseline justify-between">
           <h1 id="sidebar-title" class="text-[28px] font-bold tracking-tight leading-tight">Khám phá</h1>
-          <span id="sidebar-count" class="text-xs font-medium" style="color: var(--ios-secondary);">20 phong tục</span>
+          <span id="sidebar-count" class="text-xs font-medium" style="color: var(--ios-secondary);">60 phong tục</span>
         </div>
 
         <!-- iOS Search Field -->
@@ -1322,16 +1706,16 @@
       <!-- Detail Top Navigation Bar -->
       <header class="ios-nav px-4 h-[54px] flex items-center justify-between gap-3 shrink-0">
         <div class="flex items-center gap-2 min-w-0">
-          <button id="btn-mobile-back" type="button" class="mobile-back-btn items-center gap-0.5 text-[15px] font-medium pr-1" style="color: var(--ios-tint);">
-            <i data-lucide="chevron-left" class="w-5 h-5 -ml-1"></i>
-            <span>Quay lại</span>
+          <button id="btn-mobile-back" type="button" class="mobile-back-btn items-center gap-0.5 text-[14px] font-medium pr-1 shrink-0 whitespace-nowrap" style="color: var(--ios-tint);" aria-label="Quay lại danh sách">
+            <i data-lucide="chevron-left" class="w-5 h-5 -ml-1 shrink-0"></i>
+            <span>Lại</span>
           </button>
           <span id="detail-nav-title" class="text-[15px] font-semibold truncate"></span>
         </div>
 
-        <div class="flex items-center gap-3 shrink-0">
-          <!-- Prominent iOS UISwitch for Citations (Default OFF / Hidden) -->
-          <div class="flex items-center gap-2">
+        <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+          <!-- Prominent iOS UISwitch for Citations (hidden on compact mobile; accessible via Aa popover & Action Sheet) -->
+          <div class="hidden sm:flex items-center gap-2">
             <label for="toggle-citations-nav" class="text-xs font-medium cursor-pointer select-none" style="color: var(--ios-secondary);">
               Trích dẫn
             </label>
@@ -1341,31 +1725,72 @@
           </div>
 
           <!-- Gói 4: TTS Listen Button -->
-          <button id="btn-tts-start" type="button" class="p-1.5 rounded-full transition" style="color: var(--ios-tint);" aria-label="Nghe đọc bài viết" title="Nghe đọc thành tiếng">
+          <button id="btn-tts-start" type="button" class="detail-header-btn" style="color: var(--ios-tint);" aria-label="Nghe đọc bài viết" title="Nghe đọc thành tiếng">
             <i data-lucide="volume-2" class="w-5 h-5"></i>
           </button>
 
-          <!-- Đợt 14: Share Quote Card PNG -->
-          <button id="btn-share-card" type="button" class="p-1.5 rounded-full transition" style="color: var(--ios-tint);" aria-label="Tạo thẻ trích dẫn PNG" title="Tạo thẻ Ca dao / Trích dẫn PNG">
+          <!-- P1: Quick Reader Popover Button (Aa) -->
+          <button id="btn-quick-reader" type="button" class="detail-header-btn text-[14px] font-bold tracking-tight" style="color: var(--ios-tint); font-family: var(--font-serif);" aria-label="Tùy chỉnh cỡ chữ và giao diện nhanh" aria-expanded="false" aria-controls="quick-reader-popover" title="Cỡ chữ & Giao diện đọc (Aa)">
+            Aa
+          </button>
+
+          <!-- Đợt 14: Share Quote Card PNG (desktop inline; mobile in Action Sheet) -->
+          <button id="btn-share-card" type="button" class="hidden sm:inline-flex detail-header-btn" style="color: var(--ios-tint);" aria-label="Tạo thẻ trích dẫn PNG" title="Tạo thẻ Ca dao / Trích dẫn PNG">
             <i data-lucide="image-down" class="w-5 h-5"></i>
           </button>
 
-          <!-- Đợt 14: Zen Reading Mode -->
-          <button id="btn-zen-mode" type="button" class="p-1.5 rounded-full transition" style="color: var(--ios-tint);" aria-label="Chế độ đọc tập trung" aria-pressed="false" title="Chế độ đọc tập trung (Zen)">
+          <!-- Đợt 14: Zen Reading Mode (desktop inline; mobile in Action Sheet) -->
+          <button id="btn-zen-mode" type="button" class="hidden sm:inline-flex detail-header-btn" style="color: var(--ios-tint);" aria-label="Chế độ đọc tập trung" aria-pressed="false" title="Chế độ đọc tập trung (Zen)">
             <i data-lucide="book-open" class="w-5 h-5"></i>
           </button>
 
           <!-- Bookmark Button -->
-          <button id="btn-bookmark" type="button" class="p-1.5 rounded-full transition" style="color: var(--ios-tint);" aria-label="Lưu phong tục này">
+          <button id="btn-bookmark" type="button" class="detail-header-btn" style="color: var(--ios-tint);" aria-label="Lưu phong tục này">
             <i data-lucide="bookmark" class="w-5 h-5"></i>
           </button>
 
           <!-- iOS Action Sheet Button -->
-          <button id="btn-action-sheet" type="button" class="p-1.5 rounded-full transition" style="color: var(--ios-tint);" aria-label="Tác vụ bài viết" title="Sao chép trích dẫn & Tác vụ">
+          <button id="btn-action-sheet" type="button" class="detail-header-btn" style="color: var(--ios-tint);" aria-label="Tác vụ bài viết" title="Sao chép liên kết, trích dẫn & Tác vụ">
             <i data-lucide="circle-ellipsis" class="w-5 h-5"></i>
           </button>
         </div>
       </header>
+
+      <div id="quick-reader-popover" role="dialog" aria-label="Tùy chỉnh đọc nhanh" class="space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider" style="color: var(--ios-secondary);">Tùy chỉnh đọc nhanh</span>
+          <button type="button" id="btn-close-qr" class="text-xs font-semibold" style="color: var(--ios-tint);">Đóng</button>
+        </div>
+        <div>
+          <div class="text-[11px] font-medium mb-1.5" style="color: var(--ios-secondary);">Nền giấy</div>
+          <div class="ios-segmented w-full" id="qr-theme-seg">
+            <button type="button" class="ios-seg-btn" data-qr-theme="light">Sáng</button>
+            <button type="button" class="ios-seg-btn" data-qr-theme="sepia">Giấy ấm</button>
+            <button type="button" class="ios-seg-btn" data-qr-theme="dark">Tối</button>
+          </div>
+        </div>
+        <div>
+          <div class="text-[11px] font-medium mb-1.5" style="color: var(--ios-secondary);">Cỡ chữ</div>
+          <div class="ios-segmented w-full" id="qr-size-seg">
+            <button type="button" class="ios-seg-btn" data-qr-size="sm">Nhỏ</button>
+            <button type="button" class="ios-seg-btn" data-qr-size="md">Vừa</button>
+            <button type="button" class="ios-seg-btn" data-qr-size="lg">Lớn</button>
+          </div>
+        </div>
+        <div>
+          <div class="text-[11px] font-medium mb-1.5" style="color: var(--ios-secondary);">Phông chữ</div>
+          <div class="ios-segmented w-full" id="qr-family-seg">
+            <button type="button" class="ios-seg-btn" data-qr-family="sans">Sans</button>
+            <button type="button" class="ios-seg-btn" data-qr-family="serif">Serif Sách</button>
+          </div>
+        </div>
+        <div class="flex items-center justify-between pt-2" style="border-top: 0.5px solid var(--ios-separator);">
+          <span class="text-xs font-medium">Hiện trích dẫn trong bài</span>
+          <button id="toggle-citations-qr" type="button" role="switch" aria-checked="false" aria-label="Hiện trích dẫn trong bài viết" class="ios-switch">
+            <span class="ios-switch-thumb"></span>
+          </button>
+        </div>
+      </div>
 
       <div id="reading-progress-bar" class="reading-progress-bar" aria-hidden="true"><div id="reading-progress-fill" class="reading-progress-fill"></div></div>
 
@@ -1443,7 +1868,7 @@
                   <div class="text-xs" style="color: var(--ios-secondary);">Mặc định ẩn để đọc liền mạch</div>
                 </div>
               </div>
-              <button id="toggle-citations-sheet" type="button" role="switch" aria-checked="false" class="ios-switch">
+              <button id="toggle-citations-sheet" type="button" role="switch" aria-checked="false" aria-label="Hiển thị trích dẫn trong bài viết" class="ios-switch">
                 <span class="ios-switch-thumb"></span>
               </button>
             </div>
@@ -1464,7 +1889,7 @@
                   <div class="text-xs" style="color: var(--ios-secondary);">Sơn mài đêm — gỗ mun & son thếp vàng</div>
                 </div>
               </div>
-              <button id="toggle-dark-sheet" type="button" role="switch" aria-checked="false" class="ios-switch">
+              <button id="toggle-dark-sheet" type="button" role="switch" aria-checked="false" aria-label="Bật hoặc tắt giao diện tối" class="ios-switch">
                 <span class="ios-switch-thumb"></span>
               </button>
             </div>
@@ -1478,7 +1903,7 @@
                   <div class="text-xs" style="color: var(--ios-secondary);">Nền giấy dịu mắt kiểu Apple Books</div>
                 </div>
               </div>
-              <button id="toggle-sepia-sheet" type="button" role="switch" aria-checked="false" class="ios-switch">
+              <button id="toggle-sepia-sheet" type="button" role="switch" aria-checked="false" aria-label="Bật hoặc tắt nền giấy ấm Sepia" class="ios-switch">
                 <span class="ios-switch-thumb"></span>
               </button>
             </div>
@@ -1492,7 +1917,7 @@
                   <div class="text-xs" style="color: var(--ios-secondary);">Hiển thị ảnh minh họa cạnh tên phong tục</div>
                 </div>
               </div>
-              <button id="toggle-thumbs-sheet" type="button" role="switch" aria-checked="true" class="ios-switch on">
+              <button id="toggle-thumbs-sheet" type="button" role="switch" aria-checked="true" aria-label="Hiển thị ảnh thu nhỏ trong danh sách" class="ios-switch on">
                 <span class="ios-switch-thumb"></span>
               </button>
             </div>
@@ -1608,6 +2033,27 @@
           </div>
         </div>
 
+        <!-- P2: Full Backup & Restore -->
+        <div>
+          <p class="text-xs font-medium px-3 pb-1.5" style="color: var(--ios-secondary);">Sao lưu & Khôi phục dữ liệu</p>
+          <div class="ios-group p-3.5 space-y-2.5">
+            <div class="text-xs leading-relaxed" style="color: var(--ios-secondary);">
+              Gói sao lưu lưu toàn bộ bài đã lưu, tiến độ Hộ chiếu, Sổ tay ngày giỗ, hồ sơ văn khấn, checklist và chuỗi học tập thành 1 tệp JSON duy nhất (không kèm API key cá nhân).
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <button type="button" id="btn-backup-all" class="py-2 px-3 rounded-xl text-xs font-semibold text-white flex items-center justify-center gap-1.5" style="background: var(--ios-jade);">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                <span>Xuất sao lưu</span>
+              </button>
+              <label class="py-2 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer" style="background: var(--ios-fill); color: var(--ios-label);">
+                <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                <span>Khôi phục JSON</span>
+                <input type="file" id="input-restore-all" accept=".json" class="hidden" />
+              </label>
+            </div>
+          </div>
+        </div>
+
         <!-- About & Methodology -->
         <div>
           <p class="text-xs font-medium px-3 pb-1.5" style="color: var(--ios-secondary);">Nguyên tắc biên soạn</p>
@@ -1627,6 +2073,18 @@
           <div id="action-sheet-title" class="text-xs font-semibold" style="color: var(--ios-secondary);">Tác vụ bài viết</div>
           <div class="text-[11px] mt-0.5" style="color: var(--ios-tertiary);">Chọn thao tác nhanh cho phong tục đang đọc</div>
         </div>
+        <button type="button" id="act-copy-link" class="ios-action-btn">
+          <i data-lucide="link" class="w-4 h-4"></i>
+          <span>Sao chép liên kết bài viết</span>
+        </button>
+        <button type="button" id="act-open-sharecard" class="ios-action-btn">
+          <i data-lucide="image-down" class="w-4 h-4"></i>
+          <span>Tạo thẻ trích dẫn PNG</span>
+        </button>
+        <button type="button" id="act-toggle-zen" class="ios-action-btn">
+          <i data-lucide="book-open" class="w-4 h-4"></i>
+          <span id="act-toggle-zen-label">Chế độ đọc tập trung (Zen)</span>
+        </button>
         <button type="button" id="act-copy-citation" class="ios-action-btn">
           <i data-lucide="quote" class="w-4 h-4"></i>
           <span>Sao chép trích dẫn chuẩn học thuật</span>
@@ -1765,7 +2223,7 @@
           <div class="text-[13.5px] font-semibold">Kèm danh mục trích dẫn</div>
           <div class="text-[11.5px]" style="color: var(--ios-secondary);">Tùy chọn xuất kèm nguồn tài liệu tham khảo</div>
         </div>
-        <button id="toggle-print-citations" type="button" role="switch" aria-checked="false" class="ios-switch">
+        <button id="toggle-print-citations" type="button" role="switch" aria-checked="false" aria-label="Kèm danh mục trích dẫn khi in hoặc xuất PDF" class="ios-switch">
           <span class="ios-switch-thumb"></span>
         </button>
       </div>
@@ -1824,6 +2282,8 @@
       { id: 'le-tet', name: 'Lễ Tết', icon: 'sparkles', color: 'var(--ios-amber)', bg: 'var(--ios-amber-soft)' },
       { id: 'vong-doi', name: 'Vòng đời', icon: 'heart-handshake', color: 'var(--ios-jade)', bg: 'var(--ios-jade-soft)' },
       { id: 'giao-tiep', name: 'Cộng đồng', icon: 'users', color: 'var(--ios-indigo)', bg: 'var(--ios-indigo-soft)' },
+      { id: 'nghe-thuat', name: 'Diễn xướng', icon: 'music', color: 'var(--ios-tint)', bg: 'var(--ios-tint-soft)' },
+      { id: 'lang-nghe', name: 'Làng nghề', icon: 'palette', color: 'var(--ios-amber)', bg: 'var(--ios-amber-soft)' },
       { id: 'dan-toc', name: 'Các dân tộc', icon: 'mountain', color: 'var(--ios-jade)', bg: 'var(--ios-jade-soft)' }
     ];
 
@@ -3760,6 +4220,19 @@
       "le-cung-ong-ba-nam-bo": {"history": [{"period": "Thế kỷ XVII – XVIII", "detail": "Lưu dân Việt mang theo nếp giỗ chạp từ Bắc – Trung vào khai khẩn vùng Gia Định – Đồng bằng sông Cửu Long."}, {"period": "Thế kỷ XIX – XX", "detail": "Hình thành phong cách \"nhóm họ\" đặc trưng Nam Bộ cùng các món cúng mang đậm sản vật miệt vườn."}, {"period": "Đương đại", "detail": "Vẫn là dịp sum họp gia tộc quan trọng nhất trong năm tại miền Tây, kết nối con cháu đi làm ăn xa trở về."}], "folkQuote": {"verse": "Muốn ăn bông súng mắm kho / Thì vô Đồng Tháp ăn cho đã thèm / Đám giỗ miệt vườn vui thay / Nhóm họ từ sớm, sum vầy xóm giềng.", "context": "Dân ca & lời truyền miệng Nam Bộ", "note": "Phản ánh tinh thần cởi mở, hào sảng và tình làng nghĩa xóm nồng hậu trong mỗi dịp đám giỗ miền Tây."}, "regionalTable": [{"label": "Chiều hôm trước", "bac": "Lễ Tiên thường (nội bộ gia đình)", "trung": "Lễ Cáo giỗ (họ tộc)", "nam": "Buổi \"Nhóm họ\" đông vui cả xóm"}, {"label": "Món cúng đặc trưng", "bac": "Gà luộc, nem rán, canh măng miến", "trung": "Bánh ít, nem chả, thịt luộc mắm nêm", "nam": "Thịt kho hột vịt, canh khổ qua, bánh tét"}], "pastPresent": {"past": "Cả xóm tự tay gói hàng trăm đòn bánh tét, nấu nướng trên bếp củi suốt đêm trước ngày giỗ.", "present": "Nhiều gia đình đô thị đặt tiệc gọn nhẹ nhưng vùng miệt vườn vẫn giữ trọn nếp \"nhóm họ\" đầm ấm và mâm cúng đất đai."}},
       "tet-khu-cu-te-ha-nhi": {"history": [{"period": "Truyền thống lâu đời", "detail": "Gắn liền với kỹ nghệ canh tác ruộng bậc thang và hệ thống lịch nông nghiệp cổ của người Hà Nhì vùng cao Tây Bắc."}, {"period": "Thế kỷ XX – Nay", "detail": "Được bảo tồn nguyên vẹn tại Y Tý (Lào Cai) và Mường Tè (Lai Châu), trở thành nét son văn hóa vùng biên giới."}], "folkQuote": {"verse": "Tháng Sáu cấy xong nương lúa xanh / Cả bản dựng đu đón gió lành.", "context": "Lời hát dân ca mừng Tết Khu Cù Tê người Hà Nhì", "note": "Diễn tả niềm hân hoan sau những ngày lao động vất vả trên ruộng bậc thang và ước vọng mùa màng bội thu."}, "regionalTable": [{"label": "Thời điểm tổ chức", "bac": "Tháng 6 Âm lịch (Y Tý, Mường Tè)", "trung": "Không phổ biến", "nam": "Không phổ biến"}, {"label": "Trò chơi & ẩm thực", "bac": "Đánh đu dây, bập bênh, bánh dày nếp nương", "trung": "—", "nam": "—"}], "pastPresent": {"past": "Tổ chức thuần túy trong phạm vi từng bản người Hà Nhì sau khi hoàn tất vụ cấy tháng Sáu.", "present": "Mở rộng giao lưu văn hóa cộng đồng vùng cao Y Tý nhưng vẫn giữ nghiêm các nghi thức cúng rừng và giã bánh dày truyền thống."}},
       "le-mung-lua-moi-xo-dang": {"history": [{"period": "Truyền thống cổ truyền", "detail": "Hình thành cùng nghề trồng lúa rẫy trên dãy Trường Sơn – Bắc Tây Nguyên, gắn với tín ngưỡng vạn vật hữu linh."}, {"period": "Đương đại", "detail": "Được các buôn làng Xơ Đăng tại Kon Tum và Quảng Nam phục dựng, duy trì như biểu tượng bản sắc cộng đồng."}], "folkQuote": {"verse": "Lúa chín vàng nương đầy gùi mới / Ghè rượu cần thơm gọi buôn làng.", "context": "Lời khấn & dân ca mừng mùa người Xơ Đăng", "note": "Khẳng định niềm vui cộng đồng khi hạt thóc mới về kho và tinh thần sẻ chia no ấm của cư dân Tây Nguyên."}, "regionalTable": [{"label": "Không gian trung tâm", "bac": "Nhà sàn bản làng (Tết Cơm mới)", "trung": "Nhà rông nhánh Ca Dong (Quảng Nam)", "nam": "Nhà rông Xơ Đăng (Kon Tum)"}, {"label": "Lễ vật cốt lõi", "bac": "Cốm, xôi gạo mới", "trung": "Lúa rẫy, gà cúng, rượu cần", "nam": "Bó lúa nếp, cơm lam, ghè rượu cần & cồng chiêng"}], "pastPresent": {"past": "Diễn ra riêng lẻ ở từng gia đình rồi mới gộp thành lễ chung kéo dài nhiều ngày tại nhà rông.", "present": "Tổ chức tập trung gọn gàng, tiết kiệm hơn nhưng vẫn giữ nguyên hồn cốt rước lúa mới, uống rượu cần và múa xoang."}}
+    ,
+      "tranh-dan-gian-dong-ho": {"offerings":[{"item":"Giấy dó quét điệp","meaning":"Chất liệu giấy vỏ cây dó dẻo dai phủ bột vỏ sò điệp óng ánh — nền tảng tạo chiều sâu và độ bền trăm năm cho bản in."},{"item":"Bảng màu thảo mộc tự nhiên","meaning":"Màu vàng hoa hòe, đen than lá tre, đỏ sỏi son, xanh lá chàm — an toàn, hài hòa với tinh thần mộc mạc đồng bằng Bắc Bộ."},{"item":"Mâm lễ cúng Tổ nghề khắc ván","meaning":"Xôi gấc, gà luộc, trầu cau dâng tại đình làng Song Hồ tri ân các bậc tiền nhân giữ nghề in tranh dân gian."}],"folkQuote":{"verse":"Hỡi cô thắt lưng bao xanh / Có về làng Mái với anh thì về / Làng Mái có lịch có lề / Có sông tắm mát, có nghề làm tranh.","context":"Ca dao vùng Thuận Thành (Bắc Ninh) nhắc tên cổ làng Mái — Đông Hồ","note":"Cho thấy nghề khắc ván in tranh Tết từng là niềm tự hào đời sống và sinh kế tinh thần của cả cộng đồng làng cổ Kinh Bắc.","sourceId":"bvhttdl-dongho-battrang-roinuoc","chapter":"Hồ sơ Di sản Quốc gia — Tranh Đông Hồ"},"etiquette":{"shouldDo":"Chọn mua tranh từ nghệ nhân truyền thống, bảo quản nơi khô ráo tránh ẩm mốc và trân trọng giá trị tri thức khắc bản gỗ.","avoid":"Tránh đánh đồng tranh in công nghiệp trên giấy thường với tranh khắc gỗ ván điệp thủ công cổ truyền.","superstitionNote":"Tranh Tết Đông Hồ như Đám cưới chuột, Lợn đàn, Gà đại cát là ước vọng bình dị về no ấm, hòa thuận và trào phúng dân gian, không phải bùa chú mê tín."},"regionalTable":[{"label":"Dòng tranh đối chiếu","bac":"Đông Hồ (Bắc Ninh), Hàng Trống (Hà Nội), Kim Hoàng","trung":"Tranh làng Sình (Huế) gắn với lễ tế dân gian","nam":"Tranh kiếng (kính) Nam Bộ trang trí bàn thờ & nhà cổ"},{"label":"Chất liệu & kỹ thuật","bac":"Giấy dó điệp, ván khắc gỗ thị, màu thiên nhiên","trung":"Giấy dó mộc, quét màu tay theo lối vẽ nhanh","nam":"Vẽ ngược trên mặt kính kết hợp thếp kim tuyến rực rỡ"}],"historyTimeline":[{"era":"Thế kỷ XVI – XVII","detail":"Hình thành và phát triển mạnh tại làng Đông Hồ (làng Mái) bên bờ nam sông Đuống."},{"era":"Thế kỷ XIX – đầu XX","detail":"Thời kỳ cực thịnh với hàng trăm gia đình làm tranh phục vụ chợ Tết khắp đồng bằng Bắc Bộ."},{"era":"Đương đại (từ 2012)","detail":"Được công nhận Di sản Quốc gia (2012) và lập hồ sơ đề nghị UNESCO bảo vệ khẩn cấp."}]},
+      "nghe-gom-bat-trang": {"offerings":[{"item":"Bình men lam & đồ thờ gốm","meaning":"Sản phẩm tiêu biểu dâng đình và miếu Tổ lò, biểu thị lòng thành kính và tay nghề chuẩn mực của gia tộc làm gốm."},{"item":"Đất sét trắng Đông Triều & phù sa sông Hồng","meaning":"Hai nguồn đất cốt lõi kết hợp cùng tro trấu, vôi đá tạo cốt gốm bền chắc và sắc men ngọc, men rạn cổ kính."},{"item":"Mâm lễ cúng Tổ nghề lò gốm","meaning":"Xôi gấc, gà luộc, rượu trắng, trầu cau bày trước lò mới hoặc dịp hội làng mùng 15/2 Âm lịch."}],"folkQuote":{"verse":"Ước gì anh lấy được nàng / Để anh mua gạch Bát Tràng về xây.","context":"Ca dao cổ ca ngợi độ bền nổi tiếng của gạch và gốm Bát Tràng","note":"Gạch Bát Tràng từng lát sân đình, cung điện và đường làng khắp Bắc Bộ suốt nhiều thế kỷ nhờ nung già lửa.","sourceId":"bvhttdl-dongho-battrang-roinuoc","chapter":"Hồ sơ Di sản Quốc gia — Gốm Bát Tràng"},"etiquette":{"shouldDo":"Tôn trọng khu vực nung lò, giữ an toàn cho trẻ nhỏ quanh sản phẩm dễ vỡ và tìm hiểu câu chuyện từng dòng men cổ.","avoid":"Không chạm tay hoặc xô đẩy giá phơi gốm mộc chưa nung vì sản phẩm rất dễ nứt hỏng.","superstitionNote":"Tục cúng Tổ lò trước khi nổi lửa phản ánh tinh thần cẩn trọng, mong mẻ gốm thuận lợi và gắn kết thợ gốm — không nên hiểu theo hướng kiêng kỵ cực đoan."},"regionalTable":[{"label":"Trung tâm gốm tiêu biểu","bac":"Bát Tràng (Hà Nội), Chu Đậu (Hải Dương), Phù Lãng","trung":"Thanh Hà (Quảng Nam), Phước Tích (Huế), Bàu Trúc","nam":"Lái Thiêu (Bình Dương), Biên Hòa (Đồng Nai), Vĩnh Long"},{"label":"Đặc trưng men & dáng","bac":"Men lam, men rạn, men ngọc nung nhiệt độ cao","trung":"Gốm đất nung mộc, da lươn và hỏa biến tự nhiên","nam":"Gốm men xanh đồng Biên Hòa, chén đĩa hoa văn dân dã"}],"historyTimeline":[{"era":"Thế kỷ XIV – XV","detail":"Các dòng họ thợ gốm từ Thanh Hóa di cư ven sông Hồng, lập nên làng Bát Tràng trù phú."},{"era":"Thế kỷ XVI – XVIII","detail":"Gốm Bát Tràng vươn ra thương cảng Phố Hiến, Hội An và xuất khẩu sang Nhật Bản, Đông Nam Á."},{"era":"Đương đại","detail":"Chuyển sang lò gas sạch thân thiện môi trường, được vinh danh Di sản Quốc gia và điểm du lịch làng nghề tiêu biểu."}]},
+      "mua-roi-nuoc-bac-bo": {"offerings":[{"item":"Tượng gỗ sung phủ sơn ta","meaning":"Gỗ sung nhẹ, dễ nổi trên mặt nước và dễ đục đẽo; lớp sơn ta bảo vệ con rối bền màu sau hàng nghìn buổi diễn."},{"item":"Hệ thống sào, dây điều khiển ngầm","meaning":"Bí quyết cơ khí dân gian ẩn dưới mặt nước ao đình, tạo chuyển động sinh động cho rồng, phượng, cá chép."},{"item":"Mâm lễ khai thủy đình","meaning":"Hương hoa, trầu cau dâng Thành hoàng làng trước mùa diễn hội xuân để cầu biểu diễn thuận lợi."}],"folkQuote":{"verse":"Rối bơi giữa chốn thủy đình / Chú Tễu cười giòn kể chuyện quê mình.","context":"Câu hát dân gian mở màn không gian rối nước đồng bằng Bắc Bộ","note":"Chú Tễu là nhân vật người kể chuyện bình dân giàu óc hài hước, tượng trưng cho tiếng nói hóm hỉnh và tinh thần lạc quan của nhà nông.","sourceId":"bvhttdl-dongho-battrang-roinuoc","chapter":"Hồ sơ Di sản Quốc gia — Múa rối nước"},"etiquette":{"shouldDo":"Vỗ tay cổ vũ theo nhịp trống chầu, giữ trật tự và không chiếu đèn flash trực diện vào mặt nước gây chói mắt nghệ nhân sau buồng trò.","avoid":"Tránh tò mò rọi đèn hoặc bước xuống khu vực điều khiển ngầm sau mành tre.","superstitionNote":"Múa rối nước vốn là sân khấu dân gian tái hiện lao động nông nghiệp và truyền thuyết lịch sử, không gắn với yếu tố huyền bí hay bói toán."},"regionalTable":[{"label":"Không gian biểu diễn","bac":"Thủy đình giữa ao làng Bắc Bộ & nhà hát chuyên nghiệp Hà Nội","trung":"Giao lưu lưu diễn tại các kỳ Festival Huế & Đà Nẵng","nam":"Nhà hát múa rối nước TP. Hồ Chí Minh & không gian văn hóa Nam Bộ"},{"label":"Phường rối tiêu biểu","bac":"Đào Thục (Đông Anh), Nguyên Xá, Nam Chấn, Thăng Long","trung":"Tích hợp tích trò tuồng, ca dân gian khi trình diễn","nam":"Đổi mới kịch bản sinh thái sông nước, phục vụ thiếu nhi & du khách"}],"historyTimeline":[{"era":"Thời Lý (thế kỷ XI – XII)","detail":"Bia Sùng Thiện Diên Linh (1121) ghi nhận rõ các tích múa rối nước mừng thọ nhà vua."},{"era":"Thời Lê – Nguyễn","detail":"Lan rộng thành các phường rối làng xã gắn chặt với lễ hội đình làng đồng bằng sông Hồng."},{"era":"Đương đại","detail":"Được công nhận Di sản Quốc gia (2012) và trở thành nghệ thuật đối ngoại văn hóa đặc sắc của Việt Nam."}]},
+      "nha-nhac-cung-dinh-hue": {"offerings":[{"item":"Biên chế Đại nhạc & Tiểu nhạc","meaning":"Hệ thống nhạc khí bác học gồm kèn bầu, trống, đàn tỳ bà, đàn nhị, đàn tranh tạo âm hưởng trang nghiêm lễ nghi triều đình."},{"item":"Trang phục lễ nhạc đỏ – vàng","meaning":"Áo dài lễ truyền thống của nhạc công thể hiện sự chuẩn mực và tính tôn nghiêm nơi cung điện."},{"item":"Lễ tế giao & miếu điện","meaning":"Không gian hành lễ gắn với Đại nội Huế, đàn Nam Giao và lễ tế tổ tiên hoàng triều xưa."}],"folkQuote":{"verse":"Nghe chuông Thiên Mụ, canh gà Thọ Xương / Khúc Nhã nhạc vọng bên dòng Hương.","context":"Cảm hứng văn hóa về âm thanh lễ nhạc bác học xứ Cố đô","note":"Nhã nhạc nghĩa là “âm nhạc tao nhã”, từng giữ vai trò nhạc lễ quốc gia suốt nhiều triều đại phong kiến Việt Nam.","sourceId":"unesco-nhanhac-2003","chapter":"Hồ sơ UNESCO 2003 — Nhã nhạc Huế"},"etiquette":{"shouldDo":"Giữ im lặng, ăn mặc lịch sự khi dự buổi diễn tại Nhà hát Duyệt Thị Đường và lắng nghe trọn vẹn từng bài bản cổ.","avoid":"Tránh nói chuyện riêng hoặc quay phim bật đèn sáng trong không gian diễn xướng cung đình.","superstitionNote":"Âm nhạc cung đình đề cao trật tự lễ nghi và sự hài hòa âm dương trong nghệ thuật, không hàm chứa thực hành mê tín."},"regionalTable":[{"label":"Vai trò & sắc thái","bac":"Nhạc lễ đình đền, tế Giao & Chèo cổ Bắc Bộ","trung":"Nhã nhạc cung đình Huế đạt đỉnh cao chuẩn mực bác học","nam":"Ảnh hưởng sâu đậm sang Nhạc lễ Nam Bộ và Đờn ca tài tử"},{"label":"Không gian bảo tồn","bac":"Viện Âm nhạc & các đoàn nghệ thuật dân tộc Hà Nội","trung":"Nhà hát Duyệt Thị Đường (Đại nội Huế), Festival Huế","nam":"Các ban nhạc lễ đình thần và giới nghiên cứu cổ nhạc phương Nam"}],"historyTimeline":[{"era":"Thế kỷ XV (thời Lê sơ)","detail":"Chuẩn hóa quy chế nhạc lễ quốc gia (Đại nhạc, Tiểu nhạc) tại kinh thành Thăng Long."},{"era":"Thế kỷ XIX (triều Nguyễn)","detail":"Đạt độ hoàn chỉnh rực rỡ nhất tại kinh đô Huế với hàng trăm bài bản và vũ khúc cung đình."},{"era":"Năm 2003 – nay","detail":"Di sản văn hóa phi vật thể ĐẦU TIÊN của Việt Nam được UNESCO ghi danh (Kiệt tác 2003, Đại diện 2008)."}]},
+      "ca-tru-hat-a-dao": {"offerings":[{"item":"Đàn đáy ba dây cần dài","meaning":"Nhạc cụ độc đáo chỉ có ở Việt Nam với thùng đàn hình thang không đáy, đệm giọng trầm sâu cho đào nương."},{"item":"Phách tre & trống chầu","meaning":"Bộ gõ chuẩn nhịp do đào nương gõ phách và quan viên cầm chầu đánh giá tài nghệ câu hát."},{"item":"Lễ dâng hương Tổ nghề Giáo phường","meaning":"Tưởng nhớ Đinh Dự – Bạch Hoa công chúa tại các giáo phường Ca trù trước khi mở canh hát cửa đình."}],"folkQuote":{"verse":"Nghe hát ả đào mà biết phép / Gõ trống chầu mới thấu lòng thơ.","context":"Quan niệm thưởng thức bác học của giới tao nhân mặc khách khi nghe Ca trù","note":"Trong Ca trù, người nghe cầm trống chầu không chỉ giữ nhịp mà còn trực tiếp đối thoại nghệ thuật với ca nương qua từng tiếng “tom, chát”.","sourceId":"unesco-catru-2009","chapter":"Hồ sơ UNESCO 2009 — Ca trù"},"etiquette":{"shouldDo":"Lắng nghe tinh tế kỹ thuật ém hơi, nhả chữ, nảy hạt và tôn trọng nghệ nhân lớn tuổi đang truyền nghề.","avoid":"Tránh hiểu sai Ca trù thành hình thức giải trí xô bồ hay đánh giá vội vàng khi chưa nghe đúng thể cách cổ.","superstitionNote":"Hát cửa đình là nghi thức nghệ thuật – tín ngưỡng trang trọng chúc tụng Thành hoàng làng, không có yếu tố mê tín."},"regionalTable":[{"label":"Không gian trình diễn","bac":"Cửa đình, nhà thờ tổ & phòng trà cổ phố cổ Hà Nội, Bắc Ninh, Hải Phòng","trung":"Ca trù Cổ Đạm (Hà Tĩnh) & giao thoa thính phòng Nghệ Tĩnh","nam":"Các câu lạc bộ giao lưu di sản tại TP. Hồ Chí Minh"},{"label":"Đặc trưng nghệ thuật","bac":"Chuẩn mực hát nói, mưỡu, thét nhạc & phép gõ trống chầu","trung":"Đậm chất trữ tình, hào sảng miền gió Lào cát trắng","nam":"Lan tỏa qua giảng dạy âm nhạc dân tộc và đêm diễn chuyên đề"}],"historyTimeline":[{"era":"Thế kỷ XV","detail":"Hình thành rõ hệ thống Giáo phường chuyên nghiệp với lối hát cửa đình và hát chúc hỗ."},{"era":"Thế kỷ XVIII – XIX","detail":"Hưng thịnh đỉnh cao nhờ thể thơ hát nói của các danh sĩ như Nguyễn Công Trứ, Cao Bá Quát, Dương Khuê."},{"era":"Năm 2009 – nay","detail":"UNESCO ghi danh Danh sách Di sản cần bảo vệ khẩn cấp; hàng chục câu lạc bộ trẻ đang nỗ lực truyền dạy."}]},
+      "le-hoi-giong-phu-dong": {"offerings":[{"item":"Giò hoa tre & ngựa sắt mô hình (Đền Sóc)","meaning":"Tám lễ vật dâng Thánh Gióng, gợi nhớ bó tre đằng ngà nhổ đánh giặc Ân và chí khí tuổi trẻ bảo vệ non sông."},{"item":"Mâm cơm cà đạm bạc (Đền Phù Đổng)","meaning":"Món ăn dân dã nuôi Gióng lớn nhanh như thổi, nhắc lại gốc gác bình dị của người anh hùng làng quê."},{"item":"Chiếu hoa & cờ lệnh ngũ sắc","meaning":"Đạo cụ trung tâm trong kịch trường dân gian bãi Đống Đàm và Soi Bia tái hiện thế trận cổ."}],"folkQuote":{"verse":"Ai ơi mùng chín tháng tư / Không đi hội Gióng cũng hư mất đời.","context":"Câu ca cổ vùng Kinh Bắc – Gia Lâm nhắc nhớ đại lễ hội mùa hạ","note":"Khẳng định vị thế hàng đầu của Hội Gióng trong ký ức lịch sử và đời sống tinh thần vùng châu thổ sông Hồng.","sourceId":"unesco-hoigiong-2010","chapter":"Hồ sơ UNESCO 2010 — Hội Gióng"},"etiquette":{"shouldDo":"Giữ trật tự, tuân theo phân luồng lễ rước kiệu và tôn trọng nghi thức trang nghiêm của các vai diễn cộng đồng.","avoid":"Tuyệt đối không chen lấn, giằng xé hoặc tranh cướp lộc hoa tre, chiếu hoa gây mất an toàn.","superstitionNote":"Xin lộc hoa tre hay mảnh chiếu là mong chia sẻ khí phách dũng cảm và bình an, không phải vật đảm bảo phát tài nếu thiếu nỗ lực lao động."},"regionalTable":[{"label":"Thời điểm chính hội","bac":"Đền Sóc (6–8/1 ÂL) & Đền Phù Đổng (7–9/4 ÂL) — Hà Nội","trung":"Không tổ chức đại lễ chính; phổ biến qua giáo dục & sân khấu tuồng","nam":"Tưởng niệm biểu tượng Thánh Gióng tại một số đền thờ Quốc Tổ & lễ văn hóa"},{"label":"Hình thức thể hiện","bac":"Diễn trận quy mô lớn với 28 cô tướng, ông Hiệu cờ, Hiệu trống","trung":"Sân khấu hóa huyền tích trong trường học và lễ hội lịch sử","nam":"Tái hiện qua triển lãm, văn học dân gian và nhạc kịch học đường"}],"historyTimeline":[{"era":"Thời Hùng Vương (huyền tích)","detail":"Khởi nguồn từ huyền tích cậu bé làng Gióng vươn vai thành tráng sĩ đánh tan giặc Ân."},{"era":"Thế kỷ XI (thời Lý Thái Tổ)","detail":"Triều đình phong tước Phù Đổng Thiên Vương, xây dựng quy mô kiến trúc đền Phù Đổng và chuẩn hóa đại lễ."},{"era":"Năm 2010 – nay","detail":"UNESCO ghi danh Di sản văn hóa phi vật thể đại diện của nhân loại, thu hút đông đảo khách hành hương."}]},
+      "tuc-nhuom-rang-den": {"offerings":[{"item":"Nhựa cánh kiến đỏ tán mịn","meaning":"Nguyên liệu tạo lớp nền đỏ nâu bền chắc bám men răng trong công đoạn đầu (“nhuộm đỏ”)."},{"item":"Phèn đen & nhựa gáo dừa đốt","meaning":"Lớp thuốc hoàn thiện giúp hàm răng chuyển sắc đen bóng đều như hạt na và bền màu nhiều năm."},{"item":"Khay trầu cau têm cánh phượng","meaning":"Gắn bó mật thiết với thẩm mỹ răng đen môi hồng của phụ nữ Việt cổ truyền trong lễ nghi và giao tiếp."}],"folkQuote":{"verse":"Răng đen hạt na, nụ cười duyên dáng / Nhai miếng trầu thơm thấm tình quê hương.","context":"Quan niệm thẩm mỹ cổ truyền đồng bằng Bắc Bộ xưa","note":"Đối chiếu cùng câu thơ nổi tiếng của Hoàng Cầm (“Những cô hàng xén răng đen / Cười như mùa thu tỏa nắng”) cho thấy vẻ đẹp chuẩn mực của một thời lịch sử.","sourceId":"pkb-1915","chapter":"Phong tục trong gia tộc & xã hội"},"etiquette":{"shouldDo":"Bày tỏ thái độ trân trọng, lễ phép khi gặp các cụ bà hoặc đồng bào dân tộc thiểu số còn giữ tục nhuộm răng đen.","avoid":"Không bình luận chê bai hoặc chụp ảnh cận mặt người lớn tuổi mà chưa xin phép.","superstitionNote":"Đây là tập quán thẩm mỹ và bảo vệ răng miệng tự nhiên của tiền nhân, hoàn toàn không gắn với yếu tố ma thuật hay bùa ngải."},"regionalTable":[{"label":"Mức độ bảo lưu","bac":"Còn ở một số cụ bà cao tuổi nông thôn & người Thái, Mường, Dao","trung":"Từng phổ biến rộng thế kỷ XIX–XX; nay chủ yếu lưu trong tư liệu & ảnh cổ","nam":"Chuyển đổi sang thẩm mỹ răng trắng sớm từ đầu thế kỷ XX do giao lưu đô thị"},{"label":"Ý nghĩa xã hội","bac":"Gắn với lễ trưởng thành tuổi cập kê và nếp trầu cau","trung":"Gắn với lễ cưới hỏi, giao tế xóm làng xứ Thanh – Nghệ – Huế","nam":"Ký ức văn hóa lớp cư dân khẩn hoang Nam Bộ thế kỷ XVIII"}],"historyTimeline":[{"era":"Thời Đông Sơn (2.000+ năm trước)","detail":"Khảo cổ học phát hiện di cốt cư dân Việt cổ mang dấu vết nhuộm răng và ăn trầu sớm."},{"era":"Thế kỷ XIX – đầu XX","detail":"Phan Kế Bính ghi chép tỉ mỉ quy trình nhuộm bằng cánh kiến và phèn đen như một chuẩn mực toàn dân."},{"era":"Giữa thế kỷ XX – nay","detail":"Dần mai một trong đời sống đô thị, nhưng vẫn được nghiên cứu và tôn vinh như di sản nhân học quý báu."}]},
+      "tuc-xong-dat-mung-tuoi": {"offerings":[{"item":"Khay mứt Tết & ấm trà sen nóng","meaning":"Đón vị khách đầu năm bằng hơi ấm, vị ngọt thanh biểu trưng cho khởi đầu thuận hòa, hiếu khách."},{"item":"Phong bao lì xì đỏ đựng tiền mới","meaning":"Sắc đỏ cát tường tượng trưng cho phúc lành và lời chúc bình an gửi trao ông bà, cha mẹ và trẻ nhỏ."},{"item":"Đĩa trầu cau & hương hoa gia tiên","meaning":"Thắp nén hương kính báo tổ tiên trước khi xuất hành chúc Tết họ hàng ngày Mùng Một."}],"folkQuote":{"verse":"Mùng Một Tết cha, Mùng Hai Tết mẹ, Mùng Ba Tết thầy.","context":"Tục ngữ Việt Nam định hình đạo lý chúc Tết ba ngày đầu năm","note":"Nhấn mạnh trật tự tri ân cội nguồn (nội tộc, ngoại tộc và thầy cô dạy dỗ) làm trọng tâm của văn hóa xuất hành đầu xuân.","sourceId":"ta-1997","chapter":"Hội hè đình đám & Lễ Tết"},"etiquette":{"shouldDo":"Mừng tuổi ông bà cha mẹ trước rồi mới đến trẻ nhỏ; nhận bao lì xì bằng hai tay kèm lời chúc trân trọng.","avoid":"Không mở bao lì xì kiểm tiền ngay trước mặt người trao, không so bì mệnh giá.","superstitionNote":"Việc chọn người xông đất hợp tuổi chỉ nhằm tạo tâm lý an yên và lạc quan đầu năm; sự thịnh vượng thực sự đến từ lao động chăm chỉ và hòa khí gia đình."},"regionalTable":[{"label":"Nếp xông đất","bac":"Rất kỹ chọn người hợp tuổi, gia đạo êm ấm đến xông nhà ngắn gọn","trung":"Chuộng không khí trang trọng, lời chúc mực thước, đi lễ chùa sớm","nam":"Phóng khoáng, nhiều nhà tự xông đất sau lễ chùa Giao thừa"},{"label":"Tục lì xì đầu xuân","bac":"Mừng tuổi kèm câu chúc chữ Hán–Nôm hoặc thơ xuân ngắn","trung":"Chuộng phong bao thư pháp trang nhã, kín đáo tình cảm","nam":"Lì xì rộn ràng cho cả con cháu và khách ghé thăm ngày Tết"}],"historyTimeline":[{"era":"Thời phong kiến (Lê – Nguyễn)","detail":"Hình thành nếp mừng tuổi (khai tuế) bằng tiền kẽm mới buộc chỉ đỏ và lễ bái gia tiên sáng Mùng Một."},{"era":"Đầu thế kỷ XX","detail":"Phan Kế Bính ghi lại đầy đủ lệ xông đất, chọn hướng xuất hành (Hỷ thần, Tài thần) trong gia phong Việt."},{"era":"Đương đại","detail":"Gìn giữ rộng rãi khắp ba miền và cộng đồng người Việt hải ngoại như nét đẹp gắn kết thế hệ."}]},
+      "le-ta-dat-cuoi-nam": {"offerings":[{"item":"Gà trống luộc ngậm hoa hồng","meaning":"Lễ vật trang trọng dâng trước án Thổ Công, biểu tượng cho sinh khí mạnh mẽ và khởi đầu trọn vẹn."},{"item":"Đĩa xôi gấc, trầu cau & rượu trắng","meaning":"Tạo sự đủ đầy âm dương, màu đỏ của gấc tượng trưng cho phúc lộc và lời cảm tạ bình an cả năm."},{"item":"Gạo muối, trà sen & hoa cúc vàng","meaning":"Vật phẩm thanh sạch dâng Long Mạch – Thổ Địa, thể hiện lòng biết ơn đất đai đã nuôi dưỡng gia đình."}],"folkQuote":{"verse":"Đất có Thổ Công, sông có Hà Bá.","context":"Tục ngữ Việt Nam về ý thức kính trọng không gian cư trú và thiên nhiên","note":"Cho thấy Lễ Tạ đất cuối năm không chỉ là nghi thức tôn giáo mà là cách con người nhìn lại và tri ân mảnh đất, mái nhà mình gắn bó.","sourceId":"ta-1997","chapter":"Nếp cũ — Tín ngưỡng Việt Nam"},"etiquette":{"shouldDo":"Hoàn tất lễ Tạ đất từ sau mùng 10 đến trước 23 tháng Chạp; dọn nhà sạch sẽ và tự hành lễ với lòng thành kính.","avoid":"Không đốt quá nhiều hình nhân, vàng mã gây lãng phí, ô nhiễm khói bụi và nguy cơ hỏa hoạn.","superstitionNote":"Gia chủ hoàn toàn có thể tự khấn lễ Tạ đất tại nhà một cách giản dị, không bắt buộc phải thuê thầy cúng hay bày mâm lễ quá tốn kém."},"regionalTable":[{"label":"Thời điểm hành lễ","bac":"Trung tuần tháng Chạp (trước ngày 23 Ông Công Ông Táo)","trung":"Tháng Chạp kết hợp dịp chạp mả (tảo mộ cuối năm)","nam":"Tháng Chạp hoặc mùng 9–10 tháng Giêng cúng Đất đai – Thổ Địa"},{"label":"Lễ vật phổ biến","bac":"Gà luộc, xôi gấc, trầu cau, gạo muối, hoa cúc vàng","trung":"Mâm cơm mặn tươm tất, bánh ít/bánh chưng, trà rượu","nam":"Gà luộc hoặc heo quay, xôi chè, bông vạn thọ, hoa cúc"}],"historyTimeline":[{"era":"Nền tảng nông nghiệp cổ","detail":"Khởi nguồn từ tín ngưỡng thờ thần Đất (Thổ Công, Thổ Địa) gắn với định canh định cư làng xã."},{"era":"Thời Lê – Nguyễn","detail":"Chuẩn hóa nghi lễ Hoàn long mạch, Tạ đất cuối năm đặc biệt với nhà có xây sửa, động thổ trong năm."},{"era":"Đương đại","detail":"Được duy trì gọn nhẹ, tiết độ tại cả gia đình thành thị lẫn nông thôn như bước khép lại năm cũ an hòa."}]},
+      "nghe-gom-bau-truc-cham": {"offerings":[{"item":"Đất sét sông Quao pha cát mịn","meaning":"Chất liệu nguyên bản chỉ có tại vùng hạ lưu sông Quao (Ninh Thuận), giúp sản phẩm chịu nhiệt và giữ độ bền cao."},{"item":"Vòng tre, vỏ sò & đá cuội","meaning":"Dụng cụ tạo hình, khắc hoa văn sóng nước – chữ S và miết láng thân gốm thay cho máy móc công nghiệp."},{"item":"Lễ cúng Tổ nghề Pô Klông Chank","meaning":"Nghi lễ tri ân vị thần dạy nghề gốm trong cộng đồng người Chăm làng Bàu Trúc mỗi dịp Katê."}],"folkQuote":{"verse":"Tay làm chân xoay quanh khối đất / Lửa trời nhuộm sắc gốm Bàu Trúc xưa.","context":"Mô tả dân gian về kỹ thuật nặn tay đi giật lùi và nung lộ thiên không bàn xoay","note":"Đây là một trong số ít làng gốm tiền sử còn sống sót ở Đông Nam Á, truyền nghề nghiêm ngặt theo dòng mẫu hệ từ mẹ sang con gái.","sourceId":"unesco-gombautruc-2022","chapter":"Hồ sơ UNESCO 2022 — Gốm Chăm"},"etiquette":{"shouldDo":"Xin phép nghệ nhân trước khi quay phim cận cảnh và tìm hiểu quy ước cộng đồng trước khi tham quan bãi nung gốm.","avoid":"Không giẫm đạp lên khu vực phơi gốm mộc hoặc tự ý sờ vào sản phẩm vừa nung còn nóng.","superstitionNote":"Phân công lao động nam lấy đất – nữ nặn gốm bắt nguồn từ truyền thống mẫu hệ Chăm, mang giá trị gìn giữ ký ức gia tộc hơn là điều cấm kỵ."},"regionalTable":[{"label":"Kỹ thuật tạo hình","bac":"Bàn xoay tay hoặc khuôn đổ tại Bát Tràng, Chu Đậu","trung":"Không bàn xoay — nghệ nhân nữ đi giật lùi tại Bàu Trúc","nam":"Bàn xoay cơ và đổ khuôn tại Lái Thiêu, Biên Hòa"},{"label":"Kỹ thuật nung & màu","bac":"Lò nung kín tráng men lam, men rạn, men ngọc","trung":"Nung lộ thiên bằng rơm củi, vẩy nước vỏ hạt điều hỏa biến","nam":"Lò bầu, lò gas tráng men xanh đồng và màu tươi sáng"}],"historyTimeline":[{"era":"Thế kỷ XII (làng cổ Hamu Crok)","detail":"Kỹ thuật nặn tay không bàn xoay hình thành gắn với vương triều Chămpa cổ đại."},{"era":"Thế kỷ XIX – XX","detail":"Bảo lưu liên tục trong các gia đình mẫu hệ tại Bàu Trúc (Ninh Thuận) và Bình Đức (Bình Thuận)."},{"era":"Năm 2022 – nay","detail":"UNESCO ghi danh Danh sách Di sản văn hóa phi vật thể cần bảo vệ khẩn cấp của nhân loại."}]},
+      "le-hoi-dua-voi-buon-don": {"offerings":[{"item":"Ba ché rượu cần & trái cây rừng","meaning":"Chuối, mía, dưa hấu đặt trước mặt voi như lời chúc sức khỏe và sự sẻ chia của gia đình chủ voi."},{"item":"Tấm thổ cẩm M'nông – Ê Đê","meaning":"Khoác trang trọng lên lưng voi trong ngày lễ, tôn vinh voi như thành viên chính thức trong buôn làng."},{"item":"Dàn chiêng đồng Tây Nguyên","meaning":"Âm thanh kết nối thần linh (Yang) cầu cho đàn voi luôn hiền hòa, tránh bệnh tật và trường thọ."}],"folkQuote":{"verse":"Voi là bạn lớn của nhà / Uống chung ché rượu, hát ca dưới trời.","context":"Quan niệm ứng xử nhân hậu của đồng bào M'nông bên dòng Sêrêpốk","note":"Luật tục Tây Nguyên xem voi nhà là tài sản tinh thần quý giá: có lễ nhập buôn, lễ cúng sức khỏe và cả lễ tiễn biệt trang nghiêm khi voi mất.","sourceId":"vien-vanhoa-taynguyen-hagiang","chapter":"Tri thức thuần dưỡng voi Buôn Đôn"},"etiquette":{"shouldDo":"Ưu tiên các hoạt động quan sát, dự lễ cúng sức khỏe và tiệc hoa quả thân thiện với voi thay vì dịch vụ cưỡi voi.","avoid":"Không la hét, chạy lại gần bất ngờ hoặc bật đèn flash khi chụp ảnh khiến voi hoảng sợ.","superstitionNote":"Lễ cúng sức khỏe cho voi thực chất là nghi thức chăm sóc tinh thần gắn kết chủ – nài – buôn làng với công tác bảo tồn voi nhà, không phải mê tín."},"regionalTable":[{"label":"Không gian văn hóa voi","bac":"Lưu giữ qua sử liệu, bảo tàng và triển lãm di sản tại Hà Nội","trung":"Tâm điểm tại Buôn Đôn & huyện Lắk (Đắk Lắk) mùa hoa cà phê tháng 3","nam":"Du lịch sinh thái – văn hóa kết nối từ TP. Hồ Chí Minh lên Tây Nguyên"},{"label":"Hình thức lễ hội hiện đại","bac":"Truyền thông giáo dục bảo tồn động vật hoang dã","trung":"Chuyển từ đua voi chạy sức sang lễ cúng sức khỏe & buffet trái cây","nam":"Đẩy mạnh trải nghiệm quan sát tự nhiên và bảo vệ phúc lợi động vật"}],"historyTimeline":[{"era":"Thế kỷ XIX","detail":"Buôn Đôn nổi tiếng khắp vùng với tri thức thuần dưỡng voi rừng và nhân vật Khun Yu Nốp."},{"era":"Cuối thế kỷ XX","detail":"Hội đua voi Buôn Đôn trở thành lễ hội văn hóa lớn nhất mùa xuân của tỉnh Đắk Lắk."},{"era":"Thập niên 2020 – nay","detail":"Chuyển đổi mạnh mẽ sang mô hình lễ hội thân thiện với voi, đặt bảo tồn và nhân đạo lên hàng đầu."}]},
+      "le-hoi-cho-tinh-khau-vai": {"offerings":[{"item":"Hương hoa, bánh dày & rượu ngô men lá","meaning":"Lễ vật mộc mạc dâng Miếu Ông – Miếu Bà tưởng nhớ tình yêu thủy chung của chàng Ba và nàng Út."},{"item":"Trang phục thổ cẩm ngày hội","meaning":"Người Nùng, Giáy, Mông, Lô Lô mặc bộ váy áo đẹp nhất vượt núi trẩy hội như dịp tôn vinh bản sắc cộng đồng."},{"item":"Khèn Mông & làn điệu hát giao duyên","meaning":"Ngôn ngữ tâm tình tự nhiên giữa núi đá tai mèo thay cho lời nói trực tiếp."}],"folkQuote":{"verse":"Mùa hoa gạo nở đỏ sườn đèo / Hai bảy tháng Ba lại hẹn nhau về.","context":"Hẹn ước năm một lần của phiên chợ phong lưu trăm năm tại Khâu Vai","note":"Thể hiện tinh thần vị tha, trân trọng ký ức cũ mà vẫn giữ trọn vẹn trách nhiệm và hạnh phúc gia đình hiện tại.","sourceId":"vien-vanhoa-taynguyen-hagiang","chapter":"Hồ sơ Di sản Quốc gia 2021 — Chợ tình Khâu Vai"},"etiquette":{"shouldDo":"Giữ thái độ tôn trọng, giữ khoảng cách lịch sự khi đồng bào đang trò chuyện riêng tư và tìm hiểu kỹ giá trị nhân văn phiên chợ.","avoid":"Không trêu đùa khiếm nhã, không gán ghép góc nhìn ghen tuông hoặc thương mại hóa câu chuyện tình cảm của đồng bào.","superstitionNote":"Thắp hương tại Miếu Ông – Miếu Bà mang ý nghĩa tưởng nhớ chuyện tình đẹp và gửi gắm lời chúc thuận hòa, không phải phép bùa ép duyên."},"regionalTable":[{"label":"Không gian giao duyên tương đồng","bac":"Chợ tình Khâu Vai (Hà Giang), Chợ tình Sa Pa, hát canh Quan họ Bắc Ninh","trung":"Hội Bài Chòi & lễ hội mùa xuân hát đối đáp vùng Trường Sơn","nam":"Hát đối giao duyên miệt vườn & sinh hoạt Đờn ca tài tử đêm trăng"},{"label":"Thời điểm tổ chức","bac":"Duy nhất 26–27 tháng 3 Âm lịch hằng năm tại Mèo Vạc","trung":"Phổ biến từ mùng 1 đến hết tháng Giêng Âm lịch","nam":"Linh hoạt theo mùa lễ Kỳ Yên và đêm rằm nông nhàn"}],"historyTimeline":[{"era":"Năm 1919 (hơn 100 năm trước)","detail":"Hình thành phiên chợ phong lưu 27/3 Âm lịch gắn với truyền thuyết chàng Ba (Nùng) và nàng Út (Giáy)."},{"era":"Cuối thế kỷ XX","detail":"Được phục dựng, giữ gìn cùng lễ dâng hương Miếu Ông – Miếu Bà giữa cao nguyên đá Đồng Văn."},{"era":"Năm 2021 – nay","detail":"Bộ VHTTDL ghi danh Di sản văn hóa phi vật thể quốc gia — biểu tượng nhân văn vùng Đông Bắc."}]}
     };
 
     const CUSTOM_PRAYERS = window.NEPVIET_DATA.CUSTOM_PRAYERS;
@@ -3814,6 +4287,7 @@
       {"month": "Tháng 2 – Tháng 3 Dương lịch", "season": "xuan", "title": "Lễ Cúng Bến nước Ê Đê & Lễ Bỏ mả Pơ thi", "customId": "le-cung-ben-nuoc-e-de", "desc": "Mùa lễ hội nông nhàn Tây Nguyên tri ân nguồn nước và tiễn biệt linh hồn.", "quickPrep": "Máng tre mới, ché rượu cần, quả bầu lấy nước"},
       {"month": "12 Tháng Tám (và theo từng nghề)", "season": "thu", "title": "Giỗ Tổ nghề truyền thống & Sân khấu", "customId": "gio-to-nghe-truyen-thong", "desc": "Tri ân các vị Tiên sư khai sáng làng nghề thủ công và nghệ thuật dân tộc.", "quickPrep": "Sản phẩm tiêu biểu của nghề, hương hoa, trầu cau"},
       {"month": "Rằm Tháng Mười", "season": "dong", "title": "Lễ hội Ok Om Bok (Cúng Trăng & Đua ghe Ngo)", "customId": "le-hoi-ok-om-bok-khmer", "desc": "Đêm cúng Trăng, nghi thức đút cốm dẹp và giải đua ghe Ngo của người Khmer Nam Bộ.", "quickPrep": "Cốm dẹp trộn dừa, chuối, khoai, đèn nước Lôiprotip"},
+      {"month": "Trung tuần Tháng Chạp (trước 23/12)", "season": "dong", "title": "Lễ Tạ đất cuối năm (Tạ Thổ Công)", "customId": "le-ta-dat-cuoi-nam", "desc": "Tri ân Thổ Công, Long Mạch đã che chở gia đạo suốt một năm trước khi tiễn Ông Táo.", "quickPrep": "Gà trống luộc, xôi gấc, trầu cau, gạo muối, hoa cúc vàng"},
       {"month": "23 – 30 Tháng Chạp", "season": "dong", "title": "Chợ phiên & Chợ Tết cổ truyền", "customId": "cho-phien-cho-tet", "desc": "Không gian mua sắm lá dong, hoa đào, mai vàng và gặp gỡ cuối năm.", "quickPrep": "Lá dong, gạo nếp, cành đào/mai, mâm ngũ quả"}
     ];
 
@@ -3833,7 +4307,8 @@
   "tho-cung-to-tien": "Hương đèn, trà nóng, trầu cau, mâm cơm giản dị đúng sở thích người mất",
   "sinh-con-day-thang-thoi-noi": "12 chén chè, 12 đĩa xôi gấc, 1 tô chè lớn, hoa tươi",
   "cuoi-hoi-truyen-thong": "Tráp trầu cau, bánh cốm/phu thê, chè sen, rượu lễ",
-  "dong-tho-nhap-trach": "Hương hoa, ngũ quả, trầu cau, bếp lửa hoặc ấm nước đun sôi"
+  "dong-tho-nhap-trach": "Hương hoa, ngũ quả, trầu cau, bếp lửa hoặc ấm nước đun sôi",
+  "le-ta-dat-cuoi-nam": "Gà trống luộc ngậm hoa hồng, xôi gấc, trầu cau, gạo muối, hoa cúc vàng"
 };
 
     // =========================================================================
@@ -3908,7 +4383,7 @@
       'tin-nguong-tho-mau': 'le-nguyen',
       'ong-cong-ong-tao': 'le-nguyen',
       'tuc-xong-dat-mung-tuoi': 'le-nguyen',
-      'tet-thuong-nguyen-cung-sao': 'le-nguyen',
+      'le-ta-dat-cuoi-nam': 'le-nguyen',
       'cuoi-hoi-truyen-thong': 'le-nguyen',
       'sinh-con-day-thang-thoi-noi': 'le-nguyen',
       'tuc-mung-tho': 'le-nguyen',
@@ -3947,6 +4422,8 @@
       selectedCustomId: 'tho-cung-to-tien',
       searchQuery: '',
       selectedCategory: 'all',
+      quickFilter: 'all',
+      mapExpanded: false,
       selectedRegionTab: 'bac',
       compareRegions: false,
       selectedEraFilter: 'all',
@@ -3966,8 +4443,16 @@
       sepiaMode: false,
       savedSubTab: 'bookmarks',
       lunarLookupIso: '',
+      lunarConvDir: 's2l',
+      lunarRevDay: (new Date()).getDate(),
+      lunarRevMonth: (new Date()).getMonth() + 1,
+      lunarRevYear: (new Date()).getFullYear(),
+      lunarRevLeap: false,
+      calYear: (new Date()).getFullYear(),
+      calMonth: (new Date()).getMonth() + 1,
+      calSelectedIso: '',
       familyEvents: (function(){ try { return JSON.parse(localStorage.getItem('nepviet_family_events') || '[]'); } catch(_) { return []; } })(),
-      readIds: (function(){ try { const a = JSON.parse(localStorage.getItem('nepviet_read_ids') || '["tho-cung-to-tien"]'); return Array.isArray(a) ? a : ['tho-cung-to-tien']; } catch(_) { return ['tho-cung-to-tien']; } })(),
+      readIds: (function(){ try { const raw = localStorage.getItem('nepviet_read_ids'); if (!raw) return []; const a = JSON.parse(raw); return Array.isArray(a) ? a : []; } catch(_) { return []; } })(),
       showThumbnails: (function(){ try { const v = localStorage.getItem('nepviet_thumbs'); return v === null ? true : v === '1'; } catch(_) { return true; } })(),
       fontFamily: 'sans',
       ttsEngine: 'vieneu',
@@ -4004,6 +4489,21 @@
       if (['sm', 'md', 'lg'].includes(fontRaw)) state.fontSize = fontRaw;
     } catch (e) {
       // Sandbox storage fallback
+    }
+
+    // Migrate legacy custom IDs so returning users keep bookmarks, read progress, and family notes
+    const LEGACY_CUSTOM_ID_MAP = {
+      'tet-thuong-nguyen-cung-sao': 'le-ta-dat-cuoi-nam'
+    };
+    const migrateCustomId = (id) => LEGACY_CUSTOM_ID_MAP[id] || id;
+    state.readIds = Array.from(new Set(state.readIds.map(migrateCustomId)));
+    state.savedIds = Array.from(new Set(state.savedIds.map(migrateCustomId)));
+    if (Array.isArray(state.familyEvents)) {
+      state.familyEvents = state.familyEvents.map(ev =>
+        ev && ev.customId && LEGACY_CUSTOM_ID_MAP[ev.customId]
+          ? { ...ev, customId: LEGACY_CUSTOM_ID_MAP[ev.customId] }
+          : ev
+      );
     }
 
     function persistState() {
@@ -4058,28 +4558,176 @@
       }
     }
 
-    function getFilteredCustoms() {
-      const q = state.searchQuery.trim().toLowerCase();
-      return CUSTOMS.filter(item => {
-        if (state.activeTab === 'saved' && !state.savedIds.includes(item.id)) return false;
-        if (state.activeTab === 'explore' && state.selectedCategory !== 'all' && item.category !== state.selectedCategory) {
-          return false;
+    // P1: Accent-insensitive Vietnamese search, ranking, highlight & quick filters
+    function normalizeVi(str) {
+      return String(str || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/[đĐ]/g, 'd')
+        .toLowerCase();
+    }
+
+    function isUnescoCustom(item) {
+      if (!item) return false;
+      if (/unesco/i.test(item.subtitle || '') || /unesco/i.test(item.summary || '')) return true;
+      return (item.references || []).some(r => String(r.sourceId || '').startsWith('unesco-'));
+    }
+
+    function buildNormalizedWithMap(text) {
+      const raw = String(text || '');
+      let norm = '';
+      const rawIndices = [];
+      for (let i = 0; i < raw.length; i++) {
+        const ch = raw[i];
+        const piece = normalizeVi(ch);
+        for (let k = 0; k < piece.length; k++) {
+          norm += piece[k];
+          rawIndices.push(i);
         }
-        if (!q) return true;
-        const haystack = [
-          item.title,
-          item.subtitle,
-          item.summary,
-          item.lunarTime,
+      }
+      return { raw, norm, rawIndices };
+    }
+
+    function highlightMatchText(text, query) {
+      const raw = String(text || '');
+      const tokens = normalizeVi(query).trim().split(/\s+/).filter(t => t.length >= 2);
+      if (!tokens.length) return escapeHtml(raw);
+      const { norm, rawIndices } = buildNormalizedWithMap(raw);
+      const ranges = [];
+      for (const tok of tokens) {
+        let from = 0;
+        while (from < norm.length) {
+          const hit = norm.indexOf(tok, from);
+          if (hit === -1) break;
+          const start = rawIndices[hit];
+          const end = rawIndices[Math.min(rawIndices.length - 1, hit + tok.length - 1)] + 1;
+          ranges.push([start, end]);
+          from = hit + tok.length;
+        }
+      }
+      if (!ranges.length) return escapeHtml(raw);
+      ranges.sort((a, b) => a[0] - b[0]);
+      const merged = [ranges[0]];
+      for (let i = 1; i < ranges.length; i++) {
+        const prev = merged[merged.length - 1];
+        if (ranges[i][0] <= prev[1]) prev[1] = Math.max(prev[1], ranges[i][1]);
+        else merged.push(ranges[i]);
+      }
+      let out = '';
+      let cursor = 0;
+      for (const [s, e] of merged) {
+        out += escapeHtml(raw.slice(cursor, s));
+        out += '<mark class="search-hl">' + escapeHtml(raw.slice(s, e)) + '</mark>';
+        cursor = e;
+      }
+      out += escapeHtml(raw.slice(cursor));
+      return out;
+    }
+
+    let _searchIndexCache = null;
+    function getSearchIndex() {
+      if (_searchIndexCache) return _searchIndexCache;
+      _searchIndexCache = new Map();
+      for (const item of CUSTOMS) {
+        const extra = (typeof CUSTOM_MONOGRAPH_EXTRAS !== 'undefined' && CUSTOM_MONOGRAPH_EXTRAS[item.id]) || null;
+        const prayer = (typeof CUSTOM_PRAYERS !== 'undefined' && CUSTOM_PRAYERS[item.id]) || null;
+        const secTexts = (item.sections || []).flatMap(s => [s.heading, ...(s.paragraphs || []).map(p => p.text)]);
+        const offeringTexts = [
+          ...(item.offerings || []),
+          ...((extra && extra.offerings) || []).map(o => (o.item || '') + ' ' + (o.meaning || ''))
+        ];
+        const etiqTexts = [
+          ...(Array.isArray(item.etiquette) ? item.etiquette : []),
+          extra && extra.etiquette ? [extra.etiquette.shouldDo, extra.etiquette.avoid, extra.etiquette.superstitionNote].join(' ') : ''
+        ];
+        const refTexts = (item.references || []).map(r => (SOURCES[r.sourceId] ? SOURCES[r.sourceId].shortTitle + ' ' + SOURCES[r.sourceId].author : '') + ' ' + (r.detail || ''));
+        const metaText = [item.lunarTime || '', ...(item.tags || []), ...offeringTexts].join(' ');
+        const bodyPassages = [
+          item.summary || '',
+          ...offeringTexts,
+          ...etiqTexts,
           item.regional ? item.regional.bac : '',
           item.regional ? item.regional.trung : '',
           item.regional ? item.regional.nam : '',
           item.pastVsPresent ? item.pastVsPresent.past + ' ' + item.pastVsPresent.present : '',
           item.myth ? (typeof item.myth === 'string' ? item.myth : (item.myth.claim + ' ' + item.myth.reality)) : '',
-          (item.references || []).map(r => (SOURCES[r.sourceId] ? SOURCES[r.sourceId].shortTitle : '')).join(' ')
-        ].join(' ').toLowerCase();
-        return haystack.includes(q);
-      });
+          ...secTexts,
+          prayer ? (prayer.title + ' ' + prayer.text) : '',
+          extra && extra.folkQuote ? extra.folkQuote.verse + ' ' + extra.folkQuote.note : ''
+        ].filter(Boolean);
+        const bodyText = bodyPassages.concat(refTexts).join(' ');
+        const entry = {
+          title: normalizeVi(item.title),
+          subtitle: normalizeVi(item.subtitle),
+          meta: normalizeVi(metaText),
+          body: normalizeVi(bodyText),
+          passages: bodyPassages
+        };
+        entry.all = entry.title + ' ' + entry.subtitle + ' ' + entry.meta + ' ' + entry.body;
+        _searchIndexCache.set(item.id, entry);
+      }
+      return _searchIndexCache;
+    }
+
+    function buildSearchSnippet(item, query) {
+      const qNorm = normalizeVi(query).trim();
+      const tokens = qNorm.split(/\s+/).filter(t => t.length >= 2);
+      if (!tokens.length) return '';
+      const entry = getSearchIndex().get(item.id);
+      if (!entry) return '';
+      // Skip snippet if every token already appears in title
+      if (tokens.every(t => entry.title.includes(t))) return '';
+      for (const passage of entry.passages) {
+        const pNorm = normalizeVi(passage);
+        const firstIdx = pNorm.indexOf(tokens[0]);
+        if (firstIdx !== -1) {
+          const start = Math.max(0, firstIdx - 28);
+          const end = Math.min(passage.length, firstIdx + 76);
+          const prefix = start > 0 ? '…' : '';
+          const suffix = end < passage.length ? '…' : '';
+          return prefix + highlightMatchText(passage.slice(start, end).trim(), query) + suffix;
+        }
+      }
+      return '';
+    }
+
+    function matchesQuickFilter(item) {
+      const qf = state.quickFilter || 'all';
+      if (qf === 'all') return true;
+      if (qf === 'unesco') return isUnescoCustom(item);
+      if (qf === 'prayer') return Boolean(typeof CUSTOM_PRAYERS !== 'undefined' && CUSTOM_PRAYERS[item.id]);
+      if (qf === 'checklist') return Boolean(typeof RITUAL_CHECKLISTS !== 'undefined' && RITUAL_CHECKLISTS[item.id]);
+      if (qf === 'unread') return !state.readIds.includes(item.id);
+      return true;
+    }
+
+    function getFilteredCustoms() {
+      const qNorm = normalizeVi(state.searchQuery).trim();
+      const tokens = qNorm ? qNorm.split(/\s+/).filter(Boolean) : [];
+      const idxMap = tokens.length ? getSearchIndex() : null;
+      const scored = [];
+      for (const item of CUSTOMS) {
+        if (state.activeTab === 'saved' && !state.savedIds.includes(item.id)) continue;
+        if (state.activeTab === 'explore' && state.selectedCategory !== 'all' && item.category !== state.selectedCategory) continue;
+        if (state.activeTab === 'explore' && !matchesQuickFilter(item)) continue;
+        if (!tokens.length) {
+          scored.push({ item, score: 0 });
+          continue;
+        }
+        const entry = idxMap.get(item.id);
+        if (!entry || !tokens.every(tok => entry.all.includes(tok))) continue;
+        let score = 0;
+        if (entry.title.includes(qNorm)) score += 100;
+        for (const tok of tokens) {
+          if (entry.title.includes(tok)) score += 30;
+          else if (entry.subtitle.includes(tok)) score += 15;
+          else if (entry.meta.includes(tok)) score += 8;
+          else score += 3;
+        }
+        scored.push({ item, score });
+      }
+      if (tokens.length) scored.sort((a, b) => b.score - a.score);
+      return scored.map(x => x.item);
     }
 
 
@@ -4264,16 +4912,29 @@
 
       const FIXED_FESTIVALS = [
         { name: 'Tết Nguyên Đán (Mùng 1)', lDay: 1, lMonth: 1, customId: 'tet-nguyen-dan' },
+        { name: 'Hội Gióng Đền Sóc (6/1 ÂL)', lDay: 6, lMonth: 1, customId: 'le-hoi-giong-phu-dong' },
+        { name: 'Ngày vía Thần Tài (10/1 ÂL)', lDay: 10, lMonth: 1, customId: 'tho-thanh-hoang-ong-dia-than-tai' },
+        { name: 'Hội Lim Quan họ (13/1 ÂL)', lDay: 13, lMonth: 1, customId: 'quan-ho-bac-ninh' },
         { name: 'Tết Nguyên Tiêu (Rằm tháng Giêng)', lDay: 15, lMonth: 1, customId: 'tet-nguyen-tieu' },
         { name: 'Tết Hàn Thực (Mùng 3/3)', lDay: 3, lMonth: 3, customId: 'tet-han-thuc' },
         { name: 'Giỗ Tổ Hùng Vương (10/3 ÂL)', lDay: 10, lMonth: 3, customId: 'tin-nguong-hung-vuong' },
+        { name: 'Chợ tình Khâu Vai (27/3 ÂL)', lDay: 27, lMonth: 3, customId: 'le-hoi-cho-tinh-khau-vai' },
+        { name: 'Hội Gióng Phù Đổng (7/4 ÂL)', lDay: 7, lMonth: 4, customId: 'le-hoi-giong-phu-dong' },
         { name: 'Vía Bà Chúa Xứ núi Sam (24/4 ÂL)', lDay: 24, lMonth: 4, customId: 'le-hoi-ba-chua-xu-nui-sam' },
         { name: 'Tết Đoan Ngọ (Mùng 5/5)', lDay: 5, lMonth: 5, customId: 'tet-doan-ngo' },
         { name: 'Lễ Vu Lan (Rằm tháng Bảy)', lDay: 15, lMonth: 7, customId: 'le-vu-lan-ram-thang-bay' },
+        { name: 'Giỗ Tổ nghề Sân khấu (12/8 ÂL)', lDay: 12, lMonth: 8, customId: 'gio-to-nghe-truyen-thong' },
         { name: 'Tết Trung Thu (Rằm tháng Tám)', lDay: 15, lMonth: 8, customId: 'tet-trung-thu' },
         { name: 'Tết Cơm mới (Mùng 10/10)', lDay: 10, lMonth: 10, customId: 'tet-ha-nguyen-com-moi' },
+        { name: 'Lễ hội Ok Om Bok (Rằm tháng Mười)', lDay: 15, lMonth: 10, customId: 'le-hoi-ok-om-bok-khmer' },
+        { name: 'Lễ Tạ đất cuối năm (16 Chạp)', lDay: 16, lMonth: 12, customId: 'le-ta-dat-cuoi-nam' },
         { name: 'Tiễn Ông Công Ông Táo (23 Chạp)', lDay: 23, lMonth: 12, customId: 'ong-cong-ong-tao' }
       ];
+
+      function getFestivalsForLunarDate(lDay, lMonth, isLeap = false) {
+        if (isLeap) return [];
+        return FIXED_FESTIVALS.filter(f => f.lDay === lDay && f.lMonth === lMonth);
+      }
 
       function getNextUpcomingFestival(refDate = new Date()) {
         let best = null;
@@ -4287,8 +4948,8 @@
       }
 
       return {
-        jdFromDate, convertSolar2Lunar, convertLunar2Solar,
-        getCanChiYear, getCanChiDay, nextOccurrenceOfLunar, getNextUpcomingFestival
+        FIXED_FESTIVALS, jdFromDate, convertSolar2Lunar, convertLunar2Solar,
+        getCanChiYear, getCanChiDay, nextOccurrenceOfLunar, getNextUpcomingFestival, getFestivalsForLunarDate
       };
     })();
 
@@ -4333,13 +4994,138 @@
             </button>
           ` : ''}
 
-          <div class="pt-2 flex flex-wrap items-center justify-between gap-2" style="border-top: 0.5px solid var(--ios-separator);">
-            <label for="lunar-lookup-input" class="text-[11.5px] font-medium" style="color: var(--ios-secondary);">Đổi nhanh Dương → Âm:</label>
-            <input id="lunar-lookup-input" type="date" value="${lookupIso}" class="text-xs px-2 py-1 rounded-lg border-0" style="background: var(--ios-fill); color: var(--ios-label);" />
-            <div id="lunar-lookup-result" class="w-full text-xs font-medium" style="color: var(--ios-jade);">
-              → ${ld}/${lm}/${ly} DL = Ngày ${looked.day}/${looked.month}${looked.leap ? ' nhuận' : ''} ÂL (Năm ${VNLunar.getCanChiYear(looked.year)})
+          <div class="pt-2 space-y-2" style="border-top: 0.5px solid var(--ios-separator);">
+            <div class="ios-segmented w-full" id="lunar-conv-seg">
+              <button type="button" class="ios-seg-btn ${state.lunarConvDir === 's2l' ? 'active' : ''}" data-lunar-dir="s2l">Dương → Âm</button>
+              <button type="button" class="ios-seg-btn ${state.lunarConvDir === 'l2s' ? 'active' : ''}" data-lunar-dir="l2s">Âm → Dương</button>
             </div>
+            ${state.lunarConvDir === 's2l' ? `
+              <div class="flex items-center justify-between gap-2">
+                <label for="lunar-lookup-input" class="text-[11.5px] font-medium" style="color: var(--ios-secondary);">Chọn ngày Dương:</label>
+                <input id="lunar-lookup-input" type="date" value="${lookupIso}" class="text-xs px-2 py-1 rounded-lg border-0" style="background: var(--ios-fill); color: var(--ios-label);" />
+              </div>
+              <div id="lunar-lookup-result" class="text-xs font-medium" style="color: var(--ios-jade);">
+                → ${ld}/${lm}/${ly} DL = Ngày ${looked.day}/${looked.month}${looked.leap ? ' nhuận' : ''} ÂL (Năm ${VNLunar.getCanChiYear(looked.year)})
+              </div>
+            ` : `
+              <div class="lunar-rev-grid">
+                <div class="lunar-rev-field">
+                  <label for="lunar-rev-day">Ngày (ÂL)</label>
+                  <input id="lunar-rev-day" type="number" min="1" max="30" value="${state.lunarRevDay}" class="w-full text-xs px-2 py-1.5 rounded-lg border-0" style="background: var(--ios-fill); color: var(--ios-label);" />
+                </div>
+                <div class="lunar-rev-field">
+                  <label for="lunar-rev-month">Tháng (ÂL)</label>
+                  <input id="lunar-rev-month" type="number" min="1" max="12" value="${state.lunarRevMonth}" class="w-full text-xs px-2 py-1.5 rounded-lg border-0" style="background: var(--ios-fill); color: var(--ios-label);" />
+                </div>
+                <div class="lunar-rev-field">
+                  <label for="lunar-rev-year">Năm (ÂL)</label>
+                  <input id="lunar-rev-year" type="number" min="1900" max="2100" value="${state.lunarRevYear}" class="w-full text-xs px-2 py-1.5 rounded-lg border-0" style="background: var(--ios-fill); color: var(--ios-label);" />
+                </div>
+              </div>
+              <label class="flex items-center gap-1.5 text-[11.5px] cursor-pointer" style="color: var(--ios-secondary);">
+                <input id="lunar-rev-leap" type="checkbox" ${state.lunarRevLeap ? 'checked' : ''} />
+                <span>Tháng nhuận</span>
+              </label>
+              <div id="lunar-rev-result" class="text-xs font-medium" style="color: var(--ios-jade);">
+                ${(() => {
+                  const s = VNLunar.convertLunar2Solar(Number(state.lunarRevDay), Number(state.lunarRevMonth), Number(state.lunarRevYear), state.lunarRevLeap ? 1 : 0, 7);
+                  if (!s || !s.day) return 'Không có tháng nhuận này trong năm ' + state.lunarRevYear;
+                  return '→ ' + state.lunarRevDay + '/' + state.lunarRevMonth + (state.lunarRevLeap ? ' nhuận' : '') + '/' + state.lunarRevYear + ' ÂL = Ngày ' + s.day + '/' + s.month + '/' + s.year + ' DL (' + VNLunar.getCanChiDay(s.jd) + ')';
+                })()}
+              </div>
+            `}
           </div>
+        </div>
+      `;
+    }
+
+    function buildLunarMonthGridHtml() {
+      const now = new Date();
+      const todayIso = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+      const year = state.calYear || now.getFullYear();
+      const month = state.calMonth || (now.getMonth() + 1);
+      const selectedIso = state.calSelectedIso || todayIso;
+
+      const firstOfMonth = new Date(year, month - 1, 1);
+      const daysInMonth = new Date(year, month, 0).getDate();
+      // Monday = 0 .. Sunday = 6
+      const startDow = (firstOfMonth.getDay() + 6) % 7;
+      const totalCells = Math.ceil((startDow + daysInMonth) / 7) * 7;
+
+      const cells = [];
+      let selectedInfo = null;
+      for (let i = 0; i < totalCells; i++) {
+        const dt = new Date(year, month - 1, 1 - startDow + i);
+        const d = dt.getDate(), m = dt.getMonth() + 1, y = dt.getFullYear();
+        const iso = y + '-' + String(m).padStart(2, '0') + '-' + String(d).padStart(2, '0');
+        const inCurrent = m === month && y === year;
+        const lun = VNLunar.convertSolar2Lunar(d, m, y, 7);
+        const fests = VNLunar.getFestivalsForLunarDate(lun.day, lun.month, lun.leap);
+        const famMatches = (state.familyEvents || []).filter(ev => !lun.leap && Number(ev.lDay) === lun.day && Number(ev.lMonth) === lun.month);
+        const isToday = iso === todayIso;
+        const isSel = iso === selectedIso;
+        if (isSel) selectedInfo = { d, m, y, lun, fests, famMatches };
+
+        const lunarLbl = lun.day === 1 ? (lun.day + '/' + lun.month + (lun.leap ? 'n' : '')) : String(lun.day);
+        const isSpecial = lun.day === 1 || lun.day === 15;
+        cells.push(`
+          <button type="button" data-cal-iso="${iso}" class="lunar-cal-cell ${inCurrent ? '' : 'is-muted'} ${isToday ? 'is-today' : ''} ${isSel ? 'is-selected' : ''}" aria-label="Ngày ${d}/${m}/${y} Dương, ${lun.day}/${lun.month} Âm">
+            <span class="lc-solar">${d}</span>
+            <span class="lc-lunar ${isSpecial ? 'lc-lunar-special' : ''}">${lunarLbl}</span>
+            <span class="lc-dots">
+              ${fests.length ? '<span class="lc-dot" style="background:' + (isSel ? '#FFFFFF' : 'var(--ios-tint)') + ';"></span>' : ''}
+              ${famMatches.length ? '<span class="lc-dot" style="background:' + (isSel ? '#FDE68A' : 'var(--ios-jade)') + ';"></span>' : ''}
+            </span>
+          </button>
+        `);
+      }
+
+      const dows = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
+      const detailHtml = selectedInfo ? `
+        <div class="pt-2.5 mt-2 space-y-1.5" style="border-top: 0.5px solid var(--ios-separator);">
+          <div class="flex items-center justify-between gap-2 text-xs">
+            <strong style="color: var(--ios-label);">${selectedInfo.d}/${selectedInfo.m}/${selectedInfo.y} DL</strong>
+            <span style="color: var(--ios-tint); font-weight: 600;">${selectedInfo.lun.day}/${selectedInfo.lun.month}${selectedInfo.lun.leap ? ' nhuận' : ''} ÂL · ${VNLunar.getCanChiDay(selectedInfo.lun.jd)}</span>
+          </div>
+          ${selectedInfo.fests.map(f => `
+            <button type="button" data-open-custom="${f.customId}" class="w-full text-left px-2.5 py-1.5 rounded-lg text-[11.5px] font-semibold flex items-center justify-between" style="background: var(--ios-tint-soft); color: var(--ios-tint);">
+              <span class="truncate">• ${escapeHtml(f.name)}</span>
+              <span>Xem →</span>
+            </button>
+          `).join('')}
+          ${selectedInfo.famMatches.map(ev => `
+            <button type="button" data-open-custom="${escapeHtml(ev.customId || 'tho-cung-to-tien')}" class="w-full text-left px-2.5 py-1.5 rounded-lg text-[11.5px] font-semibold flex items-center justify-between" style="background: var(--ios-jade-soft); color: var(--ios-jade);">
+              <span class="truncate">★ Giỗ: ${escapeHtml(ev.title)}</span>
+              <span>Văn khấn →</span>
+            </button>
+          `).join('')}
+          ${(!selectedInfo.fests.length && !selectedInfo.famMatches.length) ? '<div class="text-[11px]" style="color: var(--ios-secondary);">Không có tiết lễ lớn hoặc ngày giỗ gia đình trùng ngày này.</div>' : ''}
+        </div>
+      ` : '';
+
+      return `
+        <div class="ios-group p-3.5" style="border: 0.5px solid var(--ios-separator);">
+          <div class="flex items-center justify-between gap-2 mb-2.5">
+            <button type="button" id="btn-cal-prev" class="w-8 h-8 rounded-full flex items-center justify-center" style="background: var(--ios-fill); color: var(--ios-label);" aria-label="Tháng trước">
+              <i data-lucide="chevron-left" class="w-4 h-4"></i>
+            </button>
+            <div class="text-center">
+              <div class="editorial-serif text-[16px] font-bold">Tháng ${month} / ${year}</div>
+              <button type="button" id="btn-cal-today" class="text-[11px] font-semibold" style="color: var(--ios-tint);">Về hôm nay</button>
+            </div>
+            <button type="button" id="btn-cal-next" class="w-8 h-8 rounded-full flex items-center justify-center" style="background: var(--ios-fill); color: var(--ios-label);" aria-label="Tháng sau">
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div class="lunar-cal-grid">
+            ${dows.map(d => '<div class="lunar-cal-dow">' + d + '</div>').join('')}
+            ${cells.join('')}
+          </div>
+          <div class="lunar-legend">
+            <span class="lunar-legend-item"><span class="lc-dot" style="background: var(--ios-tint);"></span><span>Tiết lễ</span></span>
+            <span class="lunar-legend-item"><span class="lc-dot" style="background: var(--ios-jade);"></span><span>Ngày giỗ gia đình</span></span>
+          </div>
+          ${detailHtml}
         </div>
       `;
     }
@@ -4412,7 +5198,7 @@
                   </div>
                   ${ev.note ? `<div class="text-[11.5px] mt-1" style="color: var(--ios-secondary);">Ghi chú: ${escapeHtml(ev.note)}</div>` : ''}
                   <div class="mt-2 flex items-center gap-2">
-                    <button type="button" data-open-custom="${ev.customId || 'tho-cung-to-tien'}" class="text-[11.5px] font-semibold" style="color: var(--ios-jade);">Mở bài & Văn khấn →</button>
+                    <button type="button" data-open-custom="${escapeHtml(ev.customId || 'tho-cung-to-tien')}" class="text-[11.5px] font-semibold" style="color: var(--ios-jade);">Mở bài & Văn khấn →</button>
                   </div>
                 </div>
                 <button type="button" data-del-family="${ev.id}" class="p-1.5 rounded-lg shrink-0" style="color: var(--ios-secondary);" aria-label="Xóa ngày giỗ">
@@ -4429,8 +5215,9 @@
       const total = CUSTOMS.length;
       const readCount = state.readIds.filter(id => CUSTOMS.some(c => c.id === id)).length;
       const pct = Math.round((readCount / Math.max(1, total)) * 100);
-      const rank = readCount >= 40 ? 'Nhà khảo cứu Nếp Việt'
-        : readCount >= 24 ? 'Người giữ nếp cổ truyền'
+      const rank = readCount >= total ? 'Đại sư Khảo cứu Nếp Việt'
+        : readCount >= 45 ? 'Nhà khảo cứu Nếp Việt'
+        : readCount >= 25 ? 'Người giữ nếp cổ truyền'
         : readCount >= 10 ? 'Khách du ngoạn Di sản'
         : 'Người mới nhập môn';
 
@@ -4474,7 +5261,7 @@
         </div>
 
         <div class="ios-group p-3.5 space-y-3">
-          <div class="text-xs font-semibold uppercase tracking-wider" style="color: var(--ios-secondary);">Huy hiệu 5 mảng di sản</div>
+          <div class="text-xs font-semibold uppercase tracking-wider" style="color: var(--ios-secondary);">Huy hiệu 7 mảng di sản</div>
           ${catStats.map(cs => `
             <div>
               <div class="flex items-center justify-between text-xs mb-1">
@@ -4517,12 +5304,27 @@
       document.querySelectorAll('#tts-engine-seg .ios-seg-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.engine === state.ttsEngine);
       });
+      const activeTheme = state.darkMode ? 'dark' : (state.sepiaMode ? 'sepia' : 'light');
+      document.querySelectorAll('[data-qr-theme]').forEach(btn => btn.classList.toggle('active', btn.dataset.qrTheme === activeTheme));
+      document.querySelectorAll('[data-qr-size]').forEach(btn => btn.classList.toggle('active', btn.dataset.qrSize === state.fontSize));
+      document.querySelectorAll('[data-qr-family]').forEach(btn => btn.classList.toggle('active', btn.dataset.qrFamily === state.fontFamily));
+      const qrCiteBtn = document.getElementById('toggle-citations-qr');
+      if (qrCiteBtn) qrCiteBtn.setAttribute('aria-checked', String(state.showCitations));
       const cfgFields = document.getElementById('vieneu-config-fields');
       if (cfgFields) cfgFields.classList.toggle('hidden', state.ttsEngine !== 'vieneu');
       const epInput = document.getElementById('vieneu-endpoint-input');
       if (epInput && document.activeElement !== epInput) epInput.value = state.vieneuEndpoint;
       const voiceSel = document.getElementById('vieneu-voice-select');
       if (voiceSel) voiceSel.value = state.vieneuVoice;
+      const quickVoiceSel = document.getElementById('tts-voice-quick');
+      if (quickVoiceSel) quickVoiceSel.value = state.vieneuVoice;
+      const provSel = document.getElementById('tts-provider-select');
+      if (provSel) provSel.value = state.ttsProvider || 'auto';
+      const thSwitch = document.getElementById('toggle-thumbs-sheet');
+      if (thSwitch) {
+        thSwitch.classList.toggle('on', Boolean(state.showThumbnails));
+        thSwitch.setAttribute('aria-checked', String(Boolean(state.showThumbnails)));
+      }
       const keyInput = document.getElementById('vieneu-apikey-input');
       if (keyInput && document.activeElement !== keyInput) keyInput.value = state.vieneuApiKey;
 
@@ -4567,7 +5369,7 @@
       renderTabs();
       renderCategoryPills();
 
-      const showSearch = state.activeTab === 'explore' || state.activeTab === 'saved';
+      const showSearch = state.activeTab === 'explore' || (state.activeTab === 'saved' && state.savedSubTab === 'bookmarks');
       searchWrapEl.classList.toggle('hidden', !showSearch);
       searchClearEl.classList.toggle('hidden', !state.searchQuery);
 
@@ -4578,8 +5380,22 @@
 
         let html = '';
 
+        // P1: Quick Filter Chips
+        const qfDefs = [
+          { id: 'all', label: 'Tất cả' },
+          { id: 'unesco', label: 'UNESCO' },
+          { id: 'prayer', label: 'Có văn khấn' },
+          { id: 'checklist', label: 'Có checklist' },
+          { id: 'unread', label: 'Chưa đọc' }
+        ];
+        html += `
+          <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+            ${qfDefs.map(qf => `<button type="button" class="quick-filter-chip ${state.quickFilter === qf.id ? 'active' : ''}" data-quick-filter="${qf.id}">${qf.label}</button>`).join('')}
+          </div>
+        `;
+
         // Editorial Feature Card (clean framed photo + typographic masthead, no dark gradient wash)
-        if (!state.searchQuery && state.selectedCategory === 'all') {
+        if (!state.searchQuery && state.selectedCategory === 'all' && state.quickFilter === 'all') {
           html += `
             <article class="ios-group overflow-hidden cursor-pointer" style="border: 0.5px solid var(--ios-separator);" data-open-custom="van-hoa-trau-cau-giao-tiep">
               <div class="h-40 w-full overflow-hidden">
@@ -4626,10 +5442,15 @@
                       }
                       <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-1.5">
-                          <span class="text-[15px] font-semibold truncate">${item.title}</span>
+                          <span class="text-[15px] font-semibold truncate">${state.searchQuery.trim() ? highlightMatchText(item.title, state.searchQuery) : escapeHtml(item.title)}</span>
                           ${saved ? '<i data-lucide="bookmark" class="w-3.5 h-3.5 shrink-0 fill-current" style="color: var(--ios-tint);"></i>' : ''}
                         </div>
-                        <div class="text-xs truncate mt-0.5" style="color: var(--ios-secondary);">${item.subtitle}</div>
+                        ${(() => {
+                          const snip = state.searchQuery.trim() ? buildSearchSnippet(item, state.searchQuery) : '';
+                          return snip
+                            ? `<div class="text-xs line-clamp-2 mt-0.5 leading-snug" style="color: var(--ios-secondary);">${snip}</div>`
+                            : `<div class="text-xs truncate mt-0.5" style="color: var(--ios-secondary);">${state.searchQuery.trim() ? highlightMatchText(item.subtitle, state.searchQuery) : escapeHtml(item.subtitle)}</div>`;
+                        })()}
                       </div>
                       <i data-lucide="chevron-right" class="w-4 h-4 shrink-0" style="color: var(--ios-tertiary);"></i>
                     </div>
@@ -4673,12 +5494,18 @@
           </div>
 
                     <div class="ios-group p-2.5">
-            <div id="vn-vector-map" class="vn-map-box">
-              <div class="absolute inset-0 flex items-center justify-center text-xs" style="color: var(--ios-secondary);">Đang tải bản đồ Việt Nam...</div>
+            <div class="relative">
+              <button type="button" id="btn-toggle-map-zoom" aria-label="${state.mapExpanded ? 'Thu gọn bản đồ' : 'Phóng to bản đồ'}">
+                <i data-lucide="${state.mapExpanded ? 'zoom-out' : 'zoom-in'}" class="w-3.5 h-3.5"></i>
+                <span>${state.mapExpanded ? 'Thu gọn' : 'Phóng to'}</span>
+              </button>
+              <div id="vn-vector-map" class="vn-map-box ${state.mapExpanded ? 'expanded' : ''}">
+                <div class="absolute inset-0 flex items-center justify-center text-xs" style="color: var(--ios-secondary);">Đang tải bản đồ Việt Nam...</div>
+              </div>
             </div>
-            <div class="flex items-center justify-between px-1.5 pt-2 text-[11.5px]" style="color: var(--ios-secondary);">
-              <span>Chạm vào điểm đỏ để lọc phong tục vùng</span>
-              <span class="font-medium" style="color: var(--ios-jade);">Bản đồ vector nội bộ</span>
+            <div class="flex items-center justify-between gap-2 px-1.5 pt-2 text-[11.5px]" style="color: var(--ios-secondary);">
+              <span class="truncate">Chạm vào điểm để lọc phong tục</span>
+              <span class="font-medium whitespace-nowrap shrink-0" style="color: var(--ios-jade);">Vector nội bộ</span>
             </div>
           </div>
 
@@ -4725,6 +5552,7 @@
 
         sidebarContentEl.innerHTML = `
           ${buildLunarTodayCardHtml()}
+          ${buildLunarMonthGridHtml()}
           <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
             ${SEASON_FILTERS.map(sf => {
               const active = state.selectedSeason === sf.id;
@@ -4771,7 +5599,7 @@
                 ${state.showCitations ? 'Đang hiển thị số trích dẫn và mục tài liệu' : 'Đang ẩn theo thiết lập mặc định'}
               </div>
             </div>
-            <button type="button" id="toggle-citations-sources" role="switch" aria-checked="${state.showCitations}" class="ios-switch">
+            <button type="button" id="toggle-citations-sources" role="switch" aria-checked="${state.showCitations}" aria-label="Bật hoặc tắt trích dẫn trong bài viết" class="ios-switch">
               <span class="ios-switch-thumb"></span>
             </button>
           </div>
@@ -4809,15 +5637,17 @@
       } else if (state.activeTab === 'saved') {
         sidebarTitleEl.textContent = state.savedSubTab === 'family' ? 'Sổ tay Gia đình' : (state.savedSubTab === 'passport' ? 'Hộ chiếu Di sản' : 'Đã lưu');
         const items = getFilteredCustoms();
+        const validSavedCount = state.savedIds.filter(id => CUSTOMS.some(c => c.id === id)).length;
+        const validReadCount = state.readIds.filter(id => CUSTOMS.some(c => c.id === id)).length;
         sidebarCountEl.textContent = state.savedSubTab === 'family'
           ? `${state.familyEvents.length} ngày lễ`
-          : (state.savedSubTab === 'passport' ? `${state.readIds.length}/${CUSTOMS.length}` : `${items.length} mục`);
+          : (state.savedSubTab === 'passport' ? `${validReadCount}/${CUSTOMS.length}` : `${items.length} mục`);
 
         const savedSubNav = `
           <div class="ios-segmented w-full mb-1">
-            <button type="button" data-saved-sub="bookmarks" class="${state.savedSubTab === 'bookmarks' ? 'active' : ''}">Bài lưu (${items.length})</button>
-            <button type="button" data-saved-sub="family" class="${state.savedSubTab === 'family' ? 'active' : ''}">Ngày giỗ (${state.familyEvents.length})</button>
-            <button type="button" data-saved-sub="passport" class="${state.savedSubTab === 'passport' ? 'active' : ''}">Hộ chiếu</button>
+            <button type="button" data-saved-sub="bookmarks" class="ios-seg-btn ${state.savedSubTab === 'bookmarks' ? 'active' : ''}">Bài lưu (${validSavedCount})</button>
+            <button type="button" data-saved-sub="family" class="ios-seg-btn ${state.savedSubTab === 'family' ? 'active' : ''}">Ngày giỗ (${state.familyEvents.length})</button>
+            <button type="button" data-saved-sub="passport" class="ios-seg-btn ${state.savedSubTab === 'passport' ? 'active' : ''}">Hộ chiếu</button>
           </div>
         `;
 
@@ -4868,10 +5698,85 @@
     // =========================================================================
     // 8. RENDER DETAIL READING PANE
     // =========================================================================
+    let _readDwellTimer = null;
+    function estimateReadingMinutes(custom) {
+      const parts = [
+        custom.summary || '',
+        ...(custom.sections || []).flatMap(s => [s.heading, ...(s.paragraphs || []).map(p => p.text)]),
+        ...(custom.ritualSteps || []),
+        custom.regional ? (custom.regional.bac + ' ' + custom.regional.trung + ' ' + custom.regional.nam) : ''
+      ];
+      const words = parts.join(' ').trim().split(/\s+/).filter(Boolean).length;
+      return Math.max(2, Math.round(words / 220));
+    }
+
+    let _customHubMapsCache = null;
+    function getCustomHubMaps() {
+      if (_customHubMapsCache) return _customHubMapsCache;
+      const hubsByCustom = {};
+      const regionsByCustom = {};
+      for (const h of CULTURAL_HUBS) {
+        for (const cid of (h.customIds || [])) {
+          if (!hubsByCustom[cid]) hubsByCustom[cid] = new Set();
+          if (!regionsByCustom[cid]) regionsByCustom[cid] = new Set();
+          hubsByCustom[cid].add(h.id);
+          regionsByCustom[cid].add(h.region);
+        }
+      }
+      _customHubMapsCache = { hubsByCustom, regionsByCustom };
+      return _customHubMapsCache;
+    }
+
+    function getRelatedCustoms(custom, limit = 3) {
+      const { hubsByCustom, regionsByCustom } = getCustomHubMaps();
+      const myHubs = hubsByCustom[custom.id] || new Set();
+      const myRegions = regionsByCustom[custom.id] || new Set();
+      const myEra = (typeof CUSTOM_ERA_MAP !== 'undefined' && CUSTOM_ERA_MAP[custom.id]) || '';
+      const mySrcs = new Set((custom.references || []).map(r => r.sourceId));
+      const seedOffset = custom.id.split('').reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
+
+      const candidates = CUSTOMS.filter(c => c.id !== custom.id).map((c, idx) => {
+        let score = 0;
+        let reason = 'Gợi ý khám phá';
+        let bestWeight = 0;
+        const cHubs = hubsByCustom[c.id] || new Set();
+        const cRegions = regionsByCustom[c.id] || new Set();
+        const shareHub = [...myHubs].some(h => cHubs.has(h));
+        const shareRegion = [...myRegions].some(r => cRegions.has(r));
+        if (shareHub) {
+          score += 3;
+          if (3 > bestWeight) { bestWeight = 3; reason = 'Cùng vùng di sản'; }
+        } else if (shareRegion) {
+          score += 1.5;
+          if (1.5 > bestWeight) { bestWeight = 1.5; reason = 'Cùng miền văn hóa'; }
+        }
+        const cEra = (typeof CUSTOM_ERA_MAP !== 'undefined' && CUSTOM_ERA_MAP[c.id]) || '';
+        if (myEra && cEra === myEra) {
+          score += 2.5;
+          if (2.5 > bestWeight) { bestWeight = 2.5; reason = 'Cùng thời kỳ'; }
+        }
+        if (c.category === custom.category) {
+          score += 2;
+          if (2 > bestWeight) { bestWeight = 2; reason = 'Cùng chuyên mục'; }
+        }
+        let sharedSrc = 0;
+        for (const r of (c.references || [])) {
+          if (mySrcs.has(r.sourceId)) sharedSrc += 1;
+        }
+        if (sharedSrc > 0) score += Math.min(2, sharedSrc);
+        if (!state.readIds.includes(c.id)) score += 1.5;
+        // Small deterministic tie-breaker per article so suggestions vary naturally
+        score += ((idx + seedOffset) % 13) * 0.01;
+        return { item: c, score, reason };
+      });
+      candidates.sort((a, b) => b.score - a.score);
+      return candidates.slice(0, limit);
+    }
+
     function renderDetail() {
       const custom = CUSTOMS.find(c => c.id === state.selectedCustomId) || CUSTOMS[0];
-      markCustomRead(custom.id);
       if (!custom) return;
+      if (_readDwellTimer) { clearTimeout(_readDwellTimer); _readDwellTimer = null; }
 
       const cat = getCategoryMeta(custom.category);
       const isSaved = state.savedIds.includes(custom.id);
@@ -5072,16 +5977,17 @@
         </section>
       ` : '';
 
-      // Đợt 5: Diễn tiến lịch sử (Lý–Trần -> Lê–Nguyễn -> Đương đại)
-      const historyHtml = (extra && extra.historyTimeline && extra.historyTimeline.length) ? `
+      // Đợt 5: Diễn tiến lịch sử (hỗ trợ cả historyTimeline và history cho mọi chuyên khảo)
+      const historySteps = (extra && (extra.historyTimeline || extra.history)) || [];
+      const historyHtml = historySteps.length ? `
         <section id="sec-history" class="editorial-section-divider">
           <h2 class="editorial-serif text-[22px] font-semibold tracking-tight mb-3">Diễn tiến lịch sử</h2>
           <div class="ios-group p-4" style="border: 0.5px solid var(--ios-separator);">
             <div class="timeline-rail space-y-4">
-              ${extra.historyTimeline.map(step => `
+              ${historySteps.map(step => `
                 <div class="relative">
                   <span class="timeline-dot"></span>
-                  <div class="text-[12.5px] font-semibold mb-0.5" style="color: var(--ios-tint);">${escapeHtml(step.era)}</div>
+                  <div class="text-[12.5px] font-semibold mb-0.5" style="color: var(--ios-tint);">${escapeHtml(step.era || step.period || '')}</div>
                   <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-label);">${escapeHtml(step.detail)}</p>
                 </div>
               `).join('')}
@@ -5141,17 +6047,18 @@
       ` : '';
 
       // Gói 1: Đối chiếu Xưa & Nay (clean typographic split, no decorative icon boxes)
-      const pastPresentHtml = custom.pastVsPresent ? `
+      const pastPresentObj = custom.pastVsPresent || (extra && extra.pastPresent) || null;
+      const pastPresentHtml = pastPresentObj ? `
         <section id="sec-compare" class="editorial-section-divider">
           <h2 class="editorial-serif text-[22px] font-semibold tracking-tight mb-3">Đối chiếu Xưa & Nay</h2>
           <div class="ios-group compare-grid" style="border: 0.5px solid var(--ios-separator);">
             <div class="p-4">
               <div class="text-[13px] font-semibold mb-1.5" style="color: var(--ios-amber);">Truyền thống xưa</div>
-              <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-secondary);">${custom.pastVsPresent.past}</p>
+              <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-secondary);">${pastPresentObj.past}</p>
             </div>
             <div class="p-4 compare-col-right" style="border-top: 0.5px solid var(--ios-separator);">
               <div class="text-[13px] font-semibold mb-1.5" style="color: var(--ios-jade);">Thực hành hôm nay</div>
-              <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-secondary);">${custom.pastVsPresent.present}</p>
+              <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-secondary);">${pastPresentObj.present}</p>
             </div>
           </div>
         </section>
@@ -5227,10 +6134,15 @@
         <header class="editorial-header">
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs mb-2.5">
             <span class="font-semibold" style="color: var(--ios-tint);">${cat.name}</span>
-            <span style="color: var(--ios-secondary);">${custom.lunarTime}</span>
+            <span class="inline-flex items-center flex-wrap gap-1.5" style="color: var(--ios-secondary);"><span>${custom.lunarTime}</span><span class="inline-flex items-center gap-1 whitespace-nowrap" style="color: var(--ios-secondary);"><i data-lucide="clock" class="w-3 h-3 shrink-0"></i><span>~${estimateReadingMinutes(custom)} phút đọc</span></span></span>
           </div>
           <h1 class="editorial-serif text-[28px] sm:text-[34px] font-semibold tracking-tight leading-tight m-0">${custom.title}</h1>
           <p class="text-[15px] leading-relaxed mt-2 mb-0" style="color: var(--ios-secondary);">${custom.subtitle}</p>
+          ${(custom.tags && custom.tags.length) ? `
+            <div class="flex flex-wrap items-center gap-1.5 mt-3">
+              ${custom.tags.map(tg => `<button type="button" class="custom-tag-pill ${tg === 'UNESCO' ? 'tag-unesco' : ''}" data-search-tag="${escapeHtml(tg)}" title="Tìm phong tục cùng nhãn">${escapeHtml(tg)}</button>`).join('')}
+            </div>
+          ` : ''}
         </header>
         ${hasAuthenticPhoto ? `
           <figure class="editorial-figure editorial-figure-zoom" data-lightbox-src="${photoMeta.src}" data-lightbox-caption="${escapeHtml(photoMeta.caption || custom.title)}" data-lightbox-credit="${escapeHtml(photoMeta.credit || '')}" title="Chạm để phóng to ảnh">
@@ -5249,10 +6161,10 @@
         ...(extra && extra.offerings && extra.offerings.length ? [{ id: 'sec-offerings', label: 'Lễ vật' }] : []),
         { id: 'sec-ritual', label: 'Trình tự' },
         { id: 'sec-regional', label: 'Ba miền' },
-        ...(extra && extra.historyTimeline && extra.historyTimeline.length ? [{ id: 'sec-history', label: 'Lịch sử' }] : []),
+        ...(historySteps.length ? [{ id: 'sec-history', label: 'Lịch sử' }] : []),
         ...(prayerObj ? [{ id: 'sec-prayer', label: 'Văn khấn' }] : []),
         ...(extra && extra.etiquette ? [{ id: 'sec-etiquette', label: 'Kiêng kỵ' }] : []),
-        ...(custom.pastVsPresent ? [{ id: 'sec-compare', label: 'Xưa & Nay' }] : []),
+        ...(pastPresentObj ? [{ id: 'sec-compare', label: 'Xưa & Nay' }] : []),
         { id: 'citations-section', label: 'Nguồn' }
       ];
       const jumpBarHtml = `
@@ -5261,29 +6173,41 @@
         </nav>
       `;
 
-      // Đợt 9: 3 Related Customs + Prev / Next navigation
+      // P1: Dynamic Related Customs + Inline Quiz Launcher + Prev / Next navigation
       const curIdx = CUSTOMS.findIndex(c => c.id === custom.id);
       const prevCustom = CUSTOMS[(curIdx - 1 + CUSTOMS.length) % CUSTOMS.length];
       const nextCustom = CUSTOMS[(curIdx + 1) % CUSTOMS.length];
-      const sameCat = CUSTOMS.filter(c => c.id !== custom.id && c.category === custom.category);
-      const otherCat = CUSTOMS.filter(c => c.id !== custom.id && c.category !== custom.category);
-      const relatedCustoms = [...sameCat.slice(0, 2), ...otherCat.slice(0, 3)].slice(0, 3);
+      const relatedPicks = getRelatedCustoms(custom, 3);
+      const customQuizzes = (typeof QUIZ_QUESTIONS !== 'undefined' ? QUIZ_QUESTIONS : []).filter(q => q.customId === custom.id);
+      const inlineQuizCardHtml = customQuizzes.length ? `
+        <section class="mt-8 p-4 rounded-2xl flex flex-wrap items-center justify-between gap-3" style="background: var(--ios-jade-soft); border: 0.5px solid var(--ios-separator);">
+          <div class="min-w-0 flex-1">
+            <div class="text-[11px] font-semibold uppercase tracking-wider" style="color: var(--ios-jade);">Kiểm tra nhanh kiến thức</div>
+            <div class="text-[15px] font-semibold mt-0.5" style="color: var(--ios-label);">Ôn nhanh bài này (${customQuizzes.length} câu trắc nghiệm)</div>
+          </div>
+          <button type="button" data-launch-custom-quiz="${custom.id}" class="px-4 py-2 rounded-xl text-xs font-semibold text-white shrink-0 transition" style="background: var(--ios-jade);">
+            Bắt đầu ôn tập
+          </button>
+        </section>
+      ` : '';
 
       const relatedAndNavHtml = `
+        ${inlineQuizCardHtml}
         <section class="mt-8 pt-6" style="border-top: 1px solid var(--ios-separator);">
           <div class="text-xs font-semibold uppercase tracking-wider mb-3" style="color: var(--ios-secondary);">Khám phá tiếp</div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5">
-            ${relatedCustoms.map(rc => {
+            ${relatedPicks.map(({ item: rc, reason }) => {
               const rcPhoto = CUSTOM_PHOTOS[rc.id];
               const rcCat = getCategoryMeta(rc.category);
               return `
-                <div class="related-card" data-open-custom="${rc.id}">
+                <button type="button" class="related-card text-left w-full" data-open-custom="${rc.id}">
                   ${rcPhoto && rcPhoto.src ? `<img src="${rcPhoto.src}" alt="${escapeHtml(rc.title)}" class="w-full h-24 object-cover block" loading="lazy" />` : ''}
                   <div class="p-3">
+                    <span class="related-reason-pill">${reason}</span>
                     <div class="text-[11px] font-medium mb-0.5" style="color: ${rcCat.color};">${rcCat.name}</div>
                     <div class="text-[13.5px] font-semibold leading-snug line-clamp-2">${rc.title}</div>
                   </div>
-                </div>
+                </button>
               `;
             }).join('')}
           </div>
@@ -5335,6 +6259,12 @@
       if (typeof indexFullArticleTtsBlocks === 'function') indexFullArticleTtsBlocks(custom);
 
       safeCreateIcons();
+      const shortCheckId = custom.id;
+      _readDwellTimer = setTimeout(() => {
+        if (state.selectedCustomId !== shortCheckId) return;
+        const scrollable = detailBodyEl.scrollHeight - detailBodyEl.clientHeight;
+        if (scrollable <= 120) markCustomRead(shortCheckId);
+      }, 3000);
     }
 
     // =========================================================================
@@ -5348,15 +6278,86 @@
       showToast(state.showCitations ? 'Đã hiện trích dẫn nguồn tài liệu' : 'Đã ẩn trích dẫn');
     }
 
-    function openCustom(id) {
+    const TAB_HASH_MAP = {
+      explore: '#/kham-pha',
+      map: '#/ban-do',
+      calendar: '#/tiet-le',
+      sources: '#/nguon',
+      saved: '#/da-luu'
+    };
+
+    function syncUrlHash(routeHash, mode = 'replace') {
+      if (!routeHash || window.location.hash === routeHash) return;
+      try {
+        if (mode === 'push') history.pushState(history.state || null, '', routeHash);
+        else history.replaceState(history.state || null, '', routeHash);
+      } catch (_) {
+        try { window.location.hash = routeHash; } catch (__) {}
+      }
+    }
+
+    function closeMobileDetail() {
+      if (history.state && history.state.view === 'detail') {
+        history.back();
+        return;
+      }
+      document.body.classList.remove('mobile-detail-open');
+      syncUrlHash(TAB_HASH_MAP[state.activeTab] || '#/kham-pha', 'replace');
+    }
+
+    function applyRouteFromHash(rawHash) {
+      const h = String(rawHash || '').trim();
+      if (!h || h === '#' || h === '#/' || h === '#/kham-pha') {
+        state.activeTab = 'explore';
+        document.body.classList.remove('mobile-detail-open');
+        return false;
+      }
+      if (h.startsWith('#/phong-tuc/')) {
+        const rawId = decodeURIComponent(h.slice('#/phong-tuc/'.length).split('?')[0]);
+        const cid = migrateCustomId(rawId);
+        if (CUSTOMS.some(c => c.id === cid)) {
+          openCustom(cid, { fromHistory: true });
+          return true;
+        }
+      }
+      if (h.startsWith('#/ban-do/')) {
+        const hubId = decodeURIComponent(h.slice('#/ban-do/'.length).split('?')[0]);
+        state.activeTab = 'map';
+        if (CULTURAL_HUBS.some(hb => hb.id === hubId)) state.selectedHubId = hubId;
+        document.body.classList.remove('mobile-detail-open');
+        return false;
+      }
+      const tabEntry = Object.entries(TAB_HASH_MAP).find(([, val]) => val === h);
+      if (tabEntry) {
+        state.activeTab = tabEntry[0];
+        document.body.classList.remove('mobile-detail-open');
+        return false;
+      }
+      return false;
+    }
+
+    function openCustom(id, opts = {}) {
+      const resolvedId = migrateCustomId(id);
+      if (!CUSTOMS.some(c => c.id === resolvedId)) return;
       if (typeof stopTTS === 'function') stopTTS(true);
-      state.selectedCustomId = id;
+      state.selectedCustomId = resolvedId;
+      try { localStorage.setItem('nepviet_last_custom', resolvedId); } catch (_) {}
       renderSidebar();
       renderDetail();
       detailBodyEl.scrollTop = 0;
       detailNavTitleEl.classList.add('collapsed-hidden');
+      const targetHash = '#/phong-tuc/' + encodeURIComponent(resolvedId);
       if (window.innerWidth < 900) {
         document.body.classList.add('mobile-detail-open');
+        if (!opts.fromHistory) {
+          try {
+            if (window.location.hash !== targetHash) {
+              history.pushState({ view: 'detail', customId: resolvedId }, '', targetHash);
+            }
+          } catch (_) {}
+        }
+      } else if (!opts.fromHistory) {
+        syncUrlHash(targetHash, 'replace');
       }
     }
 
@@ -5383,6 +6384,10 @@
     document.querySelectorAll('.tab-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         state.activeTab = btn.dataset.tab;
+        const hash = state.activeTab === 'map' && state.selectedHubId
+          ? '#/ban-do/' + encodeURIComponent(state.selectedHubId)
+          : (TAB_HASH_MAP[state.activeTab] || '#/kham-pha');
+        syncUrlHash(hash, 'replace');
         renderSidebar();
       });
     });
@@ -5415,9 +6420,21 @@
         openCustom(customEl.dataset.openCustom);
         return;
       }
+      const qfBtn = e.target.closest('[data-quick-filter]');
+      if (qfBtn) {
+        state.quickFilter = qfBtn.dataset.quickFilter;
+        renderSidebar();
+        return;
+      }
+      if (e.target.closest('#btn-toggle-map-zoom')) {
+        state.mapExpanded = !state.mapExpanded;
+        renderSidebar();
+        return;
+      }
       if (e.target.closest('#btn-reset-filter')) {
         state.searchQuery = '';
         state.selectedCategory = 'all';
+        state.quickFilter = 'all';
         searchInputEl.value = '';
         renderSidebar();
         return;
@@ -5446,6 +6463,7 @@
       const hubBtn = e.target.closest('[data-select-hub]');
       if (hubBtn) {
         state.selectedHubId = hubBtn.dataset.selectHub;
+        syncUrlHash('#/ban-do/' + encodeURIComponent(state.selectedHubId), 'replace');
         renderSidebar();
         return;
       }
@@ -5473,6 +6491,23 @@
         return;
       }
 
+      const tagBtn = e.target.closest('[data-search-tag]');
+      if (tagBtn && tagBtn.dataset.searchTag) {
+        state.activeTab = 'explore';
+        state.selectedCategory = 'all';
+        state.quickFilter = 'all';
+        state.searchQuery = tagBtn.dataset.searchTag;
+        searchInputEl.value = state.searchQuery;
+        closeMobileDetail();
+        renderSidebar();
+        showToast('Đang lọc theo nhãn: ' + state.searchQuery);
+        return;
+      }
+      const launchQuizBtn = e.target.closest('[data-launch-custom-quiz]');
+      if (launchQuizBtn && typeof openQuizForCustom === 'function') {
+        openQuizForCustom(launchQuizBtn.dataset.launchCustomQuiz);
+        return;
+      }
       const openCustomBtn = e.target.closest('[data-open-custom]');
       if (openCustomBtn && openCustomBtn.dataset.openCustom) {
         openCustom(openCustomBtn.dataset.openCustom);
@@ -5569,7 +6604,70 @@
     btnBookmarkEl.addEventListener('click', toggleBookmark);
 
     document.getElementById('btn-mobile-back').addEventListener('click', () => {
-      document.body.classList.remove('mobile-detail-open');
+      closeMobileDetail();
+    });
+
+    window.addEventListener('popstate', () => {
+      const openedDetail = applyRouteFromHash(window.location.hash);
+      if (!openedDetail) renderSidebar();
+    });
+    window.addEventListener('hashchange', () => {
+      const openedDetail = applyRouteFromHash(window.location.hash);
+      if (!openedDetail) renderSidebar();
+    });
+
+    // P1: Quick Reader Popover (Aa)
+    const qrPopoverEl = document.getElementById('quick-reader-popover');
+    const btnQuickReaderEl = document.getElementById('btn-quick-reader');
+    function setQuickReaderOpen(open) {
+      if (!qrPopoverEl || !btnQuickReaderEl) return;
+      qrPopoverEl.classList.toggle('open', open);
+      btnQuickReaderEl.setAttribute('aria-expanded', String(open));
+    }
+    if (btnQuickReaderEl) {
+      btnQuickReaderEl.addEventListener('click', e => {
+        e.stopPropagation();
+        setQuickReaderOpen(!qrPopoverEl.classList.contains('open'));
+      });
+    }
+    const btnCloseQr = document.getElementById('btn-close-qr');
+    if (btnCloseQr) btnCloseQr.addEventListener('click', () => setQuickReaderOpen(false));
+    if (qrPopoverEl) {
+      qrPopoverEl.addEventListener('click', e => {
+        e.stopPropagation();
+        const tBtn = e.target.closest('[data-qr-theme]');
+        if (tBtn) {
+          const t = tBtn.dataset.qrTheme;
+          state.darkMode = t === 'dark';
+          state.sepiaMode = t === 'sepia';
+          persistState();
+          syncGlobalPreferences();
+          if (state.activeTab === 'map') renderSidebar();
+          return;
+        }
+        const sBtn = e.target.closest('[data-qr-size]');
+        if (sBtn) {
+          state.fontSize = sBtn.dataset.qrSize;
+          persistState();
+          syncGlobalPreferences();
+          return;
+        }
+        const fBtn = e.target.closest('[data-qr-family]');
+        if (fBtn) {
+          state.fontFamily = fBtn.dataset.qrFamily;
+          persistState();
+          syncGlobalPreferences();
+          return;
+        }
+        if (e.target.closest('#toggle-citations-qr')) {
+          toggleCitations();
+        }
+      });
+    }
+    document.addEventListener('click', e => {
+      if (qrPopoverEl && qrPopoverEl.classList.contains('open') && !qrPopoverEl.contains(e.target) && e.target !== btnQuickReaderEl) {
+        setQuickReaderOpen(false);
+      }
     });
 
     // Settings Sheet
@@ -5603,14 +6701,21 @@
 
     // Keyboard Escape to close sheet or mobile detail
     document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') {
-        if (printBackdropEl.classList.contains('open')) setPrintOpen(false);
-        else if (glossaryBackdropEl.classList.contains('open')) closeGlossary();
-        else if (quizState.open) setQuizOpen(false);
-        else if (state.actionSheetOpen) setActionSheetOpen(false);
-        else if (state.settingsOpen) setSettingsOpen(false);
-        else document.body.classList.remove('mobile-detail-open');
-      }
+      if (e.key !== 'Escape') return;
+      const lb = document.getElementById('lightbox-backdrop');
+      const sc = document.getElementById('sharecard-backdrop');
+      const tl = document.getElementById('timeline-backdrop');
+      if (lb && lb.classList.contains('open')) lb.classList.remove('open');
+      else if (sc && sc.classList.contains('open')) sc.classList.remove('open');
+      else if (tl && tl.classList.contains('open')) tl.classList.remove('open');
+      else if (qrPopoverEl && qrPopoverEl.classList.contains('open')) setQuickReaderOpen(false);
+      else if (printBackdropEl.classList.contains('open')) setPrintOpen(false);
+      else if (glossaryBackdropEl.classList.contains('open')) closeGlossary();
+      else if (quizState.open) setQuizOpen(false);
+      else if (state.actionSheetOpen) setActionSheetOpen(false);
+      else if (state.settingsOpen) setSettingsOpen(false);
+      else if (state.zenMode && typeof setZenMode === 'function') setZenMode(false);
+      else closeMobileDetail();
     });
 
 
@@ -5634,9 +6739,16 @@
 
       const width = el.clientWidth || 340;
       const height = el.clientHeight || 300;
+      const MAP_REGION_BOUNDS = {
+        all: { minLon: 101.6, maxLon: 115.6, minLat: 8.0, maxLat: 23.6 },
+        bac: { minLon: 101.6, maxLon: 109.6, minLat: 19.2, maxLat: 23.7 },
+        trung: { minLon: 105.4, maxLon: 113.5, minLat: 10.6, maxLat: 19.6 },
+        'tay-nguyen': { minLon: 106.4, maxLon: 109.6, minLat: 11.2, maxLat: 15.6 },
+        nam: { minLon: 103.5, maxLon: 112.5, minLat: 8.2, maxLat: 12.2 }
+      };
+      const bounds = MAP_REGION_BOUNDS[state.selectedMapRegion] || MAP_REGION_BOUNDS.all;
       const padX = 18, padY = 14;
-      const minLon = 101.6, maxLon = 115.6;
-      const minLat = 8.0, maxLat = 23.6;
+      const { minLon, maxLon, minLat, maxLat } = bounds;
 
       const mercX = (lon) => (lon * Math.PI) / 180;
       const mercY = (lat) => Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI / 180) / 2));
@@ -5677,7 +6789,10 @@
 
       const vnSvg = `<path d="${geomToPath(data.vietnam)}" fill="${vnFill}" stroke="${vnStroke}" stroke-width="1.35" stroke-linejoin="round" />`;
 
-      const archSvg = (data.archipelagos || []).map(a => {
+      const archSvg = (data.archipelagos || []).filter(a => {
+        const [lon, lat] = a.coords || [0, 0];
+        return lon >= minLon && lon <= maxLon && lat >= minLat && lat <= maxLat;
+      }).map(a => {
         const [lx, ly] = project(a.coords);
         const dots = (a.dots || []).map(d => {
           const [dx, dy] = project(d);
@@ -5702,7 +6817,7 @@
 
       for (const hub of orderedHubs) {
         const [px, py] = project(hub.coords);
-        const estW = Math.max(36, hub.name.length * 5.2);
+        const estW = Math.max(40, hub.name.length * 5.9);
         const estH = 11.5;
         const candidates = [
           { dx: 8.5, dy: 3.5, anchor: 'start', box: { x0: px + 8, y0: py - 7, x1: px + 8 + estW, y1: py + 4.5 } },
@@ -5794,6 +6909,8 @@
           actionSheetTitleEl.textContent = custom.title;
           actToggleCiteLabelEl.textContent = state.showCitations ? 'Ẩn trích dẫn trong bài' : 'Hiện trích dẫn trong bài';
           actToggleBookmarkLabelEl.textContent = state.savedIds.includes(custom.id) ? 'Bỏ lưu phong tục này' : 'Lưu phong tục này';
+          const zenLbl = document.getElementById('act-toggle-zen-label');
+          if (zenLbl) zenLbl.textContent = state.zenMode ? 'Thoát chế độ đọc tập trung' : 'Chế độ đọc tập trung (Zen)';
         }
       }
       actionSheetBackdropEl.classList.toggle('open', open);
@@ -5818,6 +6935,31 @@
       copyTextSafe(lines.join('\n'), 'Đã sao chép danh mục trích dẫn');
       setActionSheetOpen(false);
     });
+
+    const actCopyLinkEl = document.getElementById('act-copy-link');
+    if (actCopyLinkEl) {
+      actCopyLinkEl.addEventListener('click', () => {
+        const custom = CUSTOMS.find(c => c.id === state.selectedCustomId) || CUSTOMS[0];
+        if (!custom) return;
+        const shareUrl = window.location.origin + window.location.pathname + '#/phong-tuc/' + encodeURIComponent(custom.id);
+        copyTextSafe(shareUrl, 'Đã sao chép liên kết bài viết');
+        setActionSheetOpen(false);
+      });
+    }
+    const actShareCardEl = document.getElementById('act-open-sharecard');
+    if (actShareCardEl) {
+      actShareCardEl.addEventListener('click', () => {
+        setActionSheetOpen(false);
+        if (typeof openShareCardModal === 'function') openShareCardModal();
+      });
+    }
+    const actZenEl = document.getElementById('act-toggle-zen');
+    if (actZenEl) {
+      actZenEl.addEventListener('click', () => {
+        setActionSheetOpen(false);
+        if (typeof setZenMode === 'function') setZenMode(!state.zenMode);
+      });
+    }
 
     document.getElementById('act-copy-summary').addEventListener('click', () => {
       const custom = CUSTOMS.find(c => c.id === state.selectedCustomId) || CUSTOMS[0];
@@ -5890,6 +7032,17 @@
         trung: ['12 chén chè đậu ván/trôi nước nhỏ + 1 tô lớn và xôi', 'Trầu cau, trà rượu, bánh ít và hoa quả tươi', 'Chuẩn bị bài văn khấn tạ ơn 12 Bà Mụ và 3 Đức Ông', 'Mâm đồ vật bốc thử nghề trong ngày tròn 1 tuổi'],
         nam: ['Bé trai cúng 12 chén chè đậu trắng; bé gái cúng chè trôi nước', '12 đĩa xôi nhỏ + 1 đĩa lớn, gà luộc hoặc vịt luộc', 'Hoa tươi, trầu cau têm, trà rượu và đèn cầy', 'Mâm bốc đồ thôi nôi đặt giữa nhà trong không khí sum vầy']
       }
+    ,
+      "tet-nguyen-tieu": {"title":"Sổ tay chuẩn bị Tết Nguyên Tiêu (Rằm tháng Giêng)","bac":["Hương hoa tươi (cúc vàng, huệ trắng), trầu cau têm và nước sạch","Đĩa chè trôi nước (bánh trôi) hoặc xôi gấc thanh tịnh","Mâm lễ mặn hoặc chay giản dị dâng gia tiên và Thổ Công","Tắt nến, hương an toàn trước khi ra ngoài đi lễ chùa cầu an"],"trung":["Lau dọn bàn thờ, châm đèn dầu hoặc nến thanh sạch","Bánh ít, chè trôi nước, trái cây ngũ quả và hoa tươi","Mâm cơm cúng rằm đầu năm dâng tổ tiên trước giờ Ngọ","Viết sớ cầu an đơn giản, thành tâm không phô trương"],"nam":["Mâm cúng chay thanh đạm (chè trôi nước, trái cây tươi, bánh in)","Hoa vạn thọ hoặc hoa cúc, bình trà nóng và đèn cầy","Cúng rằm trưa hoặc chiều sớm rồi đi lễ chùa, ngắm trăng","Hạn chế đốt vàng mã, giữ tâm thế an hòa mở đầu năm mới"]},
+      "tet-han-thuc": {"title":"Sổ tay chuẩn bị Tết Hàn Thực (Mùng 3 tháng 3)","bac":["Bột gạo nếp cái hoa vàng nhào vừa độ dẻo mịn","Đường phên cắt vuông làm nhân bánh trôi; đậu xanh đồ chín làm bánh chay","Vừng trắng rang thơm và bát nước hoa bưởi thanh mát","Nén hương trầm, hoa tươi dâng bàn thờ gia tiên trước khi thụ lộc"],"trung":["Chuẩn bị bánh trôi nước và chè đậu xanh đánh dịu mát","Hoa tươi theo mùa, trà nóng và đĩa trái cây thanh sạch","Thắp hương tưởng nhớ tổ tiên vào buổi sáng mùng 3","Quây quần nặn bánh cùng con trẻ lưu giữ nếp nhà"],"nam":["Bánh trôi nước (chè ỷ) nấu nước đường gừng ấm dịu","Hoa tươi, đĩa trái cây nhỏ và nước trà thanh khiết","Hương đăng giản dị dâng bàn thờ ông bà buổi sáng","Chia sẻ ý nghĩa câu chuyện tiết Hàn Thực với gia đình"]},
+      "tet-thanh-minh": {"title":"Sổ tay Tết Thanh Minh & Tảo mộ","bac":["Dụng cụ dọn dẹp: kéo tỉa, chổi tre, xẻng nhỏ đắp đất mộ","Hương đèn, hoa cúc vàng, trầu cau, rượu trắng và xôi gà (hoặc hoa quả)","Áo quần gọn gàng, giày dép chắc chắn khi di chuyển nghĩa trang","Thu gom rác, kiểm tra tàn hương tắt hẳn trước khi ra về"],"trung":["Dọn cỏ, đắp lại nấm mộ tổ tiên và lau sạch bia đá","Mâm lễ gọn gàng: hương hoa, trầu rượu, bánh trái theo mùa","Thắp hương trình báo lễ Chạp/Thanh Minh đầy đủ từ mộ tổ","Tổ chức bữa cơm sum họp họ hàng sau khi viếng mộ"],"nam":["Phát quang cỏ dại, sơn sửa/lau chùi bia mộ ông bà sạch sẽ","Hoa vạn thọ, trái cây tươi, bánh tét hoặc bánh ít và trà rượu","Mang theo nón, nước uống đủ khi đi tảo mộ sớm buổi sáng","Dọn gọn vỏ hoa, không xả rác nhựa tại khu nghĩa trang"]},
+      "le-vu-lan-ram-thang-bay": {"title":"Sổ tay Lễ Vu Lan & Rằm tháng Bảy","bac":["Mâm cúng Phật & gia tiên (ưu tiên mâm chay thanh tịnh, hoa sen hoặc cúc)","Bông hồng đỏ / trắng cài áo tưởng nhớ ân đức sinh thành","Mâm cúng chúng sinh (cháo loãng, bỏng ngô, gạo muối, bánh kẹo) đặt ngoài trời","Hạn chế tối đa đốt vàng mã; rắc gạo muối gọn gàng sau lễ"],"trung":["Chuẩn bị mâm cúng chay hoặc mặn trang nghiêm dâng cửu huyền thất tổ","Bánh nậm, chè đậu, trái cây theo mùa và bình hoa tươi","Lễ cúng cô hồn (thí thực) buổi chiều tối với cháo trắng và bánh trái","Dành thời gian thăm hỏi, tri ân cha mẹ hoặc làm việc thiện"],"nam":["Mâm cúng chay (xôi chè, rau củ kho, canh nấm) dâng bàn thờ gia tiên","Mâm cúng thí thực ngoài sân với muối gạo, cháo loãng, khoai bắp, mía","Hoa tươi, đèn nến và tham dự lễ cài hoa hồng tại chùa","Giữ vệ sinh đường phố, chia sẻ đồ lễ cho người khó khăn"]},
+      "tet-trung-thu": {"title":"Sổ tay chuẩn bị Tết Trung Thu (Rằm tháng Tám)","bac":["Bánh nướng, bánh dẻo cổ truyền (nhân thập cẩm hoặc đậu xanh)","Mâm ngũ quả trông trăng: bưởi diễn/bưởi đào, hồng đỏ, chuối, na, cốm làng Vòng","Đèn ông sao, đèn kéo quân giấy kiếng và mặt nạ giấy bồi","Thắp hương gia tiên trước rồi cả nhà quây quần phá cỗ đêm trăng"],"trung":["Bánh Trung Thu, chè bưởi/chè sen và trái cây theo mùa","Đèn lồng giấy Hội An và mâm trà nóng ngắm trăng sân nhà","Hương hoa dâng tổ tiên buổi chiều tối rằm tháng Tám","Kể chuyện chú Cuội – chị Hằng và chơi rước đèn cùng trẻ nhỏ"],"nam":["Bánh Trung Thu, bưởi năm roi, thanh long, nhãn và trà nóng","Lồng đèn ông sao, đèn giấy xếp và trống lân vui nhộn","Mâm cúng nhỏ dâng ông bà buổi tối trước giờ phá cỗ","Giữ an toàn nến trong lồng đèn giấy, ưu tiên đèn LED an toàn"]},
+      "tuc-xong-dat-mung-tuoi": {"title":"Sổ tay Xông đất, Xuất hành & Mừng tuổi đầu năm","bac":["Chuẩn bị khay mứt Tết, hạt dưa, ấm trà sen nóng và đĩa trầu cau","Đổi sẵn tiền mới phẳng phiu, cho vào phong bao lì xì đỏ từ trước Giao thừa","Sắp sẵn trang phục tươm tất đi lễ chùa và chúc Tết nội ngoại","Chuẩn bị câu chúc thọ trang trọng dành cho ông bà, cha mẹ trước tiên"],"trung":["Dọn gọn phòng khách, châm hương bàn thờ gia tiên sáng Mùng Một","Bánh mứt, hạt dưa, trà gừng/trà sen và phong bao đỏ có câu đối","Sắp xếp lịch thăm hỏi Mùng Một (nội), Mùng Hai (ngoại), Mùng Ba (thầy)","Dặn trẻ nhỏ nhận lì xì bằng hai tay, không mở bao trước mặt khách"],"nam":["Bày khay mứt dừa, kẹo, bánh tét và trà nóng đón khách xông nhà","Phong bao lì xì đỏ tươi, số lượng dư dả mừng cả con cháu lẫn khách","Khởi hành sáng Mùng Một nhẹ nhàng, vui vẻ theo tinh thần du xuân","Gửi lời chúc bình an, sức khỏe đầu năm tới hàng xóm láng giềng"]},
+      "le-ta-dat-cuoi-nam": {"title":"Sổ tay chuẩn bị Lễ Tạ đất cuối năm","bac":["Dọn dẹp ban thờ Thổ Công, lau tỉa chân nhang (giữ lại số lẻ) trước khi bày lễ","Gà trống luộc ngậm hoa hồng, đĩa xôi gấc, trầu cau têm và rượu trắng","Gạo muối sạch, ấm trà sen và bình hoa cúc vàng tươi","Hoàn tất lễ Tạ đất từ sau mùng 10 đến trước 23 tháng Chạp"],"trung":["Sắp xếp kết hợp dịp chạp mả và dọn dẹp nhà cửa cuối năm","Mâm lễ mặn gọn gàng, trà rượu, trầu cau và hoa tươi","Bài khấn ngắn gọn tri ân Thổ Công, Long Mạch đã che chở cả năm","Giữ lễ tiết độ, tránh đốt vàng mã tràn lan gây khói bụi"],"nam":["Dọn sạch bàn thờ Ông Địa – Thần Tài và gia tiên trong tháng Chạp","Gà luộc (hoặc heo quay tùy điều kiện), xôi chè, bông vạn thọ, hoa cúc","Nước trà, 3–5 chén nước sạch và đĩa trái cây tươi theo mùa","Hạ lễ, gia đình sum vầy dùng bữa cơm tất niên ấm áp"]},
+      "dong-tho-nhap-trach": {"title":"Sổ tay Lễ Động thổ & Nhập trạch","bac":["Mâm ngũ quả, hương hoa cúc, trầu cau, gạo muối và nước sạch","Xôi gấc, gà luộc nguyên con và chén rượu trắng dâng Thổ Công","Khi nhập trạch: mang theo bếp lửa/ấm nước đun sôi, chiếu mới và bài vị gia tiên","Đun sôi một ấm nước trà và mở đèn, quạt tạo sinh khí ấm áp cho nhà mới"],"trung":["Chọn ngày giờ thuận tiện cho gia đình, vệ sinh nhà mới sạch tinh tươm","Mâm lễ hương hoa, trầu cau, bộ tam sinh hoặc xôi gà vừa đủ","Đặt bàn thờ gia tiên quay đúng vị trí thoáng sáng, trang nghiêm","Mời người thân ghé chia vui, giữ không khí đầm ấm ngày về nhà mới"],"nam":["Hương đèn, hoa vạn thọ, mâm trái cây Cầu – Dừa – Đủ – Xoài và trầu cau","Bánh ít, xôi chè hoặc mâm cơm mặn cúng Thổ Thần – Ông Địa","Đem gạo, muối, nước sạch, bếp nấu vào nhà khi bắt đầu lễ nhập trạch","Hoàn thiện thủ tục an toàn điện nước trước khi gia đình chuyển vào ở"]},
+      "tuc-mung-tho": {"title":"Sổ tay tổ chức Lễ Mừng thọ & Lên lão","bac":["Áo dài lụa đỏ hoặc vàng trang trọng dành cho các cụ thượng thọ","Quà kính biếu thiết thực (trà quý, sách ảnh gia đình, vật dụng chăm sóc sức khỏe)","Trướng mừng thọ, câu đối chúc phúc và mâm cỗ sum vầy họ hàng","Bố trí ghế ngồi êm ái, chụp ảnh lưu niệm nhiều thế hệ"],"trung":["Chuẩn bị bánh trái, mâm cỗ thanh đạm hợp khẩu vị người lớn tuổi","Áo lễ trang nghiêm, hoa tươi và thư chúc thọ từ con cháu","Mời các cụ ngồi vị trí trung tâm khi con cháu lần lượt dâng trà chúc thọ","Chú ý thời lượng buổi lễ gọn gàng để các cụ giữ gìn sức khỏe"],"nam":["Trang trí phông nền ấm cúng với hoa mai/cúc vàng và ảnh kỷ niệm gia đình","Đặt bánh mừng thọ, trái cây tươi và món ăn mềm dễ dùng cho ông bà","Con cháu mặc trang phục lịch sự cùng dâng lời chúc và lắng nghe chuyện xưa","Ghi hình lại lời dặn dò của ông bà làm kỷ vật gia đình"]},
+      "nghi-le-tang-ma": {"title":"Sổ tay nghi thức Tang lễ & Giỗ tuần","bac":["Phối hợp gia tộc lập ban tang lễ rõ ràng, phân công tiếp khách và hậu cần","Lập bàn thờ vong trang nghiêm (di ảnh, bát hương, đèn nến, hoa cúc trắng)","Theo dõi các mốc tuần quan trọng: 3 ngày (mở cửa mả), 49 ngày, 100 ngày, Tiểu tường, Đại tường","Giữ không khí trang nghiêm, tối giản rải vàng mã và hạn chế kèn trống khuya"],"trung":["Bố trí linh đường gọn gàng, chu đáo việc tiếp đón bà con nội ngoại","Chuẩn bị lễ vật mộc mạc (hương đèn, hoa trắng, mâm cơm chay hoặc mặn)","Ghi chép sổ phúng điếu cẩn thận để thuận tiện cảm tạ sau tang lễ","Thực hiện các tuần cúng thất và giỗ đầu đúng ngày Âm lịch"],"nam":["Chuẩn bị bàn thờ vong thanh tịnh với hoa huệ trắng, nhang đèn và trà nước","Sắp xếp rạp tiếp khách gọn gàng, đảm bảo vệ sinh và an toàn giao thông","Tổ chức lễ cúng cơm sáng chiều và lễ cầu siêu theo truyền thống gia đình","Lưu ngày mất Âm lịch vào Sổ tay Gia đình Nếp Việt để nhớ ngày giỗ"]}
     };
 
     const QUIZ_QUESTIONS = window.NEPVIET_DATA.QUIZ_QUESTIONS;
@@ -6034,10 +7187,26 @@
       score: 0,
       selectedOpt: null,
       showQuizSource: false,
-      finished: false
+      finished: false,
+      customFilterId: null
     };
 
+    function openQuizForCustom(customId) {
+      if (typeof studyState !== 'undefined') studyState.mode = 'quiz';
+      quizState.customFilterId = customId;
+      quizState.tier = 'all';
+      quizState.index = 0;
+      quizState.score = 0;
+      quizState.selectedOpt = null;
+      quizState.finished = false;
+      setQuizOpen(true);
+    }
+
     function getActiveQuizList() {
+      if (quizState.customFilterId) {
+        const subset = QUIZ_QUESTIONS.filter(q => q.customId === quizState.customFilterId);
+        if (subset.length) return subset;
+      }
       return quizState.tier === 'all'
         ? QUIZ_QUESTIONS
         : QUIZ_QUESTIONS.filter(q => q.tier === quizState.tier);
@@ -6081,11 +7250,19 @@
 
       const item = activeList[quizState.index] || activeList[0];
       const src = SOURCES[item.sourceId];
+      const linkedCustom = item && item.customId ? CUSTOMS.find(c => c.id === item.customId) : null;
+      const filterCustom = quizState.customFilterId ? CUSTOMS.find(c => c.id === quizState.customFilterId) : null;
+      const filterBannerHtml = filterCustom ? `
+        <div class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl text-xs" style="background: var(--ios-tint-soft); color: var(--ios-tint);">
+          <span class="truncate font-semibold">Đang ôn riêng: ${escapeHtml(filterCustom.title)}</span>
+          <button type="button" id="btn-quiz-clear-custom" class="shrink-0 font-bold underline">Xem đủ ${QUIZ_QUESTIONS.length} câu</button>
+        </div>
+      ` : '';
       const answered = quizState.selectedOpt !== null;
       quizProgressLabelEl.textContent = `Câu ${quizState.index + 1}/${activeList.length}`;
 
       quizBodyEl.innerHTML = `
-        ${typeof buildStudyModeBarHtml === "function" ? buildStudyModeBarHtml() : ""}${tierBarHtml}
+        ${typeof buildStudyModeBarHtml === "function" ? buildStudyModeBarHtml() : ""}${filterBannerHtml || tierBarHtml}
         <div class="w-full h-1.5 rounded-full overflow-hidden" style="background: var(--ios-fill);">
           <div class="h-full rounded-full transition-all" style="width: ${((quizState.index + (answered ? 1 : 0)) / activeList.length) * 100}%; background: var(--ios-jade);"></div>
         </div>
@@ -6116,6 +7293,7 @@
               ${quizState.selectedOpt === item.answer ? 'Chính xác!' : 'Chưa đúng — Đáp án đúng là ' + String.fromCharCode(65 + item.answer)}
             </div>
             <p class="text-[13.5px] leading-relaxed m-0">${item.explain}</p>
+            ${linkedCustom ? `<div class="pt-1"><button type="button" class="quiz-link-btn" data-quiz-open-custom="${linkedCustom.id}"><i data-lucide="book-open" class="w-3.5 h-3.5"></i><span>Đọc bài liên quan: ${escapeHtml(linkedCustom.title)} →</span></button></div>` : ''}
             <div class="pt-2 flex items-center justify-between" style="border-top: 0.5px solid var(--ios-separator);">
               <span class="text-xs" style="color: var(--ios-secondary);">Trích dẫn nguồn đáp án</span>
               <button type="button" id="btn-quiz-toggle-src" class="text-xs font-semibold" style="color: var(--ios-tint);">${quizState.showQuizSource ? 'Ẩn nguồn' : 'Hiện nguồn'}</button>
@@ -6139,13 +7317,29 @@
       quizBackdropEl.classList.toggle('open', open);
     }
 
-    document.getElementById('btn-open-quiz').addEventListener('click', () => setQuizOpen(true));
+    document.getElementById('btn-open-quiz').addEventListener('click', () => { quizState.customFilterId = null; setQuizOpen(true); });
     document.getElementById('btn-close-quiz').addEventListener('click', () => setQuizOpen(false));
     quizBackdropEl.addEventListener('click', e => {
       if (e.target === quizBackdropEl) setQuizOpen(false);
     });
 
     quizBodyEl.addEventListener('click', e => {
+      const openLinkedBtn = e.target.closest('[data-quiz-open-custom]');
+      if (openLinkedBtn) {
+        const cid = openLinkedBtn.dataset.quizOpenCustom;
+        setQuizOpen(false);
+        openCustom(cid);
+        return;
+      }
+      if (e.target.closest('#btn-quiz-clear-custom')) {
+        quizState.customFilterId = null;
+        quizState.index = 0;
+        quizState.score = 0;
+        quizState.selectedOpt = null;
+        quizState.finished = false;
+        renderQuiz();
+        return;
+      }
       const tierBtn = e.target.closest('[data-quiz-tier]');
       if (tierBtn) {
         quizState.tier = tierBtn.dataset.quizTier;
@@ -6694,6 +7888,9 @@
 
       ttsState.chunkIdx = idx;
       highlightTtsChunk(idx);
+      if (ttsState.chunks.length > 0 && idx >= Math.floor(ttsState.chunks.length * 0.5) && state.selectedCustomId) {
+        markCustomRead(state.selectedCustomId);
+      }
       ttsStatusEl.textContent = `Đang tạo giọng VieNeu (${idx + 1}/${ttsState.chunks.length})...`;
       btnTtsToggleEl.innerHTML = '<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i>';
       safeCreateIcons();
@@ -6806,6 +8003,9 @@
 
       ttsState.chunkIdx = idx;
       highlightTtsChunk(idx);
+      if (ttsState.chunks.length > 0 && idx >= Math.floor(ttsState.chunks.length * 0.5) && state.selectedCustomId) {
+        markCustomRead(state.selectedCustomId);
+      }
 
       const subParts = splitBrowserSentences(ttsState.chunks[idx]);
       let subIdx = 0;
@@ -7144,11 +8344,200 @@
       copyTextSafe(lines.join('\n'), printIncludeCitations ? 'Đã sao chép bản tóm tắt (kèm trích dẫn)' : 'Đã sao chép bản tóm tắt');
     });
 
-    // Initial Boot
+    // P2: Monthly Lunar Grid, 2-Way Converter & Full 1-Click JSON Backup/Restore
+    (function initP2Features() {
+      const sb = document.getElementById('sidebar-content');
+      if (sb) {
+        sb.addEventListener('click', (e) => {
+          const dirBtn = e.target.closest('[data-lunar-dir]');
+          if (dirBtn) {
+            state.lunarConvDir = dirBtn.dataset.lunarDir;
+            renderSidebar();
+            return;
+          }
+          if (e.target.closest('#btn-cal-prev')) {
+            if (state.calMonth === 1) { state.calMonth = 12; state.calYear -= 1; }
+            else state.calMonth -= 1;
+            renderSidebar();
+            return;
+          }
+          if (e.target.closest('#btn-cal-next')) {
+            if (state.calMonth === 12) { state.calMonth = 1; state.calYear += 1; }
+            else state.calMonth += 1;
+            renderSidebar();
+            return;
+          }
+          if (e.target.closest('#btn-cal-today')) {
+            const now = new Date();
+            state.calYear = now.getFullYear();
+            state.calMonth = now.getMonth() + 1;
+            state.calSelectedIso = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+            renderSidebar();
+            return;
+          }
+          const cell = e.target.closest('[data-cal-iso]');
+          if (cell) {
+            const iso = cell.dataset.calIso;
+            state.calSelectedIso = iso;
+            const [y, m] = iso.split('-').map(Number);
+            if (y && m) { state.calYear = y; state.calMonth = m; }
+            renderSidebar();
+          }
+        });
+
+        const updateReverseResult = () => {
+          const dEl = document.getElementById('lunar-rev-day');
+          const mEl = document.getElementById('lunar-rev-month');
+          const yEl = document.getElementById('lunar-rev-year');
+          const lEl = document.getElementById('lunar-rev-leap');
+          const out = document.getElementById('lunar-rev-result');
+          if (!dEl || !mEl || !yEl || !out) return;
+          const d = Math.max(1, Math.min(30, parseInt(dEl.value, 10) || 1));
+          const m = Math.max(1, Math.min(12, parseInt(mEl.value, 10) || 1));
+          const y = Math.max(1900, Math.min(2100, parseInt(yEl.value, 10) || new Date().getFullYear()));
+          const leap = Boolean(lEl && lEl.checked);
+          state.lunarRevDay = d; state.lunarRevMonth = m; state.lunarRevYear = y; state.lunarRevLeap = leap;
+          const s = VNLunar.convertLunar2Solar(d, m, y, leap ? 1 : 0, 7);
+          if (!s || !s.day) {
+            out.textContent = 'Không có tháng nhuận này trong năm ' + y;
+          } else {
+            out.textContent = '→ ' + d + '/' + m + (leap ? ' nhuận' : '') + '/' + y + ' ÂL = Ngày ' + s.day + '/' + s.month + '/' + s.year + ' DL (' + VNLunar.getCanChiDay(s.jd) + ')';
+          }
+        };
+        sb.addEventListener('input', (e) => {
+          if (['lunar-rev-day', 'lunar-rev-month', 'lunar-rev-year'].includes(e.target && e.target.id)) {
+            updateReverseResult();
+          }
+        });
+        sb.addEventListener('change', (e) => {
+          if (e.target && e.target.id === 'lunar-rev-leap') updateReverseResult();
+        });
+      }
+
+      // Full Backup allowlist (intentionally excludes nepviet_vieneu_key so personal API keys are never exported)
+      const BACKUP_KEYS = [
+        'nepviet_saved', 'nepviet_read_ids', 'nepviet_family_events',
+        'nepviet_prayer_profile', 'nepviet_checklists', 'nepviet_flashcards_known',
+        'nepviet_daily_streak', 'nepviet_dark', 'nepviet_sepia',
+        'nepviet_font', 'nepviet_font_family', 'nepviet_thumbs',
+        'nepviet_tts_engine', 'nepviet_tts_provider', 'nepviet_vieneu_voice',
+        'nepviet_vieneu_endpoint', 'nepviet_tts_resume', 'nepviet_last_custom'
+      ];
+
+      const btnBackup = document.getElementById('btn-backup-all');
+      if (btnBackup) {
+        btnBackup.addEventListener('click', () => {
+          const data = {};
+          let count = 0;
+          try {
+            for (const key of BACKUP_KEYS) {
+              const val = localStorage.getItem(key);
+              if (val !== null) { data[key] = val; count += 1; }
+            }
+          } catch (_) {}
+          const payload = {
+            app: 'nepviet',
+            version: 2,
+            exportedAt: new Date().toISOString(),
+            data
+          };
+          const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'nepviet-backup-' + new Date().toISOString().slice(0, 10) + '.json';
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+          showToast('Đã xuất bản sao lưu (' + count + ' mục dữ liệu)');
+        });
+      }
+
+      const inputRestore = document.getElementById('input-restore-all');
+      if (inputRestore) {
+        inputRestore.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(String(reader.result || '{}'));
+              if (!parsed || typeof parsed !== 'object' || parsed.app !== 'nepviet' || !parsed.data || typeof parsed.data !== 'object') {
+                throw new Error('Invalid backup format');
+              }
+              const allowed = new Set(BACKUP_KEYS);
+              let restored = 0;
+              for (const [k, v] of Object.entries(parsed.data)) {
+                if (!allowed.has(k) || typeof v !== 'string') continue;
+                localStorage.setItem(k, v);
+                restored += 1;
+              }
+              if (restored === 0) throw new Error('No restorable keys');
+              // Hydrate in-memory state cleanly
+              const safeJson = (k, fallback) => { try { const r = localStorage.getItem(k); return r ? JSON.parse(r) : fallback; } catch (_) { return fallback; } };
+              state.savedIds = Array.from(new Set((safeJson('nepviet_saved', []) || []).map(migrateCustomId)));
+              state.readIds = Array.from(new Set((safeJson('nepviet_read_ids', []) || []).map(migrateCustomId)));
+              state.familyEvents = (safeJson('nepviet_family_events', []) || []).map(ev =>
+                ev && ev.customId ? { ...ev, customId: migrateCustomId(ev.customId) } : ev
+              );
+              state.prayerProfile = safeJson('nepviet_prayer_profile', {}) || {};
+              state.darkMode = localStorage.getItem('nepviet_dark') === 'true';
+              state.sepiaMode = !state.darkMode && localStorage.getItem('nepviet_sepia') === 'true';
+              const fSz = localStorage.getItem('nepviet_font');
+              if (['sm', 'md', 'lg'].includes(fSz)) state.fontSize = fSz;
+              const fFam = localStorage.getItem('nepviet_font_family');
+              if (['sans', 'serif'].includes(fFam)) state.fontFamily = fFam;
+              const th = localStorage.getItem('nepviet_thumbs');
+              if (th !== null) state.showThumbnails = th === '1';
+              const eng = localStorage.getItem('nepviet_tts_engine');
+              if (['vieneu', 'browser'].includes(eng)) state.ttsEngine = eng;
+              const prv = localStorage.getItem('nepviet_tts_provider');
+              if (prv) state.ttsProvider = prv === 'azure' ? 'google-chirp3' : prv;
+              const vSel = localStorage.getItem('nepviet_vieneu_voice');
+              if (vSel) state.vieneuVoice = vSel;
+              const ep = localStorage.getItem('nepviet_vieneu_endpoint');
+              if (ep && ep.startsWith('https://')) state.vieneuEndpoint = ep;
+              if (typeof checklistState === 'object') {
+                const nextCk = safeJson('nepviet_checklists', {});
+                Object.keys(checklistState).forEach(k => delete checklistState[k]);
+                Object.assign(checklistState, nextCk);
+              }
+              if (typeof studyState === 'object') {
+                studyState.fcKnown = safeJson('nepviet_flashcards_known', []);
+                studyState.dailyData = safeJson('nepviet_daily_streak', studyState.dailyData);
+              }
+              syncGlobalPreferences();
+              renderSidebar();
+              renderDetail();
+              setSettingsOpen(false);
+              showToast('Đã khôi phục thành công ' + restored + ' mục dữ liệu!');
+            } catch (_) {
+              showToast('Tệp sao lưu Nếp Việt không hợp lệ');
+            } finally {
+              e.target.value = '';
+            }
+          };
+          reader.readAsText(file);
+        });
+      }
+    })();
+
+    // Initial Boot (deep-link hash first, otherwise last-read custom)
     detailNavTitleEl.classList.add('collapsed-hidden');
     syncGlobalPreferences();
-    renderSidebar();
-    renderDetail();
+    let _bootedFromHashDetail = false;
+    if (window.location.hash) {
+      _bootedFromHashDetail = applyRouteFromHash(window.location.hash);
+    } else {
+      try {
+        const lastRaw = localStorage.getItem('nepviet_last_custom');
+        const lastId = lastRaw ? migrateCustomId(lastRaw) : '';
+        if (lastId && CUSTOMS.some(c => c.id === lastId)) state.selectedCustomId = lastId;
+      } catch (_) {}
+    }
+    if (!_bootedFromHashDetail) {
+      renderSidebar();
+      renderDetail();
+    }
 
     // =========================================================================
     // PWA SERVICE WORKER: AUTO-UPDATE DETECTION & USER NOTIFICATION
@@ -7281,11 +8670,7 @@
           if (e.target === lightboxEl) closeLightbox();
         });
       }
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && lightboxEl && lightboxEl.classList.contains('open')) {
-          closeLightbox();
-        }
-      });
+      // Escape handled centrally by top-down Escape listener
 
       // Delegated click for lightbox figures inside detail body
       if (detailScrollEl) {
@@ -7305,20 +8690,24 @@
             const maxScroll = Math.max(1, detailScrollEl.scrollHeight - detailScrollEl.clientHeight);
             const pct = Math.min(100, Math.max(0, (detailScrollEl.scrollTop / maxScroll) * 100));
             if (progressFillEl) progressFillEl.style.width = pct.toFixed(1) + '%';
+            if (pct >= 65 && state.selectedCustomId) markCustomRead(state.selectedCustomId);
 
-            // ScrollSpy for jump-bar pills
-            const pills = [...detailScrollEl.querySelectorAll('.jump-pill[data-jump-target]')];
+            // ScrollSpy for jump-bar pills (uses data-jump-sec)
+            const pills = [...detailScrollEl.querySelectorAll('.jump-pill[data-jump-sec]')];
             if (pills.length) {
               const containerTop = detailScrollEl.getBoundingClientRect().top + 96;
-              let activeTarget = pills[0].dataset.jumpTarget;
+              let activeTarget = pills[0].dataset.jumpSec;
               for (const p of pills) {
-                const sec = document.getElementById(p.dataset.jumpTarget);
+                const sec = document.getElementById(p.dataset.jumpSec);
                 if (sec && sec.getBoundingClientRect().top <= containerTop) {
-                  activeTarget = p.dataset.jumpTarget;
+                  activeTarget = p.dataset.jumpSec;
                 }
               }
               pills.forEach(p => {
-                const isAct = p.dataset.jumpTarget === activeTarget;
+                const isAct = p.dataset.jumpSec === activeTarget;
+                if (isAct && !p.classList.contains('active')) {
+                  try { p.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' }); } catch (_) {}
+                }
                 p.classList.toggle('active', isAct);
               });
             }
@@ -7345,8 +8734,7 @@
           const dx = t.clientX - swipeStartX;
           const dy = Math.abs(t.clientY - swipeStartY);
           if (dx > 75 && dy < 60) {
-            const backBtn = document.getElementById('btn-mobile-back');
-            if (backBtn) backBtn.click();
+            closeMobileDetail();
           }
         }, { passive: true });
       }
@@ -7659,9 +9047,7 @@
 
     if (btnZenMode) btnZenMode.addEventListener('click', () => setZenMode(!state.zenMode));
     if (btnZenExit) btnZenExit.addEventListener('click', () => setZenMode(false));
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape' && state.zenMode) setZenMode(false);
-    });
+    // Escape handled centrally by top-down Escape listener
 
     // 2. Map Heritage Filter click delegation
     sidebarContentEl.addEventListener('click', e => {
@@ -8298,9 +9684,9 @@
       const streak = studyState.dailyData.streak || 0;
       return `
         <div class="ios-segmented w-full mb-2">
-          <button type="button" data-study-mode="quiz" class="${studyState.mode === 'quiz' ? 'active' : ''}">Trắc nghiệm (${QUIZ_QUESTIONS.length})</button>
-          <button type="button" data-study-mode="flashcard" class="${studyState.mode === 'flashcard' ? 'active' : ''}">Thẻ nhớ (${totalTerms})</button>
-          <button type="button" data-study-mode="daily" class="${studyState.mode === 'daily' ? 'active' : ''}">Hôm nay${streak > 0 ? ' 🔥' + streak : ''}</button>
+          <button type="button" data-study-mode="quiz" class="ios-seg-btn ${studyState.mode === 'quiz' ? 'active' : ''}">Trắc nghiệm (${QUIZ_QUESTIONS.length})</button>
+          <button type="button" data-study-mode="flashcard" class="ios-seg-btn ${studyState.mode === 'flashcard' ? 'active' : ''}">Thẻ nhớ (${totalTerms})</button>
+          <button type="button" data-study-mode="daily" class="ios-seg-btn ${studyState.mode === 'daily' ? 'active' : ''}">Hôm nay${streak > 0 ? ' 🔥' + streak : ''}</button>
         </div>
       `;
     }
@@ -8310,7 +9696,9 @@
       const totalTerms = Object.keys(GLOSSARY).length;
       const knownCount = studyState.fcKnown.filter(k => GLOSSARY[k]).length;
       const term = studyState.fcKeys[studyState.fcIndex] || Object.keys(GLOSSARY)[0];
-      const def = GLOSSARY[term] || '';
+      const entry = GLOSSARY[term];
+      const def = typeof entry === 'string' ? entry : ((entry && entry.def) || '');
+      const tag = (entry && typeof entry === 'object' && entry.tag) ? entry.tag : 'Thuật ngữ văn hóa Việt';
       const isKnown = studyState.fcKnown.includes(term);
 
       quizProgressLabelEl.textContent = `Thẻ ${studyState.fcIndex + 1}/${studyState.fcKeys.length}`;
@@ -8330,7 +9718,7 @@
         <div class="fc-scene" id="fc-flip-area" role="button" tabindex="0" aria-label="Chạm để lật thẻ ghi nhớ">
           <div class="fc-card ${studyState.fcFlipped ? 'flipped' : ''}">
             <div class="fc-face fc-front">
-              <span class="text-[11px] font-semibold uppercase tracking-widest mb-2" style="color: var(--ios-tint);">Thuật ngữ văn hóa Việt</span>
+              <span class="text-[11px] font-semibold uppercase tracking-widest mb-2" style="color: var(--ios-tint);">${escapeHtml(tag)}</span>
               <div class="editorial-serif text-[26px] font-bold leading-snug" style="color: var(--ios-label);">${escapeHtml(term)}</div>
               <span class="text-xs mt-4" style="color: var(--ios-secondary);">Chạm vào thẻ để xem giải nghĩa</span>
             </div>
@@ -8385,6 +9773,10 @@
             <div class="p-3 rounded-xl text-[13px] leading-relaxed" style="background: var(--ios-fill-secondary); color: var(--ios-label);">
               <strong style="color: ${dd.lastCorrect ? 'var(--ios-jade)' : 'var(--ios-tint)'};">${dd.lastCorrect ? 'Chính xác! Chuỗi ngày học đã được ghi nhận.' : 'Chưa đúng rồi — cùng xem lời giải:'}</strong><br/>
               ${escapeHtml(item.explain)}
+              ${(() => {
+                const dc = item.customId && CUSTOMS.find(c => c.id === item.customId);
+                return dc ? `<div class="mt-2"><button type="button" class="quiz-link-btn" data-quiz-open-custom="${dc.id}"><i data-lucide="book-open" class="w-3.5 h-3.5"></i><span>Đọc bài liên quan: ${escapeHtml(dc.title)} →</span></button></div>` : '';
+              })()}
             </div>
           ` : ''}
         </div>
