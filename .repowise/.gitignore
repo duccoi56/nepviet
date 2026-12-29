@@ -1,0 +1,13 @@
+# Written by repowise: the index stays out of git, the files a team shares do not.
+# Edit it as you like; repowise does not write over a changed file.
+*
+!/components.yaml
+!/config.yaml
+!/decisions.yaml
+!/health-rules.json
+!/policies.yaml
+!/security-dismissals.yaml
+!/teams.yaml
+!/styles/
+!/styles/**
+!.gitignore

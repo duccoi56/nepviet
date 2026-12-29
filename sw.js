@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // Nếp Việt PWA Service Worker — v7.3.1 (Offline-First + 72 Customs)
 const CACHE_NAME = 'nep-viet-v7.3.1';
 const PRECACHE_ASSETS = [
@@ -106,13 +107,83 @@ const PRECACHE_ASSETS = [
   "./photos/tuc-nhuom-rang-den.webp",
   "./photos/tuc-xong-dat-mung-tuoi.webp",
   "./photos/van-hoa-trau-cau-giao-tiep.webp"
+=======
+/*
+ * Nếp Việt — Service Worker (PWA Cache & Auto-Update)
+ * ---------------------------------------------------
+ * HƯỚNG DẪN CẬP NHẬT:
+ * Mỗi khi bạn thay đổi nội dung index.html hoặc tài nguyên,
+ * chỉ cần tăng số phiên bản ở dòng CACHE_VERSION bên dưới
+ * (ví dụ: 'nep-viet-v6.6.1' -> 'nep-viet-v6.6.2').
+ * Trình duyệt sẽ tự động tải bản mới, xóa cache cũ (nhưng giữ lại cache ảnh & TTS offline)
+ * và bật thông báo "Đã có phiên bản mới của Nếp Việt" cho người dùng bấm Cập nhật.
+ */
+
+const CACHE_VERSION = 'nep-viet-v6.8.0';
+const CORE_CACHE = `${CACHE_VERSION}-core`;
+const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
+const PHOTO_CACHE = 'nep-viet-photos-v1';
+const PERSISTENT_CACHES = new Set([PHOTO_CACHE, 'nep-viet-tts-audio-v1']);
+
+// Chỉ precache app shell, dữ liệu lõi, icons & fonts (gọn nhẹ, tránh rớt 1 ảnh làm hỏng offline cache)
+const CORE_ASSETS = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './styles.min.css',
+  './lucide-lite.js',
+  './vn-map.js',
+  './data/nepviet-data.js',
+  './icons/apple-touch-icon.png',
+  './icons/favicon-32.png',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './fonts/be-vietnam-pro-latin-400.woff2',
+  './fonts/be-vietnam-pro-latin-400-italic.woff2',
+  './fonts/be-vietnam-pro-latin-500.woff2',
+  './fonts/be-vietnam-pro-latin-600.woff2',
+  './fonts/be-vietnam-pro-latin-700.woff2',
+  './fonts/be-vietnam-pro-vietnamese-400.woff2',
+  './fonts/be-vietnam-pro-vietnamese-400-italic.woff2',
+  './fonts/be-vietnam-pro-vietnamese-500.woff2',
+  './fonts/be-vietnam-pro-vietnamese-600.woff2',
+  './fonts/be-vietnam-pro-vietnamese-700.woff2',
+  './fonts/newsreader-latin-400.woff2',
+  './fonts/newsreader-latin-400-italic.woff2',
+  './fonts/newsreader-latin-500.woff2',
+  './fonts/newsreader-latin-500-italic.woff2',
+  './fonts/newsreader-latin-600.woff2',
+  './fonts/newsreader-latin-700.woff2',
+  './fonts/newsreader-vietnamese-400.woff2',
+  './fonts/newsreader-vietnamese-400-italic.woff2',
+  './fonts/newsreader-vietnamese-500.woff2',
+  './fonts/newsreader-vietnamese-500-italic.woff2',
+  './fonts/newsreader-vietnamese-600.woff2',
+  './fonts/newsreader-vietnamese-700.woff2'
+];
+
+// Các host API động (TTS / Cloudflare Worker) luôn đi thẳng mạng, không lưu cache
+const BYPASS_HOSTS = [
+  'workers.dev',
+  'api.vieneu.io'
+>>>>>>> main
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
+<<<<<<< HEAD
     caches.open(CACHE_NAME)
       .then((cache) => cache.addAll(PRECACHE_ASSETS))
       .then(() => self.skipWaiting())
+=======
+    caches.open(CORE_CACHE).then(cache =>
+      Promise.allSettled(
+        CORE_ASSETS.map(url =>
+          cache.add(url).catch(() => null)
+        )
+      )
+    )
+>>>>>>> main
   );
 });
 
@@ -121,10 +192,22 @@ self.addEventListener('activate', (event) => {
     caches.keys()
       .then((keys) => Promise.all(
         keys
+<<<<<<< HEAD
           .filter((k) => k.startsWith('nep-viet-') && k !== CACHE_NAME && k !== 'nep-viet-tts-audio-v1')
           .map((k) => caches.delete(k))
       ))
       .then(() => self.clients.claim())
+=======
+          .filter(k =>
+            k.startsWith('nep-viet-') &&
+            k !== CORE_CACHE &&
+            k !== RUNTIME_CACHE &&
+            !PERSISTENT_CACHES.has(k)
+          )
+          .map(k => caches.delete(k))
+      )
+    ).then(() => self.clients.claim())
+>>>>>>> main
   );
 });
 
@@ -149,6 +232,30 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+<<<<<<< HEAD
+=======
+  // 2. Ảnh minh họa (/photos/*.webp): Cache-First & Lazy Runtime Cache trong kho bền vững PHOTO_CACHE
+  if (url.origin === self.location.origin && url.pathname.includes('/photos/')) {
+    event.respondWith(
+      caches.open(PHOTO_CACHE).then(cache =>
+        cache.match(req).then(cached => {
+          if (cached) return cached;
+          return fetch(req)
+            .then(resp => {
+              if (resp && resp.ok) {
+                cache.put(req, resp.clone()).catch(() => {});
+              }
+              return resp;
+            })
+            .catch(() => cached);
+        })
+      )
+    );
+    return;
+  }
+
+  // 3. Tài nguyên tĩnh & CDN (icons, phông chữ, thư viện, bản đồ): Stale-While-Revalidate
+>>>>>>> main
   event.respondWith(
     caches.match(req).then((cached) => {
       if (cached) return cached;
