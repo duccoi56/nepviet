@@ -936,7 +936,7 @@
         background: #FFFFFF !important;
         color: #000000 !important;
       }
-      .app-shell, .ios-toast, #settings-backdrop, #action-sheet-backdrop, #glossary-backdrop, #quiz-backdrop, #sharecard-backdrop, #timeline-backdrop, #lightbox-backdrop, #quick-reader-popover, #zen-exit-pill, .sw-update-banner, .tts-mini-bar {
+      .app-shell, .ios-toast, #settings-backdrop, #action-sheet-backdrop, #glossary-backdrop, #quiz-backdrop, #sharecard-backdrop, #timeline-backdrop, #lightbox-backdrop, #quick-reader-popover, #zen-exit-pill, .sw-update-banner, .tts-mini-bar, #btn-back-to-top, #cite-preview-popover, #prayer-reader-backdrop {
         display: none !important;
       }
       #print-backdrop {
@@ -1622,6 +1622,469 @@
       color: var(--ios-secondary);
       margin-bottom: 2px;
     }
+
+    /* =====================================================================
+       GÓI A + B (v6.7.0): Visual Craft, Reading Ergonomics & Deep Features
+       ===================================================================== */
+    :root {
+      --font-body-lh: 1.72;
+      --reading-max-w: 66ch;
+    }
+    html[data-read-width="sm"] { --reading-max-w: 58ch; }
+    html[data-read-width="md"] { --reading-max-w: 66ch; }
+    html[data-read-width="lg"] { --reading-max-w: 74ch; }
+
+    html[data-lh="sm"] { --font-body-lh: 1.56; }
+    html[data-lh="md"] { --font-body-lh: 1.72; }
+    html[data-lh="lg"] { --font-body-lh: 1.88; }
+
+    /* True Newsreader 400 Regular for Book/Serif Reading Mode */
+    html[data-font-family="serif"] .article-prose {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: calc(var(--font-body-size) + 1.25px);
+      line-height: calc(var(--font-body-lh) + 0.08);
+      letter-spacing: 0.002em;
+    }
+    .article-prose {
+      max-width: var(--reading-max-w);
+      line-height: var(--font-body-lh);
+      transition: max-width 0.22s ease;
+    }
+    .article-prose p {
+      text-wrap: pretty;
+    }
+    .editorial-header h1,
+    #detail-body h2 {
+      text-wrap: balance;
+    }
+    .editorial-lead {
+      max-width: var(--reading-max-w);
+    }
+    .lc-solar, .lc-lunar, .tabular-nums, #sidebar-count, #reading-progress-bar, .cite-badge {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Outer article container wider than prose so Hero photo breathes like a magazine */
+    .article-shell {
+      max-width: 46rem;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .article-enter {
+      animation: articleFadeIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes articleFadeIn {
+      from { opacity: 0.01; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Subtle Giấy Dó paper grain on Light & Sepia */
+    html:not(.dark) .detail-pane {
+      background-image:
+        radial-gradient(rgba(120, 92, 60, 0.028) 1px, transparent 0),
+        radial-gradient(rgba(158, 42, 43, 0.016) 1px, transparent 0);
+      background-size: 26px 26px, 42px 42px;
+      background-position: 0 0, 13px 17px;
+    }
+    html.sepia .detail-pane {
+      background-image:
+        radial-gradient(rgba(92, 72, 48, 0.045) 1px, transparent 0),
+        radial-gradient(rgba(142, 36, 36, 0.02) 1px, transparent 0);
+      background-size: 24px 24px, 38px 38px;
+      background-position: 0 0, 11px 15px;
+    }
+
+    /* Refined Drop Cap on opening paragraph */
+    #sec-overview .article-prose > p:first-of-type::first-letter {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      float: left;
+      font-size: 2.95em;
+      line-height: 0.84;
+      padding: 0.06em 0.14em 0 0;
+      color: var(--ios-tint);
+    }
+
+    /* Hero Figure Dark Mode Dimming & Pill Contrast Vignette */
+    .editorial-figure {
+      box-shadow: 0 8px 26px rgba(28, 25, 23, 0.07);
+    }
+    html.dark .editorial-figure {
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+    .editorial-figure-zoom::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      height: 76px;
+      background: linear-gradient(180deg, rgba(16, 12, 10, 0.34) 0%, rgba(16, 12, 10, 0) 100%);
+      pointer-events: none;
+    }
+    html.dark .editorial-figure img {
+      filter: brightness(0.90) contrast(1.03);
+      transition: filter 0.25s ease;
+    }
+    html.dark .editorial-figure:hover img {
+      filter: brightness(1.0) contrast(1.0);
+    }
+
+    /* Minimalist Vietnamese Heritage Section Divider */
+    .editorial-section-divider {
+      position: relative;
+      border-top: none !important;
+      padding-top: 28px !important;
+      margin-top: 28px !important;
+    }
+    .editorial-section-divider::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, var(--ios-separator) 18%, var(--ios-separator) 82%, transparent 100%);
+    }
+    .editorial-section-divider::after {
+      content: "◆";
+      position: absolute;
+      top: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 9px;
+      line-height: 16px;
+      padding: 0 10px;
+      color: var(--ios-tint);
+      opacity: 0.52;
+      background: var(--ios-bg);
+    }
+
+    /* Upgraded Underline Jump Bar with Sliding Indicator */
+    .jump-bar {
+      position: sticky;
+      top: 0;
+      z-index: 15;
+      margin: 0 -4px 20px -4px;
+      padding: 0 4px;
+      gap: 4px;
+      border-bottom: 1px solid var(--ios-separator);
+      scrollbar-width: none;
+    }
+    .jump-bar-inner {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      min-width: 100%;
+    }
+    .jump-pill {
+      position: relative;
+      flex-shrink: 0;
+      padding: 10px 10px 9px 10px;
+      border-radius: 8px 8px 0 0;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ios-secondary);
+      background: transparent !important;
+      border: none !important;
+      cursor: pointer;
+      transition: color 0.16s ease, background-color 0.16s ease;
+    }
+    .jump-pill:hover {
+      color: var(--ios-label);
+      background: var(--ios-fill-secondary) !important;
+    }
+    .jump-pill.active {
+      color: var(--ios-tint);
+      font-weight: 600;
+    }
+    .jump-indicator {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2px;
+      border-radius: 2px 2px 0 0;
+      background: var(--ios-tint);
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), width 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    /* Sticky First Column in Ba Miền Comparison Table */
+    #sec-regional table th:first-child,
+    #sec-regional table td:first-child {
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      background: var(--ios-card);
+      box-shadow: 1px 0 0 var(--ios-separator);
+    }
+    #sec-regional table thead th:first-child {
+      background: var(--ios-bg);
+    }
+
+    /* Enhanced Xưa & Nay Comparison Cards */
+    .compare-grid {
+      gap: 10px;
+      background: transparent !important;
+      box-shadow: none !important;
+      border: none !important;
+      overflow: visible !important;
+    }
+    .compare-card-past,
+    .compare-card-present {
+      background: var(--ios-card);
+      border: 0.5px solid var(--ios-separator);
+      border-radius: 14px;
+      box-shadow: var(--ios-shadow);
+      padding: 16px;
+    }
+    .compare-card-past {
+      border-top: 2.5px solid var(--ios-amber);
+    }
+    .compare-card-present {
+      border-top: 2.5px solid var(--ios-jade);
+    }
+
+    /* Deeper Modal Scrim for Focus */
+    .ios-sheet-backdrop {
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      background: rgba(18, 14, 12, 0.54);
+    }
+
+    /* Flashcard Stacked-Deck Depth & Progress */
+    .fc-deck-wrap {
+      position: relative;
+      padding-bottom: 10px;
+    }
+    .fc-deck-wrap::before,
+    .fc-deck-wrap::after {
+      content: "";
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 4px;
+      height: 18px;
+      border-radius: 14px;
+      background: var(--ios-card);
+      border: 0.5px solid var(--ios-separator);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .fc-deck-wrap::after {
+      left: 20px;
+      right: 20px;
+      bottom: 0;
+      opacity: 0.65;
+    }
+    .fc-scene {
+      position: relative;
+      z-index: 1;
+    }
+    .fc-face {
+      border: 0.5px solid var(--ios-separator);
+      box-shadow: 0 12px 30px rgba(28, 25, 23, 0.10), 0 1px 3px rgba(28, 25, 23, 0.05);
+    }
+    html.dark .fc-face {
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.48);
+    }
+    .fc-front {
+      border-top: 3px solid var(--ios-tint);
+    }
+    .fc-back {
+      border-color: var(--ios-separator);
+      border-top: 3px solid var(--ios-jade);
+    }
+    .fc-progress-track {
+      height: 4px;
+      width: 100%;
+      border-radius: 999px;
+      background: var(--ios-fill);
+      overflow: hidden;
+    }
+    .fc-progress-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--ios-tint), var(--ios-jade));
+      transition: width 0.25s ease;
+    }
+    .fc-flip-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      color: var(--ios-secondary);
+      margin-top: 16px;
+      opacity: 0.85;
+    }
+    .fc-kbd-hint {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 11px;
+      color: var(--ios-secondary);
+      padding-top: 2px;
+    }
+    .fc-kbd-hint kbd {
+      display: inline-block;
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-size: 10.5px;
+      font-family: var(--font-sans);
+      background: var(--ios-fill);
+      border: 0.5px solid var(--ios-separator);
+      color: var(--ios-label);
+      margin-right: 3px;
+    }
+    @media (min-width: 640px) {
+      .fc-kbd-hint { display: flex; }
+    }
+
+    /* Floating Back-to-Top Button inside detail-pane */
+    @media (min-width: 900px) {
+      .detail-pane {
+        position: relative;
+      }
+    }
+    #btn-back-to-top {
+      position: absolute;
+      right: calc(18px + env(safe-area-inset-right, 0px));
+      bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+      z-index: 30;
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--ios-card-elevated);
+      color: var(--ios-tint);
+      border: 0.5px solid var(--ios-separator);
+      box-shadow: 0 8px 22px rgba(28, 25, 23, 0.16);
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(10px) scale(0.94);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease;
+    }
+    #btn-back-to-top.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+    #btn-back-to-top:hover {
+      background: var(--ios-tint-soft);
+    }
+    body.tts-active #btn-back-to-top {
+      bottom: calc(116px + env(safe-area-inset-bottom, 0px));
+    }
+
+    /* Inline Footnote Preview Popover */
+    #cite-preview-popover {
+      position: fixed;
+      z-index: 65;
+      width: 320px;
+      max-width: calc(100vw - 24px);
+      background: var(--ios-card-elevated);
+      color: var(--ios-label);
+      border: 0.5px solid var(--ios-separator);
+      border-radius: 14px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22);
+      padding: 13px 14px;
+      display: none;
+    }
+    #cite-preview-popover.open {
+      display: block;
+      animation: articleFadeIn 0.16s ease both;
+    }
+    #cite-preview-popover blockquote {
+      margin: 8px 0 0 0;
+      padding: 6px 10px;
+      border-left: 2px solid var(--ios-tint);
+      background: var(--ios-fill-secondary);
+      border-radius: 0 8px 8px 0;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--ios-label);
+    }
+
+    /* Fullscreen Ritual Prayer Reader */
+    #prayer-reader-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: none;
+      flex-direction: column;
+      background: #1B1612;
+      color: #F2EAE0;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+    #prayer-reader-backdrop.open {
+      display: flex;
+      animation: articleFadeIn 0.2s ease both;
+    }
+    #prayer-reader-backdrop[data-pr-theme="sepia"] {
+      background: #EFE4CE;
+      color: #2A2016;
+    }
+    #prayer-reader-backdrop[data-pr-theme="light"] {
+      background: #FAF7F1;
+      color: #1C1917;
+    }
+    #prayer-reader-backdrop .pr-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 12px 16px;
+      border-bottom: 0.5px solid rgba(155, 130, 100, 0.24);
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+    #prayer-reader-backdrop .pr-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(155, 130, 100, 0.16);
+      color: inherit;
+      border: 0.5px solid rgba(155, 130, 100, 0.26);
+      cursor: pointer;
+    }
+    #prayer-reader-backdrop .pr-btn.active {
+      background: #9E2A2B;
+      color: #FFFFFF;
+      border-color: #9E2A2B;
+    }
+    #prayer-reader-text {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      line-height: 1.85;
+      white-space: pre-line;
+      max-width: 62ch;
+      margin: 0 auto;
+    }
+    /* Deep utilities for new controls */
+    .pr-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .justify-between { justify-content: space-between; }
+    .opacity-70 { opacity: 0.7; }
+    .py-8 { padding-top: 2rem; padding-bottom: 2rem; }
+    .pb-16 { padding-bottom: 4rem; }
+    @media (min-width: 640px) {
+      .sm\:px-10 { padding-left: 2.5rem; padding-right: 2.5rem; }
+    }
   </style>
   <script src="./data/nepviet-data.js"></script>
   <script src="./vn-map.js"></script>
@@ -1784,6 +2247,22 @@
             <button type="button" class="ios-seg-btn" data-qr-family="serif">Serif Sách</button>
           </div>
         </div>
+        <div>
+          <div class="text-[11px] font-medium mb-1.5" style="color: var(--ios-secondary);">Độ rộng cột đọc</div>
+          <div class="ios-segmented w-full" id="qr-width-seg">
+            <button type="button" class="ios-seg-btn" data-qr-width="sm">Hẹp</button>
+            <button type="button" class="ios-seg-btn" data-qr-width="md">Vừa</button>
+            <button type="button" class="ios-seg-btn" data-qr-width="lg">Rộng</button>
+          </div>
+        </div>
+        <div>
+          <div class="text-[11px] font-medium mb-1.5" style="color: var(--ios-secondary);">Giãn dòng</div>
+          <div class="ios-segmented w-full" id="qr-lh-seg">
+            <button type="button" class="ios-seg-btn" data-qr-lh="sm">Gọn</button>
+            <button type="button" class="ios-seg-btn" data-qr-lh="md">Vừa</button>
+            <button type="button" class="ios-seg-btn" data-qr-lh="lg">Thoáng</button>
+          </div>
+        </div>
         <div class="flex items-center justify-between pt-2" style="border-top: 0.5px solid var(--ios-separator);">
           <span class="text-xs font-medium">Hiện trích dẫn trong bài</span>
           <button id="toggle-citations-qr" type="button" role="switch" aria-checked="false" aria-label="Hiện trích dẫn trong bài viết" class="ios-switch">
@@ -1842,6 +2321,9 @@
           <button id="btn-tts-save-offline" type="button" class="tts-podcast-pill" title="Tải toàn bộ âm thanh AI của bài này để nghe khi mất mạng"><i data-lucide="cloud-download" class="w-3 h-3"></i><span>Lưu offline</span></button>
         </div>
       </div>
+      <button type="button" id="btn-back-to-top" aria-label="Cuộn lên đầu bài viết" title="Lên đầu trang">
+        <i data-lucide="arrow-up" class="w-4 h-4"></i>
+      </button>
     </main>
   </div>
 
@@ -2244,6 +2726,34 @@
     <img id="lightbox-img" class="lightbox-img" src="" alt="" />
     <div id="lightbox-caption" class="mt-4 max-w-2xl text-center text-sm leading-relaxed" style="color: #EFE8DC; font-family: var(--font-serif);"></div>
     <div id="lightbox-credit" class="mt-1 text-xs" style="color: #B9AFA2;"></div>
+  </div>
+
+  <!-- Gói B: Inline Footnote Preview Popover -->
+  <div id="cite-preview-popover" role="dialog" aria-label="Xem trước trích dẫn"></div>
+
+  <!-- Gói B: Fullscreen Ritual Prayer Reader -->
+  <div id="prayer-reader-backdrop" data-pr-theme="dark" role="dialog" aria-modal="true" aria-label="Chế độ đọc văn khấn khi hành lễ">
+    <div class="pr-bar">
+      <div class="min-w-0 flex-1">
+        <div class="text-[10.5px] font-semibold uppercase tracking-widest opacity-70">Đọc khi hành lễ</div>
+        <div id="prayer-reader-title" class="editorial-serif text-[17px] font-semibold truncate">Văn khấn cổ truyền</div>
+      </div>
+      <div class="pr-controls">
+        <button type="button" class="pr-btn" id="pr-font-dec" aria-label="Giảm cỡ chữ văn khấn">A−</button>
+        <button type="button" class="pr-btn" id="pr-font-inc" aria-label="Tăng cỡ chữ văn khấn">A+</button>
+        <button type="button" class="pr-btn" data-pr-theme-btn="dark">Tối</button>
+        <button type="button" class="pr-btn" data-pr-theme-btn="sepia">Giấy</button>
+        <button type="button" class="pr-btn" data-pr-theme-btn="light">Sáng</button>
+        <button type="button" class="pr-btn" id="pr-wakelock-btn" aria-pressed="false" title="Giữ màn hình luôn sáng khi đọc">Giữ sáng</button>
+        <button type="button" class="pr-btn" id="btn-close-prayer-reader" aria-label="Đóng chế độ đọc văn khấn">
+          <i data-lucide="x" class="w-4 h-4"></i>
+          <span>Đóng</span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-area flex-1 px-5 sm:px-10 py-8 pb-16">
+      <div id="prayer-reader-text" style="font-size: 22px;"></div>
+    </div>
   </div>
 
   <div id="ios-toast" class="ios-toast" role="status" aria-live="polite"></div>
@@ -4460,6 +4970,8 @@
       vieneuVoice: 'vi-VN-Chirp3-HD-Achernar',
       vieneuApiKey: '',
       fontSize: 'md',
+      readWidth: 'md',
+      lineHeight: 'md',
       savedIds: [],
       settingsOpen: false
     };
@@ -4487,6 +4999,10 @@
       if (keyRaw) state.vieneuApiKey = keyRaw;
       const fontRaw = localStorage.getItem('nepviet_font');
       if (['sm', 'md', 'lg'].includes(fontRaw)) state.fontSize = fontRaw;
+      const wRaw = localStorage.getItem('nepviet_read_width');
+      if (['sm', 'md', 'lg'].includes(wRaw)) state.readWidth = wRaw;
+      const lhRaw = localStorage.getItem('nepviet_line_height');
+      if (['sm', 'md', 'lg'].includes(lhRaw)) state.lineHeight = lhRaw;
     } catch (e) {
       // Sandbox storage fallback
     }
@@ -4517,6 +5033,8 @@
         localStorage.setItem('nepviet_vieneu_voice', state.vieneuVoice);
         localStorage.setItem('nepviet_vieneu_key', state.vieneuApiKey);
         localStorage.setItem('nepviet_font', state.fontSize);
+        localStorage.setItem('nepviet_read_width', state.readWidth);
+        localStorage.setItem('nepviet_line_height', state.lineHeight);
       } catch (e) {}
     }
 
@@ -5288,6 +5806,8 @@
       document.documentElement.classList.toggle('sepia', !state.darkMode && state.sepiaMode);
       document.documentElement.setAttribute('data-font', state.fontSize);
       document.documentElement.setAttribute('data-font-family', state.fontFamily);
+      document.documentElement.setAttribute('data-read-width', state.readWidth || 'md');
+      document.documentElement.setAttribute('data-lh', state.lineHeight || 'md');
 
       toggleCitationsNavEl.setAttribute('aria-checked', String(state.showCitations));
       toggleCitationsSheetEl.setAttribute('aria-checked', String(state.showCitations));
@@ -5308,6 +5828,8 @@
       document.querySelectorAll('[data-qr-theme]').forEach(btn => btn.classList.toggle('active', btn.dataset.qrTheme === activeTheme));
       document.querySelectorAll('[data-qr-size]').forEach(btn => btn.classList.toggle('active', btn.dataset.qrSize === state.fontSize));
       document.querySelectorAll('[data-qr-family]').forEach(btn => btn.classList.toggle('active', btn.dataset.qrFamily === state.fontFamily));
+      document.querySelectorAll('[data-qr-width]').forEach(btn => btn.classList.toggle('active', btn.dataset.qrWidth === (state.readWidth || 'md')));
+      document.querySelectorAll('[data-qr-lh]').forEach(btn => btn.classList.toggle('active', btn.dataset.qrLh === (state.lineHeight || 'md')));
       const qrCiteBtn = document.getElementById('toggle-citations-qr');
       if (qrCiteBtn) qrCiteBtn.setAttribute('aria-checked', String(state.showCitations));
       const cfgFields = document.getElementById('vieneu-config-fields');
@@ -6016,15 +6538,16 @@
               <div class="p-3 rounded-xl space-y-2" style="background: var(--ios-fill-secondary);">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                   <span class="text-[11.5px] font-semibold uppercase tracking-wide" style="color: var(--ios-tint);">Điền nhanh thông tin gia chủ (lưu trên máy)</span>
-                  <div class="flex items-center gap-1.5">
+                  <div class="flex items-center gap-1.5 flex-wrap">
+                    <button type="button" id="btn-open-prayer-reader" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11.5px] font-semibold transition" style="background: var(--ios-jade-soft); color: var(--ios-jade); border: 0.5px solid var(--ios-separator);" title="Mở chế độ đọc toàn màn hình khi hành lễ"><i data-lucide="maximize-2" class="w-3 h-3"></i><span>Đọc hành lễ</span></button>
                     <button type="button" id="btn-copy-personalized-prayer" class="px-2.5 py-1 rounded-lg text-[11.5px] font-semibold transition" style="background: var(--ios-surface); color: var(--ios-label); border: 0.5px solid var(--ios-separator);">Sao chép</button>
                     <button type="button" id="btn-print-prayer" class="px-2.5 py-1 rounded-lg text-[11.5px] font-semibold text-white transition" style="background: var(--ios-tint);">In / Lưu PDF</button>
                   </div>
                 </div>
                 <div class="prayer-personalizer-grid">
-                  <input id="prayer-host-name" class="prayer-input" type="text" placeholder="Họ tên tín chủ (VD: Nguyễn Văn Minh)" value="${escapeHtml((state.prayerProfile && state.prayerProfile.hostName) || '')}" />
+                  <input id="prayer-host-name" class="prayer-input" type="text" placeholder="Họ tên tín chủ" value="${escapeHtml((state.prayerProfile && state.prayerProfile.hostName) || '')}" />
                   <input id="prayer-host-addr" class="prayer-input" type="text" placeholder="Địa chỉ cư ngụ" value="${escapeHtml((state.prayerProfile && state.prayerProfile.address) || '')}" />
-                  <input id="prayer-honoree" class="prayer-input" type="text" placeholder="Tên chân linh / gia tiên (tùy chọn)" value="${escapeHtml((state.prayerProfile && state.prayerProfile.honoree) || '')}" />
+                  <input id="prayer-honoree" class="prayer-input" type="text" placeholder="Tên gia tiên (tùy chọn)" value="${escapeHtml((state.prayerProfile && state.prayerProfile.honoree) || '')}" />
                 </div>
               </div>
               <div id="prayer-live-text" class="p-3.5 rounded-xl text-[14.5px] leading-relaxed italic whitespace-pre-line" style="background: var(--ios-fill-secondary); color: var(--ios-label); border-left: 2.5px solid var(--ios-tint);">
@@ -6051,14 +6574,14 @@
       const pastPresentHtml = pastPresentObj ? `
         <section id="sec-compare" class="editorial-section-divider">
           <h2 class="editorial-serif text-[22px] font-semibold tracking-tight mb-3">Đối chiếu Xưa & Nay</h2>
-          <div class="ios-group compare-grid" style="border: 0.5px solid var(--ios-separator);">
-            <div class="p-4">
-              <div class="text-[13px] font-semibold mb-1.5" style="color: var(--ios-amber);">Truyền thống xưa</div>
-              <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-secondary);">${pastPresentObj.past}</p>
+          <div class="compare-grid">
+            <div class="compare-card-past">
+              <div class="text-[11px] font-semibold uppercase tracking-wider mb-1" style="color: var(--ios-amber);">Truyền thống xưa</div>
+              <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-label);">${pastPresentObj.past}</p>
             </div>
-            <div class="p-4 compare-col-right" style="border-top: 0.5px solid var(--ios-separator);">
-              <div class="text-[13px] font-semibold mb-1.5" style="color: var(--ios-jade);">Thực hành hôm nay</div>
-              <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-secondary);">${pastPresentObj.present}</p>
+            <div class="compare-card-present">
+              <div class="text-[11px] font-semibold uppercase tracking-wider mb-1" style="color: var(--ios-jade);">Thực hành hôm nay</div>
+              <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-label);">${pastPresentObj.present}</p>
             </div>
           </div>
         </section>
@@ -6169,7 +6692,10 @@
       ];
       const jumpBarHtml = `
         <nav class="jump-bar no-scrollbar" aria-label="Mục lục nhanh bài viết">
-          ${jumpItems.map((j, idx) => `<button type="button" class="jump-pill ${idx === 0 ? 'active' : ''}" data-jump-sec="${j.id}">${j.label}</button>`).join('')}
+          <div class="jump-bar-inner">
+            ${jumpItems.map((j, idx) => `<button type="button" class="jump-pill ${idx === 0 ? 'active' : ''}" data-jump-sec="${j.id}">${j.label}</button>`).join('')}
+            <span class="jump-indicator" aria-hidden="true"></span>
+          </div>
         </nav>
       `;
 
@@ -6231,7 +6757,7 @@
       `;
 
       detailBodyEl.innerHTML = `
-        <div class="max-w-2xl mx-auto">
+        <div class="article-shell article-enter">
           ${heroHeaderHtml}
           ${jumpBarHtml}
 
@@ -6256,6 +6782,11 @@
         </div>
       `;
       const _pf = document.getElementById('reading-progress-fill'); if (_pf) _pf.style.width = '0%';
+      window.__nvCurrentRefsMap = Object.fromEntries(effectiveRefs.map((r, i) => [r.sourceId, { ref: r, num: i + 1 }]));
+      if (typeof closeCitePreview === 'function') closeCitePreview();
+      if (typeof updateJumpIndicator === 'function') requestAnimationFrame(updateJumpIndicator);
+      const _btt = document.getElementById('btn-back-to-top'); if (_btt) _btt.classList.remove('show');
+      detailNavTitleEl.textContent = custom.title;
       if (typeof indexFullArticleTtsBlocks === 'function') indexFullArticleTtsBlocks(custom);
 
       safeCreateIcons();
@@ -6587,14 +7118,14 @@
 
       const citeBtn = e.target.closest('[data-jump-ref]');
       if (citeBtn) {
-        const refId = citeBtn.dataset.jumpRef;
-        const target = document.getElementById(`ref-card-${refId}`);
-        if (target) {
-          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          target.classList.remove('cite-card-highlight');
-          void target.offsetWidth;
-          target.classList.add('cite-card-highlight');
-        }
+        e.stopPropagation();
+        openCitePreview(citeBtn, citeBtn.dataset.jumpRef);
+        return;
+      }
+
+      if (e.target.closest('#btn-open-prayer-reader')) {
+        openPrayerReader();
+        return;
       }
     });
 
@@ -6659,6 +7190,21 @@
           syncGlobalPreferences();
           return;
         }
+        const wBtn = e.target.closest('[data-qr-width]');
+        if (wBtn) {
+          state.readWidth = wBtn.dataset.qrWidth;
+          persistState();
+          syncGlobalPreferences();
+          if (typeof updateJumpIndicator === 'function') requestAnimationFrame(updateJumpIndicator);
+          return;
+        }
+        const lhBtn = e.target.closest('[data-qr-lh]');
+        if (lhBtn) {
+          state.lineHeight = lhBtn.dataset.qrLh;
+          persistState();
+          syncGlobalPreferences();
+          return;
+        }
         if (e.target.closest('#toggle-citations-qr')) {
           toggleCitations();
         }
@@ -6701,21 +7247,51 @@
 
     // Keyboard Escape to close sheet or mobile detail
     document.addEventListener('keydown', e => {
-      if (e.key !== 'Escape') return;
-      const lb = document.getElementById('lightbox-backdrop');
-      const sc = document.getElementById('sharecard-backdrop');
-      const tl = document.getElementById('timeline-backdrop');
-      if (lb && lb.classList.contains('open')) lb.classList.remove('open');
-      else if (sc && sc.classList.contains('open')) sc.classList.remove('open');
-      else if (tl && tl.classList.contains('open')) tl.classList.remove('open');
-      else if (qrPopoverEl && qrPopoverEl.classList.contains('open')) setQuickReaderOpen(false);
-      else if (printBackdropEl.classList.contains('open')) setPrintOpen(false);
-      else if (glossaryBackdropEl.classList.contains('open')) closeGlossary();
-      else if (quizState.open) setQuizOpen(false);
-      else if (state.actionSheetOpen) setActionSheetOpen(false);
-      else if (state.settingsOpen) setSettingsOpen(false);
-      else if (state.zenMode && typeof setZenMode === 'function') setZenMode(false);
-      else closeMobileDetail();
+      if (e.key === 'Escape') {
+        const pr = document.getElementById('prayer-reader-backdrop');
+        const cp = document.getElementById('cite-preview-popover');
+        const lb = document.getElementById('lightbox-backdrop');
+        const sc = document.getElementById('sharecard-backdrop');
+        const tl = document.getElementById('timeline-backdrop');
+        if (pr && pr.classList.contains('open')) closePrayerReader();
+        else if (cp && cp.classList.contains('open')) closeCitePreview();
+        else if (lb && lb.classList.contains('open')) lb.classList.remove('open');
+        else if (sc && sc.classList.contains('open')) sc.classList.remove('open');
+        else if (tl && tl.classList.contains('open')) tl.classList.remove('open');
+        else if (qrPopoverEl && qrPopoverEl.classList.contains('open')) setQuickReaderOpen(false);
+        else if (printBackdropEl.classList.contains('open')) setPrintOpen(false);
+        else if (glossaryBackdropEl.classList.contains('open')) closeGlossary();
+        else if (quizState.open) setQuizOpen(false);
+        else if (state.actionSheetOpen) setActionSheetOpen(false);
+        else if (state.settingsOpen) setSettingsOpen(false);
+        else if (state.zenMode && typeof setZenMode === 'function') setZenMode(false);
+        else closeMobileDetail();
+        return;
+      }
+      // Flashcard keyboard shortcuts (when Flashcard modal is active & not typing in an input)
+      const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+      if (quizState.open && studyState.mode === 'flashcard' && tag !== 'input' && tag !== 'textarea' && tag !== 'select') {
+        if (e.code === 'Space') {
+          e.preventDefault();
+          studyState.fcFlipped = !studyState.fcFlipped;
+          const card = quizBodyEl.querySelector('.fc-card');
+          if (card) card.classList.toggle('flipped', studyState.fcFlipped);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          studyState.fcIndex = (studyState.fcIndex + 1) % studyState.fcKeys.length;
+          studyState.fcFlipped = false;
+          renderFlashcardMode();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          studyState.fcIndex = (studyState.fcIndex - 1 + studyState.fcKeys.length) % studyState.fcKeys.length;
+          studyState.fcFlipped = false;
+          renderFlashcardMode();
+        } else if (e.key === 'k' || e.key === 'K') {
+          e.preventDefault();
+          const btn = document.getElementById('btn-fc-mark-known');
+          if (btn) btn.click();
+        }
+      }
     });
 
 
@@ -6989,6 +7565,203 @@
       detailNavTitleEl.classList.toggle('collapsed-hidden', detailBodyEl.scrollTop < 140);
     });
 
+
+
+    // =========================================================================
+    // GÓI A + B (v6.7.0): Footnote Preview, Jump Indicator, Back-to-Top & Prayer Reader
+    // =========================================================================
+    function updateJumpIndicator() {
+      const inner = detailBodyEl.querySelector('.jump-bar-inner');
+      const active = detailBodyEl.querySelector('.jump-pill.active');
+      const ind = detailBodyEl.querySelector('.jump-indicator');
+      if (!inner || !active || !ind) return;
+      ind.style.width = active.offsetWidth + 'px';
+      ind.style.transform = 'translateX(' + active.offsetLeft + 'px)';
+    }
+    window.addEventListener('resize', () => {
+      requestAnimationFrame(updateJumpIndicator);
+    }, { passive: true });
+
+    const btnBackToTop = document.getElementById('btn-back-to-top');
+    if (btnBackToTop) {
+      btnBackToTop.addEventListener('click', () => {
+        detailBodyEl.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    // Inline Footnote Preview Popover
+    const citePreviewEl = document.getElementById('cite-preview-popover');
+    function closeCitePreview() {
+      if (citePreviewEl) citePreviewEl.classList.remove('open');
+    }
+    function openCitePreview(anchorEl, refId) {
+      if (!citePreviewEl || !refId) return;
+      const src = SOURCES[refId];
+      const entry = (window.__nvCurrentRefsMap && window.__nvCurrentRefsMap[refId]) || null;
+      if (!src) return;
+      const numLabel = entry ? '[' + entry.num + ']' : '';
+      const refDetail = entry && entry.ref ? entry.ref : {};
+      citePreviewEl.innerHTML =
+        '<div class="flex items-start justify-between gap-2 mb-1.5">' +
+          '<span class="text-[11px] font-bold px-1.5 py-0.5 rounded" style="background: var(--ios-tint-soft); color: var(--ios-tint);">Nguồn ' + escapeHtml(numLabel) + '</span>' +
+          '<button type="button" id="btn-close-cite-preview" class="text-xs font-semibold" style="color: var(--ios-secondary);">Đóng</button>' +
+        '</div>' +
+        '<div class="text-[13.5px] font-semibold leading-snug">' + escapeHtml(src.title) + '</div>' +
+        '<div class="text-[11.5px] font-medium mt-0.5" style="color: var(--ios-tint);">' + escapeHtml(src.author || '') + (refDetail.chapter ? ' · ' + escapeHtml(refDetail.chapter) : '') + '</div>' +
+        '<div class="text-[11.5px] mt-0.5" style="color: var(--ios-secondary);">' + escapeHtml(src.publication || '') + '</div>' +
+        (refDetail.detail ? '<p class="text-[12.5px] leading-relaxed mt-2 mb-0" style="color: var(--ios-label);">' + escapeHtml(refDetail.detail) + '</p>' : '') +
+        (refDetail.quote ? '<blockquote>“' + escapeHtml(refDetail.quote) + '”</blockquote>' : '') +
+        '<div class="mt-2.5 pt-2 flex justify-end" style="border-top: 0.5px solid var(--ios-separator);">' +
+          '<button type="button" id="btn-cite-goto-full" data-goto-ref="' + escapeHtml(refId) + '" class="text-[12px] font-semibold" style="color: var(--ios-jade);">Xem đầy đủ ở cuối bài →</button>' +
+        '</div>';
+      citePreviewEl.classList.add('open');
+
+      // Position near anchor cleanly within viewport
+      const rect = anchorEl.getBoundingClientRect();
+      const pw = Math.min(320, window.innerWidth - 24);
+      const ph = citePreviewEl.offsetHeight || 200;
+      let left = rect.left + rect.width / 2 - pw / 2;
+      left = Math.max(12, Math.min(window.innerWidth - pw - 12, left));
+      let top = rect.bottom + 8;
+      if (top + ph > window.innerHeight - 16) {
+        top = Math.max(12, rect.top - ph - 8);
+      }
+      citePreviewEl.style.left = left + 'px';
+      citePreviewEl.style.top = top + 'px';
+    }
+    if (citePreviewEl) {
+      citePreviewEl.addEventListener('click', e => {
+        e.stopPropagation();
+        if (e.target.closest('#btn-close-cite-preview')) {
+          closeCitePreview();
+          return;
+        }
+        const goBtn = e.target.closest('[data-goto-ref]');
+        if (goBtn) {
+          const refId = goBtn.dataset.gotoRef;
+          closeCitePreview();
+          if (!state.showCitations) {
+            toggleCitations();
+          }
+          requestAnimationFrame(() => {
+            const target = document.getElementById('ref-card-' + refId);
+            if (target) {
+              target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              target.classList.remove('cite-card-highlight');
+              void target.offsetWidth;
+              target.classList.add('cite-card-highlight');
+            }
+          });
+        }
+      });
+    }
+    document.addEventListener('click', e => {
+      if (citePreviewEl && citePreviewEl.classList.contains('open') && !citePreviewEl.contains(e.target) && !e.target.closest('[data-jump-ref]')) {
+        closeCitePreview();
+      }
+    });
+
+    // Fullscreen Ritual Prayer Reader with Wake Lock API
+    const prayerReaderBackdrop = document.getElementById('prayer-reader-backdrop');
+    const prayerReaderTitle = document.getElementById('prayer-reader-title');
+    const prayerReaderText = document.getElementById('prayer-reader-text');
+    const prWakeBtn = document.getElementById('pr-wakelock-btn');
+    let prFontSize = 22;
+    let prWakeLock = null;
+    let prWantWake = false;
+
+    async function requestPrayerWakeLock() {
+      if (!('wakeLock' in navigator) || !navigator.wakeLock) {
+        showToast('Trình duyệt này chưa hỗ trợ giữ sáng màn hình tự động');
+        return false;
+      }
+      try {
+        prWakeLock = await navigator.wakeLock.request('screen');
+        prWakeLock.addEventListener('release', () => {
+          prWakeLock = null;
+          if (prWakeBtn && !prWantWake) {
+            prWakeBtn.classList.remove('active');
+            prWakeBtn.setAttribute('aria-pressed', 'false');
+          }
+        });
+        return true;
+      } catch (_) {
+        showToast('Không thể kích hoạt giữ sáng màn hình');
+        return false;
+      }
+    }
+    function releasePrayerWakeLock() {
+      if (prWakeLock) {
+        try { prWakeLock.release(); } catch (_) {}
+        prWakeLock = null;
+      }
+      if (prWakeBtn) {
+        prWakeBtn.classList.remove('active');
+        prWakeBtn.setAttribute('aria-pressed', 'false');
+      }
+    }
+    function openPrayerReader() {
+      const prayerObj = typeof CUSTOM_PRAYERS !== 'undefined' ? CUSTOM_PRAYERS[state.selectedCustomId] : null;
+      if (!prayerReaderBackdrop || !prayerObj) return;
+      const defaultTheme = state.darkMode ? 'dark' : 'sepia';
+      prayerReaderBackdrop.setAttribute('data-pr-theme', defaultTheme);
+      document.querySelectorAll('[data-pr-theme-btn]').forEach(b => b.classList.toggle('active', b.dataset.prThemeBtn === defaultTheme));
+      prayerReaderTitle.textContent = prayerObj.title || 'Văn khấn cổ truyền';
+      prayerReaderText.textContent = buildPersonalizedPrayerText(prayerObj.text || '');
+      prayerReaderText.style.fontSize = prFontSize + 'px';
+      prayerReaderBackdrop.classList.add('open');
+      safeCreateIcons();
+    }
+    function closePrayerReader() {
+      prWantWake = false;
+      releasePrayerWakeLock();
+      if (prayerReaderBackdrop) prayerReaderBackdrop.classList.remove('open');
+    }
+    if (prayerReaderBackdrop) {
+      prayerReaderBackdrop.addEventListener('click', async e => {
+        if (e.target.closest('#btn-close-prayer-reader')) {
+          closePrayerReader();
+          return;
+        }
+        if (e.target.closest('#pr-font-dec')) {
+          prFontSize = Math.max(16, prFontSize - 2);
+          prayerReaderText.style.fontSize = prFontSize + 'px';
+          return;
+        }
+        if (e.target.closest('#pr-font-inc')) {
+          prFontSize = Math.min(34, prFontSize + 2);
+          prayerReaderText.style.fontSize = prFontSize + 'px';
+          return;
+        }
+        const thBtn = e.target.closest('[data-pr-theme-btn]');
+        if (thBtn) {
+          const t = thBtn.dataset.prThemeBtn;
+          prayerReaderBackdrop.setAttribute('data-pr-theme', t);
+          document.querySelectorAll('[data-pr-theme-btn]').forEach(b => b.classList.toggle('active', b === thBtn));
+          return;
+        }
+        if (e.target.closest('#pr-wakelock-btn')) {
+          if (prWantWake) {
+            prWantWake = false;
+            releasePrayerWakeLock();
+            showToast('Đã tắt giữ sáng màn hình');
+          } else {
+            const ok = await requestPrayerWakeLock();
+            if (ok) {
+              prWantWake = true;
+              prWakeBtn.classList.add('active');
+              prWakeBtn.setAttribute('aria-pressed', 'true');
+              showToast('Đang giữ sáng màn hình khi đọc văn khấn');
+            }
+          }
+        }
+      });
+    }
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && prWantWake && prayerReaderBackdrop && prayerReaderBackdrop.classList.contains('open')) {
+        requestPrayerWakeLock();
+      }
+    });
 
     // =========================================================================
     // GÓI 3: GLOSSARY (TỪ ĐIỂN THUẬT NGỮ CỔ), REGIONAL CHECKLISTS & QUIZ
@@ -8121,6 +8894,7 @@
         if (secEl) {
           detailBodyEl.querySelectorAll('.jump-pill').forEach(p => p.classList.remove('active'));
           jumpBtn.classList.add('active');
+          if (typeof updateJumpIndicator === 'function') updateJumpIndicator();
           secEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
         return;
@@ -8419,7 +9193,7 @@
         'nepviet_saved', 'nepviet_read_ids', 'nepviet_family_events',
         'nepviet_prayer_profile', 'nepviet_checklists', 'nepviet_flashcards_known',
         'nepviet_daily_streak', 'nepviet_dark', 'nepviet_sepia',
-        'nepviet_font', 'nepviet_font_family', 'nepviet_thumbs',
+        'nepviet_font', 'nepviet_font_family', 'nepviet_read_width', 'nepviet_line_height', 'nepviet_thumbs',
         'nepviet_tts_engine', 'nepviet_tts_provider', 'nepviet_vieneu_voice',
         'nepviet_vieneu_endpoint', 'nepviet_tts_resume', 'nepviet_last_custom'
       ];
@@ -8486,6 +9260,10 @@
               if (['sm', 'md', 'lg'].includes(fSz)) state.fontSize = fSz;
               const fFam = localStorage.getItem('nepviet_font_family');
               if (['sans', 'serif'].includes(fFam)) state.fontFamily = fFam;
+              const rW = localStorage.getItem('nepviet_read_width');
+              if (['sm', 'md', 'lg'].includes(rW)) state.readWidth = rW;
+              const rLh = localStorage.getItem('nepviet_line_height');
+              if (['sm', 'md', 'lg'].includes(rLh)) state.lineHeight = rLh;
               const th = localStorage.getItem('nepviet_thumbs');
               if (th !== null) state.showThumbnails = th === '1';
               const eng = localStorage.getItem('nepviet_tts_engine');
@@ -8692,24 +9470,39 @@
             if (progressFillEl) progressFillEl.style.width = pct.toFixed(1) + '%';
             if (pct >= 65 && state.selectedCustomId) markCustomRead(state.selectedCustomId);
 
-            // ScrollSpy for jump-bar pills (uses data-jump-sec)
+            const bttBtn = document.getElementById('btn-back-to-top');
+            if (bttBtn) bttBtn.classList.toggle('show', detailScrollEl.scrollTop > 520);
+            if (typeof closeCitePreview === 'function') closeCitePreview();
+
+            // ScrollSpy for jump-bar pills + sliding indicator + contextual sticky title
             const pills = [...detailScrollEl.querySelectorAll('.jump-pill[data-jump-sec]')];
             if (pills.length) {
-              const containerTop = detailScrollEl.getBoundingClientRect().top + 96;
+              const containerTop = detailScrollEl.getBoundingClientRect().top + 104;
               let activeTarget = pills[0].dataset.jumpSec;
+              let activeLabel = pills[0].textContent.trim();
               for (const p of pills) {
                 const sec = document.getElementById(p.dataset.jumpSec);
                 if (sec && sec.getBoundingClientRect().top <= containerTop) {
                   activeTarget = p.dataset.jumpSec;
+                  activeLabel = p.textContent.trim();
                 }
               }
+              let changed = false;
               pills.forEach(p => {
                 const isAct = p.dataset.jumpSec === activeTarget;
                 if (isAct && !p.classList.contains('active')) {
+                  changed = true;
                   try { p.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' }); } catch (_) {}
                 }
                 p.classList.toggle('active', isAct);
               });
+              if (changed && typeof updateJumpIndicator === 'function') updateJumpIndicator();
+              const curCustom = CUSTOMS.find(c => c.id === state.selectedCustomId);
+              if (curCustom && detailNavTitleEl) {
+                detailNavTitleEl.textContent = detailScrollEl.scrollTop > 220 && activeLabel
+                  ? curCustom.title + ' · ' + activeLabel
+                  : curCustom.title;
+              }
             }
           });
         }, { passive: true });
@@ -9695,6 +10488,7 @@
       ensureFcDeck();
       const totalTerms = Object.keys(GLOSSARY).length;
       const knownCount = studyState.fcKnown.filter(k => GLOSSARY[k]).length;
+      const knownPct = totalTerms ? Math.round((knownCount / totalTerms) * 100) : 0;
       const term = studyState.fcKeys[studyState.fcIndex] || Object.keys(GLOSSARY)[0];
       const entry = GLOSSARY[term];
       const def = typeof entry === 'string' ? entry : ((entry && entry.def) || '');
@@ -9704,37 +10498,48 @@
       quizProgressLabelEl.textContent = `Thẻ ${studyState.fcIndex + 1}/${studyState.fcKeys.length}`;
       quizBodyEl.innerHTML = `
         ${buildStudyModeBarHtml()}
-        <div class="flex items-center justify-between gap-2 text-xs">
-          <span class="font-semibold" style="color: var(--ios-jade);">Đã thuộc: ${knownCount}/${totalTerms} thuật ngữ</span>
-          <div class="flex items-center gap-1.5">
-            <button type="button" id="btn-fc-filter-unknown" class="px-2.5 py-1 rounded-full font-medium transition"
-              style="background: ${studyState.fcOnlyUnknown ? 'var(--ios-tint)' : 'var(--ios-fill)'}; color: ${studyState.fcOnlyUnknown ? '#fff' : 'var(--ios-label)'};">
-              ${studyState.fcOnlyUnknown ? 'Đang lọc chưa thuộc' : 'Chỉ thẻ chưa thuộc'}
-            </button>
-            <button type="button" id="btn-fc-shuffle" class="px-2.5 py-1 rounded-full font-medium transition" style="background: var(--ios-fill); color: var(--ios-label);">Trộn thẻ</button>
+        <div class="space-y-2">
+          <div class="flex items-center justify-between gap-2 text-xs">
+            <span class="font-semibold whitespace-nowrap tabular-nums" style="color: var(--ios-jade);">${knownCount}/${totalTerms} đã thuộc</span>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" id="btn-fc-filter-unknown" class="px-2.5 py-1 rounded-full font-medium whitespace-nowrap transition"
+                style="background: ${studyState.fcOnlyUnknown ? 'var(--ios-tint)' : 'var(--ios-fill)'}; color: ${studyState.fcOnlyUnknown ? '#fff' : 'var(--ios-label)'};">
+                ${studyState.fcOnlyUnknown ? 'Đang lọc' : 'Chưa thuộc'}
+              </button>
+              <button type="button" id="btn-fc-shuffle" class="px-2.5 py-1 rounded-full font-medium whitespace-nowrap transition" style="background: var(--ios-fill); color: var(--ios-label);">Trộn thẻ</button>
+            </div>
           </div>
+          <div class="fc-progress-track" aria-hidden="true"><div class="fc-progress-fill" style="width: ${knownPct}%;"></div></div>
         </div>
 
-        <div class="fc-scene" id="fc-flip-area" role="button" tabindex="0" aria-label="Chạm để lật thẻ ghi nhớ">
-          <div class="fc-card ${studyState.fcFlipped ? 'flipped' : ''}">
-            <div class="fc-face fc-front">
-              <span class="text-[11px] font-semibold uppercase tracking-widest mb-2" style="color: var(--ios-tint);">${escapeHtml(tag)}</span>
-              <div class="editorial-serif text-[26px] font-bold leading-snug" style="color: var(--ios-label);">${escapeHtml(term)}</div>
-              <span class="text-xs mt-4" style="color: var(--ios-secondary);">Chạm vào thẻ để xem giải nghĩa</span>
-            </div>
-            <div class="fc-face fc-back">
-              <span class="text-[11px] font-semibold uppercase tracking-widest mb-2" style="color: var(--ios-jade);">${escapeHtml(term)}</span>
-              <p class="text-[14.5px] leading-relaxed m-0" style="color: var(--ios-label);">${escapeHtml(def)}</p>
+        <div class="fc-deck-wrap">
+          <div class="fc-scene" id="fc-flip-area" role="button" tabindex="0" aria-label="Chạm để lật thẻ ghi nhớ">
+            <div class="fc-card ${studyState.fcFlipped ? 'flipped' : ''}">
+              <div class="fc-face fc-front">
+                <span class="text-[11px] font-semibold uppercase tracking-widest mb-2" style="color: var(--ios-tint);">${escapeHtml(tag)}</span>
+                <div class="editorial-serif text-[26px] font-bold leading-snug" style="color: var(--ios-label);">${escapeHtml(term)}</div>
+                <span class="fc-flip-hint"><i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i><span>Chạm để xem giải nghĩa</span></span>
+              </div>
+              <div class="fc-face fc-back">
+                <span class="text-[11px] font-semibold uppercase tracking-widest mb-2" style="color: var(--ios-jade);">${escapeHtml(term)}</span>
+                <p class="text-[15px] leading-relaxed m-0" style="color: var(--ios-label);">${escapeHtml(def)}</p>
+                <span class="fc-flip-hint"><i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i><span>Chạm để quay lại mặt trước</span></span>
+              </div>
             </div>
           </div>
         </div>
 
         <div class="grid grid-cols-3 gap-2 pt-1">
-          <button type="button" id="btn-fc-prev" class="py-2 rounded-xl text-xs font-semibold" style="background: var(--ios-fill); color: var(--ios-label);">← Thẻ trước</button>
-          <button type="button" id="btn-fc-mark-known" class="py-2 rounded-xl text-xs font-semibold text-white" style="background: ${isKnown ? 'var(--ios-jade)' : 'var(--ios-tint)'};">
+          <button type="button" id="btn-fc-prev" class="py-2 rounded-xl text-xs font-semibold whitespace-nowrap" style="background: var(--ios-fill); color: var(--ios-label);">← Trước</button>
+          <button type="button" id="btn-fc-mark-known" class="py-2 rounded-xl text-xs font-semibold text-white whitespace-nowrap" style="background: ${isKnown ? 'var(--ios-jade)' : 'var(--ios-tint)'};">
             ${isKnown ? 'Đã thuộc ✓' : 'Đánh dấu thuộc'}
           </button>
-          <button type="button" id="btn-fc-next" class="py-2 rounded-xl text-xs font-semibold" style="background: var(--ios-fill); color: var(--ios-label);">Thẻ sau →</button>
+          <button type="button" id="btn-fc-next" class="py-2 rounded-xl text-xs font-semibold whitespace-nowrap" style="background: var(--ios-fill); color: var(--ios-label);">Sau →</button>
+        </div>
+        <div class="fc-kbd-hint">
+          <span><kbd>Space</kbd>Lật thẻ</span>
+          <span><kbd>←</kbd><kbd>→</kbd>Đổi thẻ</span>
+          <span><kbd>K</kbd>Đã thuộc</span>
         </div>
       `;
       safeCreateIcons();

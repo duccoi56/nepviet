@@ -1,14 +1,14 @@
-NẾP VIỆT — GÓI TRIỂN KHAI PWA (v6.6.1)
+NẾP VIỆT — GÓI TRIỂN KHAI PWA (v6.7.0)
 ======================================
 
 Cấu trúc thư mục:
-- index.html                      : Ứng dụng Nếp Việt hoàn chỉnh (60 phong tục, 7 danh mục & nhãn đa chiều, 42 nguồn học thuật & UNESCO, Lịch Âm tháng dạng lưới + đổi ngày 2 chiều, Ôn tập, Sao lưu JSON, TTS đa tầng).
+- index.html                      : Ứng dụng Nếp Việt hoàn chỉnh (60 phong tục, 7 danh mục & nhãn đa chiều, 42 nguồn học thuật & UNESCO, Lịch Âm tháng dạng lưới + đổi ngày 2 chiều, xem trước trích dẫn tại chỗ, chế độ đọc văn khấn khi hành lễ, Ôn tập, Sao lưu JSON, TTS đa tầng).
 - data/nepviet-data.js            : Dữ liệu 60 phong tục (đã dọn trường image thừa, bổ sung tags đa chiều), 42 nguồn tham khảo, 92 thuật ngữ, 56 câu trắc nghiệm (gắn liên kết bài), 16 bài văn khấn và 23 điểm bản đồ văn hóa (60/60 phong tục).
 - vn-map.js                       : Dữ liệu bản đồ vector Việt Nam (đầy đủ quần đảo Hoàng Sa & Trường Sa).
 - photos/                         : 60 ảnh minh họa WebP (cache lười theo nhu cầu trong kho bền vững).
-- fonts/                          : Bộ phông chữ Be Vietnam Pro & Newsreader tự lưu trữ ngoại tuyến.
+- fonts/                          : Bộ phông chữ Be Vietnam Pro (400–700 + italic) & Newsreader (400–700 + italic) tự lưu trữ ngoại tuyến.
 - icons/                          : Bộ biểu tượng Nếp Việt chuẩn 512px, 192px, 180px (Apple Touch) và 32px (Favicon).
-- styles.min.css, lucide-lite.js  : CSS nền & bộ biểu tượng tối giản đóng gói sẵn (87 icon, ~19 KB).
+- styles.min.css, lucide-lite.js  : CSS nền & bộ biểu tượng tối giản đóng gói sẵn (90 icon, ~20 KB).
 - sw.js                           : Service Worker lưu cache ngoại tuyến (tách kho ảnh & âm thanh TTS bền vững), tự động kiểm tra bản mới.
 - manifest.webmanifest            : Cấu hình cài đặt ứng dụng PWA lên Màn hình chính (iOS / Android / Desktop).
 - server/cloudflare-tts-worker.js : Cloudflare Worker TTS đa tầng (Chirp 3 HD → Neural2 → WaveNet → VieNeu) kèm CORS allowlist & rate limit.

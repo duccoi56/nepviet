@@ -9,7 +9,7 @@
  * và bật thông báo "Đã có phiên bản mới của Nếp Việt" cho người dùng bấm Cập nhật.
  */
 
-const CACHE_VERSION = 'nep-viet-v6.6.1';
+const CACHE_VERSION = 'nep-viet-v6.7.0';
 const CORE_CACHE = `${CACHE_VERSION}-core`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 const PHOTO_CACHE = 'nep-viet-photos-v1';
@@ -29,17 +29,25 @@ const CORE_ASSETS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './fonts/be-vietnam-pro-latin-400.woff2',
+  './fonts/be-vietnam-pro-latin-400-italic.woff2',
   './fonts/be-vietnam-pro-latin-500.woff2',
   './fonts/be-vietnam-pro-latin-600.woff2',
   './fonts/be-vietnam-pro-latin-700.woff2',
   './fonts/be-vietnam-pro-vietnamese-400.woff2',
+  './fonts/be-vietnam-pro-vietnamese-400-italic.woff2',
   './fonts/be-vietnam-pro-vietnamese-500.woff2',
   './fonts/be-vietnam-pro-vietnamese-600.woff2',
   './fonts/be-vietnam-pro-vietnamese-700.woff2',
+  './fonts/newsreader-latin-400.woff2',
+  './fonts/newsreader-latin-400-italic.woff2',
   './fonts/newsreader-latin-500.woff2',
+  './fonts/newsreader-latin-500-italic.woff2',
   './fonts/newsreader-latin-600.woff2',
   './fonts/newsreader-latin-700.woff2',
+  './fonts/newsreader-vietnamese-400.woff2',
+  './fonts/newsreader-vietnamese-400-italic.woff2',
   './fonts/newsreader-vietnamese-500.woff2',
+  './fonts/newsreader-vietnamese-500-italic.woff2',
   './fonts/newsreader-vietnamese-600.woff2',
   './fonts/newsreader-vietnamese-700.woff2'
 ];
