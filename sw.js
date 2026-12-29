@@ -1,5 +1,5 @@
-// Nếp Việt PWA Service Worker — v7.4.0 (Offline-First + 72 Customs)
-const CACHE_NAME = 'nep-viet-v7.4.0';
+// Nếp Việt PWA Service Worker — v9.3.0 (Offline-First + 72 Customs)
+const CACHE_NAME = 'nep-viet-v9.3.0';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -105,7 +105,45 @@ const PRECACHE_ASSETS = [
   "./photos/tuc-mung-tho.webp",
   "./photos/tuc-nhuom-rang-den.webp",
   "./photos/tuc-xong-dat-mung-tuoi.webp",
-  "./photos/van-hoa-trau-cau-giao-tiep.webp"
+  "./photos/van-hoa-trau-cau-giao-tiep.webp",
+  "./photos/nha-go-ba-gian-nha-ruong.webp",
+  "./photos/ao-dai-ngu-than-trang-phuc.webp",
+  "./photos/dan-bau-nhac-cu-dan-toc.webp",
+  "./photos/trong-dong-dong-son.webp",
+  "./photos/mua-lan-su-rong.webp",
+  "./photos/ruou-can-tay-nguyen.webp",
+  "./photos/keo-co-truyen-thong.webp",
+  "./photos/dau-vat-hoi-xuan.webp",
+  "./photos/danh-du-hoi-xuan.webp",
+  "./photos/o-an-quan-tro-choi.webp",
+  "./photos/cho-noi-mien-tay.webp",
+  "./photos/banh-chung-banh-day-truyen-thuyet.webp",
+  "./photos/mam-ngu-qua-bac-trung-nam.webp",
+  "./photos/ngoi-nha-rong-tay-nguyen.webp",
+  "./photos/dinh-lang-cham-khac-go.webp",
+  "./photos/hoa-van-trong-dong-ngoc-lu.webp",
+  "./photos/am-tra-sen-ha-noi.webp",
+  "./photos/goi-banh-chung-dem-giao-thua.webp",
+  "./photos/mua-sap-tay-bac.webp",
+  "./photos/hat-vi-giam-nghe-tinh.webp",
+  "./photos/nghe-dan-may-tre-phu-vinh.webp",
+  "./photos/lang-huong-thuy-xuan-hue.webp",
+  "./photos/gom-chu-dau-hai-duong.webp",
+  "./photos/nghe-lam-muoi-sa-huynh.webp",
+  "./photos/com-lang-vong-ha-noi.webp",
+  "./photos/van-hoa-pho-viet-nam.webp",
+  "./photos/ca-phe-vot-sai-gon.webp",
+  "./photos/nghe-dong-xuong-ghe-long-hau.webp",
+  "./photos/cheo-co-dong-bang-bac-bo.webp",
+  "./photos/det-tho-cam-vung-cao.webp",
+  "./photos/hat-tuong-co-truyen.webp",
+  "./photos/hat-xam-pho-co.webp",
+  "./photos/nghe-thuat-cai-luong-nam-bo.webp",
+  "./photos/le-hoi-dua-ghe-ngo-khmer.webp",
+  "./photos/le-hoi-den-tran-khai-an.webp",
+  "./photos/nghe-lam-tuong-ban-hung-yen.webp",
+  "./photos/van-hoa-bun-bo-hue.webp",
+  "./photos/le-hoi-chua-huong.webp"
 ];
 
 self.addEventListener('install', (event) => {
