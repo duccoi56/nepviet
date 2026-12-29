@@ -1,5 +1,5 @@
-// Nếp Việt PWA Service Worker — v7.3.1 (Offline-First + 72 Customs)
-const CACHE_NAME = 'nep-viet-v7.3.1';
+// Nếp Việt PWA Service Worker — v7.4.0 (Offline-First + 72 Customs)
+const CACHE_NAME = 'nep-viet-v7.4.0';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",

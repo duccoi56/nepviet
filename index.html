@@ -2087,7 +2087,7 @@
     }
 
     /* =====================================================================
-       GÓI C (v7.3.1): Featured Daily Card, Map Leader Lines, Cmd+K, Swipes
+       GÓI C (v7.4.0): Featured Daily Card, Map Leader Lines, Cmd+K, Swipes
        ===================================================================== */
     /* Fix slight bleed-through on scrolled mobile Jump Bar */
     .jump-bar {
@@ -2318,7 +2318,7 @@
     }
     .h-36 { height: 9rem; }
   
-    /* === v7.3.1 Upgraded Vietnam Heritage Cartographic Atlas === */
+    /* === v7.4.0 Upgraded Vietnam Heritage Cartographic Atlas === */
     .vn-map-frame {
       position: relative;
       border-radius: 12px;
@@ -2499,7 +2499,7 @@
     }
 
   
-    /* === v7.3.1 Chuyên mục Mâm cỗ & Lễ vật 3 miền (Đợt C) === */
+    /* === v7.4.0 Chuyên mục Mâm cỗ & Lễ vật 3 miền (Đợt C) === */
     .feast-trigger-card {
       display: flex;
       align-items: center;
@@ -2592,7 +2592,7 @@
     }
 
   
-    /* Đợt D (v7.3.1): Kho Ca dao & Tục ngữ dân gian + Bộ thẻ nhớ Ca dao */
+    /* Đợt D (v7.4.0): Kho Ca dao & Tục ngữ dân gian + Bộ thẻ nhớ Ca dao */
     .proverb-stack { display: flex; flex-direction: column; gap: 12px; }
     .proverb-card {
       background: var(--ios-card);
@@ -2699,7 +2699,7 @@
       text-align: center;
     }
   
-    /* v7.3.1 Bugfix: Restore 9 purged Tailwind utility classes used in TTS bar, Feast modal & Map hint */
+    /* v7.4.0 Bugfix: Restore 9 purged Tailwind utility classes used in TTS bar, Feast modal & Map hint */
     .\!gap-2 { gap: 0.5rem !important; }
     .\!items-stretch { align-items: stretch !important; }
     .list-disc { list-style-type: disc; }
@@ -2709,6 +2709,115 @@
     .pl-4 { padding-left: 1rem; }
     .py-3\.5 { padding-top: 0.875rem; padding-bottom: 0.875rem; }
     .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+  
+    /* v7.4.0: Bản đồ Hành chính – Di sản 2025 (34 tỉnh mới & 63 tỉnh trước sáp nhập) */
+    .vn-prov-path {
+      cursor: pointer;
+      transition: fill-opacity 0.16s ease, filter 0.16s ease;
+    }
+    .vn-prov-path:hover {
+      filter: brightness(0.95);
+    }
+    body.dark .vn-prov-path:hover {
+      filter: brightness(1.16);
+    }
+    .vn-prov-path.active-prov {
+      filter: brightness(0.90);
+    }
+    body.dark .vn-prov-path.active-prov {
+      filter: brightness(1.24);
+    }
+    .vn-prov-label-new {
+      font-family: var(--font-sans, 'Be Vietnam Pro', sans-serif);
+      font-size: 7.4px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      fill: #173F3B;
+      paint-order: stroke;
+      stroke: rgba(250, 248, 244, 0.92);
+      stroke-width: 2.4px;
+      stroke-linejoin: round;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    body.dark .vn-prov-label-new {
+      fill: #E6F4F1;
+      stroke: rgba(15, 23, 24, 0.92);
+    }
+    .vn-prov-label-old {
+      font-family: var(--font-serif, 'Newsreader', Georgia, serif);
+      font-style: italic;
+      font-size: 6.8px;
+      font-weight: 600;
+      fill: #8E472A;
+      paint-order: stroke;
+      stroke: rgba(250, 248, 244, 0.88);
+      stroke-width: 2px;
+      stroke-linejoin: round;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    body.dark .vn-prov-label-old {
+      fill: #E7B37A;
+      stroke: rgba(15, 23, 24, 0.9);
+    }
+    /* Reveal new province names when zoomed >= 1.35x OR in a regional view */
+    .vn-map-box.zoom-t1 .vn-prov-label-new,
+    .vn-map-box.is-region-view .vn-prov-label-new {
+      opacity: 0.92;
+    }
+    /* Reveal old pre-merger province names on deeper zoom >= 2.2x, or >= 1.3x in 'old' mode */
+    .vn-map-box.zoom-t2 .vn-prov-label-old,
+    .vn-map-box.mode-old.zoom-t1 .vn-prov-label-old,
+    .vn-map-box.mode-old.is-region-view .vn-prov-label-old {
+      opacity: 0.88;
+    }
+    .vn-map-prov-pill {
+      position: absolute;
+      left: 10px;
+      bottom: 34px;
+      z-index: 6;
+      max-width: calc(100% - 88px);
+      padding: 5px 10px;
+      border-radius: 10px;
+      font-size: 11px;
+      line-height: 1.35;
+      background: rgba(250, 248, 244, 0.94);
+      color: var(--ios-label);
+      border: 0.5px solid var(--ios-separator);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: none;
+      pointer-events: auto;
+    }
+    body.dark .vn-map-prov-pill {
+      background: rgba(24, 22, 20, 0.92);
+    }
+    .vn-map-prov-pill.show {
+      display: block;
+    }
+    .vn-map-legend-line {
+      display: inline-block;
+      width: 14px;
+      height: 0;
+      vertical-align: middle;
+      margin-right: 4px;
+    }
+    .vn-map-legend-line.solid {
+      border-top: 1.8px solid #184E49;
+    }
+    body.dark .vn-map-legend-line.solid {
+      border-top-color: #5CD6C9;
+    }
+    .vn-map-legend-line.dashed {
+      border-top: 1.6px dashed #A65D3B;
+    }
+    body.dark .vn-map-legend-line.dashed {
+      border-top-color: #E2A86B;
+    }
   </style>
   <script src="./data/nepviet-data.js"></script>
   <script src="./vn-map.js"></script>
@@ -3297,7 +3406,7 @@
 
   <!-- Đợt 13 (v6.4.1): Dòng thời gian Lịch sử Văn hóa tương tác -->
   
-  <!-- Chuyên mục Mâm cỗ & Lễ vật 3 miền (Đợt C — v7.3.1) -->
+  <!-- Chuyên mục Mâm cỗ & Lễ vật 3 miền (Đợt C — v7.4.0) -->
   <div id="feast-backdrop" class="ios-sheet-backdrop" role="dialog" aria-modal="true" aria-labelledby="feast-sheet-title">
     <div class="ios-sheet w-full max-w-[820px] flex flex-col" style="max-height: 88dvh;">
       <div class="px-5 py-3.5 flex items-center justify-between gap-3 shrink-0" style="border-bottom: 0.5px solid var(--ios-separator);">
@@ -5612,6 +5721,7 @@
       selectedSourceGroup: 'all',
       selectedMapRegion: 'all',
       selectedMapHeritage: 'all',
+      mapAdminMode: 'compare',
       zenMode: false,
       ttsAutoPlay: false,
       ttsProvider: (function(){ try { const p = localStorage.getItem('nepviet_tts_provider') || 'auto'; return p === 'azure' ? 'google-chirp3' : p; } catch(_) { return 'auto'; } })(),
@@ -6713,6 +6823,17 @@
             }).join('')}
           </div>
 
+          <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" aria-label="Chế độ ranh giới hành chính">
+            ${[
+              { id: 'compare', name: 'Song song (34 + 63)' },
+              { id: 'new', name: 'Sau sáp nhập (34)' },
+              { id: 'old', name: 'Trước sáp nhập (63)' }
+            ].map(m => {
+              const active = (state.mapAdminMode || 'compare') === m.id;
+              return `<button type="button" data-map-admin="${m.id}" class="shrink-0 px-2.5 py-1 rounded-full text-[11.5px] font-medium transition" style="background: ${active ? 'var(--ios-label)' : 'var(--ios-fill)'}; color: ${active ? 'var(--ios-surface)' : 'var(--ios-secondary)'};">${m.name}</button>`;
+            }).join('')}
+          </div>
+
           <div class="ios-group p-2">
             <div class="vn-map-frame">
               <div class="vn-map-controls" aria-label="Điều khiển bản đồ">
@@ -6729,22 +6850,29 @@
                   </button>
                 </div>
               </div>
+              <div id="vn-map-prov-pill" class="vn-map-prov-pill" role="status" aria-live="polite"></div>
               <div id="vn-map-scale" class="vn-map-scale-bar">
                 <span id="vn-map-scale-label" class="vn-map-scale-label">200 km</span>
                 <div id="vn-map-scale-line" class="vn-map-scale-line" style="width: 48px;"></div>
               </div>
               <span id="vn-map-zoom-pill" class="vn-map-zoom-pill">1.0×</span>
-              <div id="vn-vector-map" class="vn-map-box ${state.mapExpanded ? 'expanded' : ''}">
+              <div id="vn-vector-map" class="vn-map-box ${state.mapExpanded ? 'expanded' : ''} mode-${state.mapAdminMode || 'compare'} ${state.selectedMapRegion !== 'all' ? 'is-region-view' : ''}">
                 <div class="absolute inset-0 flex items-center justify-center text-xs" style="color: var(--ios-secondary);">Đang tải bản đồ Việt Nam...</div>
               </div>
             </div>
-            <div class="vn-map-legend">
-              <div class="vn-map-legend-items">
-                <span><span class="vn-map-legend-dot" style="background: #B45309; box-shadow: 0 0 0 1.5px rgba(212,175,55,0.45);"></span>UNESCO</span>
-                <span><span class="vn-map-legend-dot" style="background: #1B5E58;"></span>Quốc gia</span>
-                <span><span class="vn-map-legend-dot" style="background: var(--ios-tint);"></span>Đang chọn</span>
+            <div class="vn-map-legend" style="flex-direction: column; align-items: stretch; gap: 4px;">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="vn-map-legend-items">
+                  <span><span class="vn-map-legend-dot" style="background: #B45309; box-shadow: 0 0 0 1.5px rgba(212,175,55,0.45);"></span>UNESCO</span>
+                  <span><span class="vn-map-legend-dot" style="background: #1B5E58;"></span>Quốc gia</span>
+                  <span><span class="vn-map-legend-dot" style="background: var(--ios-tint);"></span>Đang chọn</span>
+                </div>
+                <span class="text-[10.5px] opacity-80">Phóng to để hiện tên tỉnh</span>
               </div>
-              <span class="text-[10.5px] opacity-80">Cuộn / chụm 2 ngón để thu phóng</span>
+              <div class="vn-map-legend-items" style="font-size: 10.5px; opacity: 0.9;">
+                <span><span class="vn-map-legend-line solid"></span>Ranh giới mới (34 tỉnh)</span>
+                <span><span class="vn-map-legend-line dashed"></span>Ranh giới cũ trước sáp nhập (63)</span>
+              </div>
             </div>
           </div>
 
@@ -7102,7 +7230,7 @@
         </section>
       `;
 
-      // Đợt 2 + v7.3.1: Giải mã lễ vật & vật phẩm cốt lõi (hỗ trợ cả extra.offerings lẫn custom.offerings)
+      // Đợt 2 + v7.4.0: Giải mã lễ vật & vật phẩm cốt lõi (hỗ trợ cả extra.offerings lẫn custom.offerings)
       const hasExtraOfferings = Boolean(extra && extra.offerings && extra.offerings.length);
       const hasCustomOfferings = Boolean(!hasExtraOfferings && Array.isArray(custom.offerings) && custom.offerings.length);
       const offeringsHtml = hasExtraOfferings ? `
@@ -8254,10 +8382,81 @@
         `<path d="${geomToPath(g)}" fill="${neighborFill}" stroke="${neighborStroke}" stroke-width="0.55" />`
       ).join('');
 
+      const adminMode = state.mapAdminMode || 'compare';
+      const provPalette = isDark
+        ? ['#1F4742', '#26423A', '#1D3C46', '#2E3E37']
+        : ['#D6E6DF', '#E5E8D8', '#DCE4E7', '#EAE2D4'];
+      const newBorderStroke = isDark ? 'rgba(92, 214, 201, 0.85)' : 'rgba(24, 78, 73, 0.78)';
+      const oldBorderStroke = isDark ? 'rgba(226, 168, 107, 0.82)' : 'rgba(166, 93, 59, 0.76)';
+
       const vnPathD = geomToPath(data.vietnam);
+      const provsNew = data.provincesNew || [];
+      const provsOld = data.provincesOld || [];
+      const dissolved = data.dissolvedBorders || [];
+
+      let adminPolysSvg = '';
+      let dissolvedBordersSvg = '';
+      let provLabelsSvg = '';
+
+      if (provsNew.length) {
+        if (adminMode === 'old' && provsOld.length) {
+          // Pre-merger 63 provinces mode
+          adminPolysSvg = provsOld.map((p, idx) => {
+            const dStr = p.geom ? geomToPath(p.geom) : '';
+            if (!dStr) return '';
+            const fill = provPalette[idx % provPalette.length];
+            const info = p.changed
+              ? `${p.name} (trước 2025) → Nay thuộc ${p.newName}`
+              : `${p.name} · Giữ nguyên sau sáp nhập 2025`;
+            return `<path class="vn-prov-path" d="${dStr}" fill="${fill}" stroke="${oldBorderStroke}" stroke-width="0.85" stroke-dasharray="2.4,1.6" stroke-linejoin="round" vector-effect="non-scaling-stroke" data-prov-info="${escapeHtml(info)}"><title>${escapeHtml(info)}</title></path>`;
+          }).join('');
+        } else {
+          // 'compare' (34 solid + 63 dashed interior) or 'new' (34 solid only)
+          adminPolysSvg = provsNew.map(p => {
+            const dStr = p.geom ? geomToPath(p.geom) : '';
+            if (!dStr) return '';
+            const fill = provPalette[(p.c || 0) % provPalette.length];
+            const info = p.merged
+              ? `${p.name} (sau 2025) · Hợp nhất: ${p.members.join(' + ')}`
+              : `${p.name} · Giữ nguyên đơn vị hành chính`;
+            return `<path class="vn-prov-path" d="${dStr}" fill="${fill}" stroke="${newBorderStroke}" stroke-width="1.05" stroke-linejoin="round" vector-effect="non-scaling-stroke" data-prov-info="${escapeHtml(info)}"><title>${escapeHtml(info)}</title></path>`;
+          }).join('');
+
+          if (adminMode === 'compare' && dissolved.length) {
+            dissolvedBordersSvg = dissolved.map(seg =>
+              `<path d="${lineToPath(seg.coords)}" fill="none" stroke="${oldBorderStroke}" stroke-width="1.05" stroke-dasharray="3.2,2.4" stroke-linecap="round" vector-effect="non-scaling-stroke" pointer-events="none" />`
+            ).join('');
+          }
+        }
+
+        // Scale-invariant Province Name Labels (revealed smoothly on zoom)
+        if (adminMode !== 'old') {
+          provLabelsSvg += provsNew.map(p => {
+            if (!p.label) return '';
+            const [lx, ly] = project(p.label);
+            if (lx < -20 || lx > width + 20 || ly < -20 || ly > height + 20) return '';
+            const shortLbl = p.name.replace(/^TP\.\s*/, '');
+            return `<g class="vn-prov-anchor" transform="translate(${lx.toFixed(1)}, ${ly.toFixed(1)})"><g class="vn-prov-scaler"><text class="vn-prov-label-new" text-anchor="middle" dy="2.5">${escapeHtml(shortLbl)}</text></g></g>`;
+          }).join('');
+        }
+        if (adminMode === 'compare' || adminMode === 'old') {
+          provLabelsSvg += provsOld.filter(p => adminMode === 'old' || p.changed).map(p => {
+            if (!p.label) return '';
+            const [lx, ly] = project(p.label);
+            if (lx < -20 || lx > width + 20 || ly < -20 || ly > height + 20) return '';
+            const lbl = adminMode === 'old' ? p.shortName : (p.shortName + ' (cũ)');
+            // Offset slightly downward in compare mode so it never sits directly on top of the new province name
+            const dy = adminMode === 'compare' ? '9.5' : '2.5';
+            return `<g class="vn-prov-anchor" transform="translate(${lx.toFixed(1)}, ${ly.toFixed(1)})"><g class="vn-prov-scaler"><text class="vn-prov-label-old" text-anchor="middle" dy="${dy}">${escapeHtml(lbl)}</text></g></g>`;
+          }).join('');
+        }
+      }
+
       const vnSvg = `
-        <path d="${vnPathD}" fill="none" stroke="${coastHalo}" stroke-width="5.5" stroke-linejoin="round" />
-        <path d="${vnPathD}" fill="url(#vn-land-grad)" stroke="${vnStroke}" stroke-width="1.25" stroke-linejoin="round" />
+        <path d="${vnPathD}" fill="none" stroke="${coastHalo}" stroke-width="6" stroke-linejoin="round" />
+        ${adminPolysSvg || `<path d="${vnPathD}" fill="url(#vn-land-grad)" stroke="${vnStroke}" stroke-width="1.25" stroke-linejoin="round" />`}
+        <g class="vn-dissolved-layer">${dissolvedBordersSvg}</g>
+        <path d="${vnPathD}" fill="none" stroke="${vnStroke}" stroke-width="1.35" stroke-linejoin="round" vector-effect="non-scaling-stroke" pointer-events="none" />
       `;
 
       // 3. Major Cultural Rivers (real WGS84 coordinates)
@@ -8435,6 +8634,7 @@
           <g>${riversSvg}</g>
           <g>${seaLabelsSvg}</g>
           <g>${archSvg}</g>
+          <g class="vn-prov-labels-layer">${provLabelsSvg}</g>
           <g>${pinsSvg}</g>
         </g>
         ${compassSvg}
@@ -8454,6 +8654,7 @@
       const scaleLabel = document.getElementById('vn-map-scale-label');
       const scaleLine = document.getElementById('vn-map-scale-line');
       const pinScalers = vp.querySelectorAll('.vn-pin-scaler');
+      const provScalers = vp.querySelectorAll('.vn-prov-scaler');
 
       const clampView = () => {
         const k = Math.max(MIN_K, Math.min(MAX_K, vnMapViewState.k));
@@ -8476,8 +8677,12 @@
         const { k, tx, ty } = vnMapViewState;
         vp.setAttribute('transform', `translate(${tx.toFixed(2)}, ${ty.toFixed(2)}) scale(${k.toFixed(4)})`);
         const inv = (1 / Math.pow(k, 0.88)).toFixed(4);
+        const provInv = (1 / Math.pow(k, 0.82)).toFixed(4);
         pinScalers.forEach(g => g.setAttribute('transform', `scale(${inv})`));
+        provScalers.forEach(g => g.setAttribute('transform', `scale(${provInv})`));
         containerEl.classList.toggle('is-zoomed', k >= 1.45);
+        containerEl.classList.toggle('zoom-t1', k >= 1.35);
+        containerEl.classList.toggle('zoom-t2', k >= 2.20);
         if (zoomPill) zoomPill.textContent = `${k.toFixed(1)}×`;
         if (scaleLabel && scaleLine) {
           const kmPerPx = (vnMapViewState.baseKmPerPx || 4) / k;
@@ -8517,6 +8722,24 @@
         vnMapViewState.k = 1; vnMapViewState.tx = 0; vnMapViewState.ty = 0;
         applyTransform();
       };
+
+      // Province tap/click info badge (34 post-merger & 63 pre-merger lineage)
+      const provPill = document.getElementById('vn-map-prov-pill');
+      svg.addEventListener('click', (e) => {
+        if (e.target.closest('[data-select-hub]')) return;
+        const provEl = e.target.closest('.vn-prov-path');
+        svg.querySelectorAll('.vn-prov-path.active-prov').forEach(p => p.classList.remove('active-prov'));
+        if (provEl && provPill) {
+          provEl.classList.add('active-prov');
+          const info = provEl.getAttribute('data-prov-info') || '';
+          if (info) {
+            provPill.textContent = info;
+            provPill.classList.add('show');
+          }
+        } else if (provPill) {
+          provPill.classList.remove('show');
+        }
+      });
 
       // Mouse wheel zoom centered at cursor
       containerEl.addEventListener('wheel', (e) => {
@@ -8735,7 +8958,7 @@
 
 
     // =========================================================================
-    // GÓI C (v7.3.1): Global Command Palette (Cmd/Ctrl+K or /) & Mobile Swipes
+    // GÓI C (v7.4.0): Global Command Palette (Cmd/Ctrl+K or /) & Mobile Swipes
     // =========================================================================
     const cmdkBackdropEl = document.getElementById('cmdk-backdrop');
     const cmdkInputEl = document.getElementById('cmdk-input');
@@ -11244,6 +11467,12 @@
         state.selectedMapHeritage = hBtn.dataset.mapHeritage;
         renderSidebar();
       }
+      const adminBtn = e.target.closest('[data-map-admin]');
+      if (adminBtn) {
+        state.mapAdminMode = adminBtn.dataset.mapAdmin || 'compare';
+        renderSidebar();
+        return;
+      }
     });
 
     // 3. Offline Share Quote Card Generator (Canvas 1080x1350 PNG)
@@ -12271,7 +12500,7 @@
 
   
     // =========================================================================
-    // ĐỢT C (v7.3.1): CHUYÊN MỤC MÂM CỖ & LỄ VẬT 3 MIỀN + CHECKLIST CHUẨN BỊ
+    // ĐỢT C (v7.4.0): CHUYÊN MỤC MÂM CỖ & LỄ VẬT 3 MIỀN + CHECKLIST CHUẨN BỊ
     // =========================================================================
     const FEAST_GUIDES = [
       {
