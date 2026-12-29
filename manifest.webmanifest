@@ -1,11 +1,7 @@
 {
   "name": "Nếp Việt — Phong tục Tập quán Việt Nam",
   "short_name": "Nếp Việt",
-<<<<<<< HEAD
   "description": "Cẩm nang khảo cứu 72 phong tục tập quán Việt Nam đối chiếu 48 nguồn học thuật uy tín và di sản UNESCO.",
-=======
-  "description": "Cẩm nang khảo cứu 60 phong tục tập quán Việt Nam đối chiếu 42 nguồn học thuật uy tín và di sản UNESCO.",
->>>>>>> main
   "lang": "vi",
   "start_url": "./",
   "scope": "./",

@@ -10,11 +10,7 @@
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
-<<<<<<< HEAD
   <meta name="description" content="Cẩm nang khảo cứu 72 phong tục tập quán Việt Nam đối chiếu 48 nguồn học thuật uy tín và di sản UNESCO, kèm Lịch Âm–Dương, bản đồ văn hóa, văn khấn và giọng đọc AI." />
-=======
-  <meta name="description" content="Cẩm nang khảo cứu 60 phong tục tập quán Việt Nam đối chiếu 42 nguồn học thuật uy tín và di sản UNESCO, kèm Lịch Âm–Dương, bản đồ văn hóa, văn khấn và giọng đọc AI." />
->>>>>>> main
   <meta name="keywords" content="Nếp Việt, phong tục Việt Nam, tập quán cổ truyền, di sản UNESCO, lịch âm dương, văn khấn, lễ tết Việt Nam" />
   <meta name="author" content="Nếp Việt" />
   <meta name="robots" content="index, follow" />
@@ -22,21 +18,13 @@
   <meta property="og:locale" content="vi_VN" />
   <meta property="og:site_name" content="Nếp Việt" />
   <meta property="og:title" content="Nếp Việt — Phong tục Tập quán Việt Nam" />
-<<<<<<< HEAD
   <meta property="og:description" content="Cẩm nang khảo cứu 72 phong tục tập quán Việt Nam đối chiếu 48 nguồn học thuật uy tín và di sản UNESCO." />
-=======
-  <meta property="og:description" content="Cẩm nang khảo cứu 60 phong tục tập quán Việt Nam đối chiếu 42 nguồn học thuật uy tín và di sản UNESCO." />
->>>>>>> main
   <meta property="og:image" content="./icons/icon-512.png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Nếp Việt — Phong tục Tập quán Việt Nam" />
-<<<<<<< HEAD
   <meta name="twitter:description" content="Cẩm nang khảo cứu 72 phong tục tập quán Việt Nam đối chiếu 48 nguồn học thuật uy tín và di sản UNESCO." />
-=======
-  <meta name="twitter:description" content="Cẩm nang khảo cứu 60 phong tục tập quán Việt Nam đối chiếu 42 nguồn học thuật uy tín và di sản UNESCO." />
->>>>>>> main
   <meta name="twitter:image" content="./icons/icon-512.png" />
   <title>Nếp Việt — Phong tục Tập quán Việt Nam</title>
   <script type="application/ld+json">
@@ -45,11 +33,7 @@
     "@type": "WebApplication",
     "name": "Nếp Việt",
     "alternateName": "Nếp Việt — Phong tục Tập quán Việt Nam",
-<<<<<<< HEAD
     "description": "Cẩm nang khảo cứu 72 phong tục tập quán Việt Nam đối chiếu 48 nguồn học thuật uy tín và di sản UNESCO, kèm Lịch Âm–Dương, bản đồ văn hóa, văn khấn cá nhân hóa và giọng đọc AI.",
-=======
-    "description": "Cẩm nang khảo cứu 60 phong tục tập quán Việt Nam đối chiếu 42 nguồn học thuật uy tín và di sản UNESCO, kèm Lịch Âm–Dương, bản đồ văn hóa, văn khấn cá nhân hóa và giọng đọc AI.",
->>>>>>> main
     "applicationCategory": "ReferenceApplication",
     "inLanguage": "vi",
     "operatingSystem": "Any",
@@ -1653,1115 +1637,6 @@
     html[data-lh="sm"] { --font-body-lh: 1.56; }
     html[data-lh="md"] { --font-body-lh: 1.72; }
     html[data-lh="lg"] { --font-body-lh: 1.88; }
-
-    /* True Newsreader 400 Regular for Book/Serif Reading Mode */
-    html[data-font-family="serif"] .article-prose {
-      font-family: var(--font-serif);
-      font-weight: 400;
-      font-size: calc(var(--font-body-size) + 1.25px);
-      line-height: calc(var(--font-body-lh) + 0.08);
-      letter-spacing: 0.002em;
-    }
-    .article-prose {
-      max-width: var(--reading-max-w);
-      line-height: var(--font-body-lh);
-      transition: max-width 0.22s ease;
-    }
-    .article-prose p {
-      text-wrap: pretty;
-    }
-    .editorial-header h1,
-    #detail-body h2 {
-      text-wrap: balance;
-    }
-    .editorial-lead {
-      max-width: var(--reading-max-w);
-    }
-    .lc-solar, .lc-lunar, .tabular-nums, #sidebar-count, #reading-progress-bar, .cite-badge {
-      font-variant-numeric: tabular-nums;
-    }
-
-    /* Outer article container wider than prose so Hero photo breathes like a magazine */
-    .article-shell {
-      max-width: 46rem;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .article-enter {
-      animation: articleFadeIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-    @keyframes articleFadeIn {
-      from { opacity: 0.01; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* Subtle Giấy Dó paper grain on Light & Sepia */
-    html:not(.dark) .detail-pane {
-      background-image:
-        radial-gradient(rgba(120, 92, 60, 0.028) 1px, transparent 0),
-        radial-gradient(rgba(158, 42, 43, 0.016) 1px, transparent 0);
-      background-size: 26px 26px, 42px 42px;
-      background-position: 0 0, 13px 17px;
-    }
-    html.sepia .detail-pane {
-      background-image:
-        radial-gradient(rgba(92, 72, 48, 0.045) 1px, transparent 0),
-        radial-gradient(rgba(142, 36, 36, 0.02) 1px, transparent 0);
-      background-size: 24px 24px, 38px 38px;
-      background-position: 0 0, 11px 15px;
-    }
-
-    /* Refined Drop Cap on opening paragraph */
-    #sec-overview .article-prose > p:first-of-type::first-letter {
-      font-family: var(--font-serif);
-      font-weight: 700;
-      float: left;
-      font-size: 2.95em;
-      line-height: 0.84;
-      padding: 0.06em 0.14em 0 0;
-      color: var(--ios-tint);
-    }
-
-    /* Hero Figure Dark Mode Dimming & Pill Contrast Vignette */
-    .editorial-figure {
-      box-shadow: 0 8px 26px rgba(28, 25, 23, 0.07);
-    }
-    html.dark .editorial-figure {
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-    }
-    .editorial-figure-zoom::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      height: 76px;
-      background: linear-gradient(180deg, rgba(16, 12, 10, 0.34) 0%, rgba(16, 12, 10, 0) 100%);
-      pointer-events: none;
-    }
-    html.dark .editorial-figure img {
-      filter: brightness(0.90) contrast(1.03);
-      transition: filter 0.25s ease;
-    }
-    html.dark .editorial-figure:hover img {
-      filter: brightness(1.0) contrast(1.0);
-    }
-
-    /* Minimalist Vietnamese Heritage Section Divider */
-    .editorial-section-divider {
-      position: relative;
-      border-top: none !important;
-      padding-top: 28px !important;
-      margin-top: 28px !important;
-    }
-    .editorial-section-divider::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 1px;
-      background: linear-gradient(90deg, transparent 0%, var(--ios-separator) 18%, var(--ios-separator) 82%, transparent 100%);
-    }
-    .editorial-section-divider::after {
-      content: "◆";
-      position: absolute;
-      top: -8px;
-      left: 50%;
-      transform: translateX(-50%);
-      font-size: 9px;
-      line-height: 16px;
-      padding: 0 10px;
-      color: var(--ios-tint);
-      opacity: 0.52;
-      background: var(--ios-bg);
-    }
-
-    /* Upgraded Underline Jump Bar with Sliding Indicator */
-    .jump-bar {
-      position: sticky;
-      top: 0;
-      z-index: 15;
-      margin: 0 -4px 20px -4px;
-      padding: 0 4px;
-      gap: 4px;
-      border-bottom: 1px solid var(--ios-separator);
-      scrollbar-width: none;
-    }
-    .jump-bar-inner {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: 2px;
-      min-width: 100%;
-    }
-    .jump-pill {
-      position: relative;
-      flex-shrink: 0;
-      padding: 10px 10px 9px 10px;
-      border-radius: 8px 8px 0 0;
-      font-size: 12.5px;
-      font-weight: 500;
-      color: var(--ios-secondary);
-      background: transparent !important;
-      border: none !important;
-      cursor: pointer;
-      transition: color 0.16s ease, background-color 0.16s ease;
-    }
-    .jump-pill:hover {
-      color: var(--ios-label);
-      background: var(--ios-fill-secondary) !important;
-    }
-    .jump-pill.active {
-      color: var(--ios-tint);
-      font-weight: 600;
-    }
-    .jump-indicator {
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      height: 2px;
-      border-radius: 2px 2px 0 0;
-      background: var(--ios-tint);
-      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), width 0.24s cubic-bezier(0.22, 1, 0.36, 1);
-      pointer-events: none;
-    }
-
-    /* Sticky First Column in Ba Miền Comparison Table */
-    #sec-regional table th:first-child,
-    #sec-regional table td:first-child {
-      position: sticky;
-      left: 0;
-      z-index: 2;
-      background: var(--ios-card);
-      box-shadow: 1px 0 0 var(--ios-separator);
-    }
-    #sec-regional table thead th:first-child {
-      background: var(--ios-bg);
-    }
-
-    /* Enhanced Xưa & Nay Comparison Cards */
-    .compare-grid {
-      gap: 10px;
-      background: transparent !important;
-      box-shadow: none !important;
-      border: none !important;
-      overflow: visible !important;
-    }
-    .compare-card-past,
-    .compare-card-present {
-      background: var(--ios-card);
-      border: 0.5px solid var(--ios-separator);
-      border-radius: 14px;
-      box-shadow: var(--ios-shadow);
-      padding: 16px;
-    }
-    .compare-card-past {
-      border-top: 2.5px solid var(--ios-amber);
-    }
-    .compare-card-present {
-      border-top: 2.5px solid var(--ios-jade);
-    }
-
-    /* Deeper Modal Scrim for Focus */
-    .ios-sheet-backdrop {
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      background: rgba(18, 14, 12, 0.54);
-    }
-
-    /* Flashcard Stacked-Deck Depth & Progress */
-    .fc-deck-wrap {
-      position: relative;
-      padding-bottom: 10px;
-    }
-    .fc-deck-wrap::before,
-    .fc-deck-wrap::after {
-      content: "";
-      position: absolute;
-      left: 10px;
-      right: 10px;
-      bottom: 4px;
-      height: 18px;
-      border-radius: 14px;
-      background: var(--ios-card);
-      border: 0.5px solid var(--ios-separator);
-      pointer-events: none;
-      z-index: 0;
-    }
-    .fc-deck-wrap::after {
-      left: 20px;
-      right: 20px;
-      bottom: 0;
-      opacity: 0.65;
-    }
-    .fc-scene {
-      position: relative;
-      z-index: 1;
-    }
-    .fc-face {
-      border: 0.5px solid var(--ios-separator);
-      box-shadow: 0 12px 30px rgba(28, 25, 23, 0.10), 0 1px 3px rgba(28, 25, 23, 0.05);
-    }
-    html.dark .fc-face {
-      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.48);
-    }
-    .fc-front {
-      border-top: 3px solid var(--ios-tint);
-    }
-    .fc-back {
-      border-color: var(--ios-separator);
-      border-top: 3px solid var(--ios-jade);
-    }
-    .fc-progress-track {
-      height: 4px;
-      width: 100%;
-      border-radius: 999px;
-      background: var(--ios-fill);
-      overflow: hidden;
-    }
-    .fc-progress-fill {
-      height: 100%;
-      border-radius: 999px;
-      background: linear-gradient(90deg, var(--ios-tint), var(--ios-jade));
-      transition: width 0.25s ease;
-    }
-    .fc-flip-hint {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 11.5px;
-      color: var(--ios-secondary);
-      margin-top: 16px;
-      opacity: 0.85;
-    }
-    .fc-kbd-hint {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      font-size: 11px;
-      color: var(--ios-secondary);
-      padding-top: 2px;
-    }
-    .fc-kbd-hint kbd {
-      display: inline-block;
-      padding: 1px 5px;
-      border-radius: 5px;
-      font-size: 10.5px;
-      font-family: var(--font-sans);
-      background: var(--ios-fill);
-      border: 0.5px solid var(--ios-separator);
-      color: var(--ios-label);
-      margin-right: 3px;
-    }
-    @media (min-width: 640px) {
-      .fc-kbd-hint { display: flex; }
-    }
-
-    /* Floating Back-to-Top Button inside detail-pane */
-    @media (min-width: 900px) {
-      .detail-pane {
-        position: relative;
-      }
-    }
-    #btn-back-to-top {
-      position: absolute;
-      right: calc(18px + env(safe-area-inset-right, 0px));
-      bottom: calc(22px + env(safe-area-inset-bottom, 0px));
-      z-index: 30;
-      width: 40px;
-      height: 40px;
-      border-radius: 999px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--ios-card-elevated);
-      color: var(--ios-tint);
-      border: 0.5px solid var(--ios-separator);
-      box-shadow: 0 8px 22px rgba(28, 25, 23, 0.16);
-      cursor: pointer;
-      opacity: 0;
-      transform: translateY(10px) scale(0.94);
-      pointer-events: none;
-      transition: opacity 0.2s ease, transform 0.2s ease, background-color 0.15s ease;
-    }
-    #btn-back-to-top.show {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-      pointer-events: auto;
-    }
-    #btn-back-to-top:hover {
-      background: var(--ios-tint-soft);
-    }
-    body.tts-active #btn-back-to-top {
-      bottom: calc(116px + env(safe-area-inset-bottom, 0px));
-    }
-
-    /* Inline Footnote Preview Popover */
-    #cite-preview-popover {
-      position: fixed;
-      z-index: 65;
-      width: 320px;
-      max-width: calc(100vw - 24px);
-      background: var(--ios-card-elevated);
-      color: var(--ios-label);
-      border: 0.5px solid var(--ios-separator);
-      border-radius: 14px;
-      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.22);
-      padding: 13px 14px;
-      display: none;
-    }
-    #cite-preview-popover.open {
-      display: block;
-      animation: articleFadeIn 0.16s ease both;
-    }
-    #cite-preview-popover blockquote {
-      margin: 8px 0 0 0;
-      padding: 6px 10px;
-      border-left: 2px solid var(--ios-tint);
-      background: var(--ios-fill-secondary);
-      border-radius: 0 8px 8px 0;
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 13px;
-      line-height: 1.5;
-      color: var(--ios-label);
-    }
-
-    /* Fullscreen Ritual Prayer Reader */
-    #prayer-reader-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 80;
-      display: none;
-      flex-direction: column;
-      background: #1B1612;
-      color: #F2EAE0;
-      padding-top: env(safe-area-inset-top, 0px);
-      padding-bottom: env(safe-area-inset-bottom, 0px);
-    }
-    #prayer-reader-backdrop.open {
-      display: flex;
-      animation: articleFadeIn 0.2s ease both;
-    }
-    #prayer-reader-backdrop[data-pr-theme="sepia"] {
-      background: #EFE4CE;
-      color: #2A2016;
-    }
-    #prayer-reader-backdrop[data-pr-theme="light"] {
-      background: #FAF7F1;
-      color: #1C1917;
-    }
-    #prayer-reader-backdrop .pr-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 12px 16px;
-      border-bottom: 0.5px solid rgba(155, 130, 100, 0.24);
-      flex-shrink: 0;
-      flex-wrap: wrap;
-    }
-    #prayer-reader-backdrop .pr-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 6px 11px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 600;
-      background: rgba(155, 130, 100, 0.16);
-      color: inherit;
-      border: 0.5px solid rgba(155, 130, 100, 0.26);
-      cursor: pointer;
-    }
-    #prayer-reader-backdrop .pr-btn.active {
-      background: #9E2A2B;
-      color: #FFFFFF;
-      border-color: #9E2A2B;
-    }
-    #prayer-reader-text {
-      font-family: var(--font-serif);
-      font-weight: 400;
-      line-height: 1.85;
-      white-space: pre-line;
-      max-width: 62ch;
-      margin: 0 auto;
-    }
-    /* Deep utilities for new controls */
-    .pr-controls {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .justify-between { justify-content: space-between; }
-    .opacity-70 { opacity: 0.7; }
-    .py-8 { padding-top: 2rem; padding-bottom: 2rem; }
-    .pb-16 { padding-bottom: 4rem; }
-    @media (min-width: 640px) {
-      .sm\:px-10 { padding-left: 2.5rem; padding-right: 2.5rem; }
-    }
-
-    /* =====================================================================
-       GÓI C (v6.8.0): Featured Daily Card, Map Leader Lines, Cmd+K, Swipes
-       ===================================================================== */
-    /* Fix slight bleed-through on scrolled mobile Jump Bar */
-    .jump-bar {
-      top: -20px;
-      padding-top: 4px;
-      background-color: var(--ios-bg) !important;
-      backdrop-filter: none !important;
-      -webkit-backdrop-filter: none !important;
-    }
-
-    /* Sidebar thumbnail wrapper + subtle jade read indicator dot */
-    .sidebar-thumb-wrap {
-      position: relative;
-      flex-shrink: 0;
-      display: inline-flex;
-    }
-    .sidebar-read-dot {
-      position: absolute;
-      right: -2px;
-      bottom: -2px;
-      width: 11px;
-      height: 11px;
-      border-radius: 999px;
-      background: var(--ios-jade);
-      border: 2px solid var(--ios-card);
-      box-sizing: border-box;
-      pointer-events: none;
-    }
-    .featured-daily-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: var(--ios-tint-soft);
-      color: var(--ios-tint);
-    }
-
-    /* Desktop Cmd+K hint badge inside search bar */
-    .cmdk-shortcut-btn {
-      display: none;
-      align-items: center;
-      gap: 2px;
-      font-size: 10.5px;
-      font-weight: 600;
-      padding: 2px 6px;
-      border-radius: 6px;
-      border: 0.5px solid var(--ios-separator);
-      background: var(--ios-card-elevated);
-      color: var(--ios-secondary);
-      cursor: pointer;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-    .cmdk-shortcut-btn:hover {
-      color: var(--ios-tint);
-      border-color: var(--ios-tint);
-    }
-    @media (min-width: 900px) {
-      .cmdk-shortcut-btn { display: inline-flex; }
-    }
-
-    /* Command Palette Modal (Cmd/Ctrl + K or /) */
-    #cmdk-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 90;
-      display: none;
-      align-items: flex-start;
-      justify-content: center;
-      padding: calc(10vh + env(safe-area-inset-top, 0px)) 16px 20px 16px;
-      background: rgba(18, 14, 12, 0.54);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-    }
-    #cmdk-backdrop.open {
-      display: flex;
-      animation: articleFadeIn 0.16s ease both;
-    }
-    .cmdk-panel {
-      width: 100%;
-      max-width: 580px;
-      max-height: 74dvh;
-      display: flex;
-      flex-direction: column;
-      background: var(--ios-card-elevated);
-      border: 0.5px solid var(--ios-separator);
-      border-radius: 18px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
-      overflow: hidden;
-    }
-    .cmdk-input-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 13px 16px;
-      border-bottom: 0.5px solid var(--ios-separator);
-    }
-    #cmdk-input {
-      flex: 1;
-      border: none;
-      outline: none;
-      background: transparent;
-      color: var(--ios-label);
-      font-size: 15.5px;
-      font-family: var(--font-sans);
-    }
-    #cmdk-input::placeholder {
-      color: var(--ios-secondary);
-    }
-    #cmdk-results {
-      flex: 1;
-      overflow-y: auto;
-      padding: 6px;
-    }
-    .cmdk-group-lbl {
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--ios-secondary);
-      padding: 8px 10px 4px 10px;
-    }
-    .cmdk-item {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 9px 10px;
-      border-radius: 10px;
-      border: none;
-      background: transparent;
-      color: var(--ios-label);
-      text-align: left;
-      cursor: pointer;
-      transition: background-color 0.12s ease;
-    }
-    .cmdk-item:hover,
-    .cmdk-item.active {
-      background: var(--ios-tint-soft);
-    }
-    .cmdk-item-badge {
-      font-size: 10px;
-      font-weight: 600;
-      padding: 2px 6px;
-      border-radius: 999px;
-      background: var(--ios-fill);
-      color: var(--ios-secondary);
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-    .cmdk-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 8px 14px;
-      border-top: 0.5px solid var(--ios-separator);
-      font-size: 11px;
-      color: var(--ios-secondary);
-      background: var(--ios-fill-secondary);
-    }
-    .cmdk-foot kbd {
-      display: inline-block;
-      padding: 1px 5px;
-      border-radius: 4px;
-      background: var(--ios-card);
-      border: 0.5px solid var(--ios-separator);
-      color: var(--ios-label);
-      font-size: 10px;
-      margin-right: 3px;
-    }
-
-    /* Calendar Upcoming Strip */
-    .lunar-upcoming-strip {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 6px;
-    }
-    .lunar-upcoming-mini {
-      display: flex;
-      flex-direction: column;
-      gap: 2px;
-      padding: 8px 9px;
-      border-radius: 10px;
-      background: var(--ios-fill-secondary);
-      border: 0.5px solid var(--ios-separator);
-      text-align: left;
-      cursor: pointer;
-      transition: background-color 0.14s ease;
-    }
-<<<<<<< HEAD
-    .fc-card {
-      display: grid;
-      width: 100%;
-      min-height: 220px;
-      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-      transform-style: preserve-3d;
-=======
-    .lunar-upcoming-mini:hover {
-      background: var(--ios-fill);
->>>>>>> main
-    }
-
-    /* Sharecard 4-theme grid + active ring */
-    .sc-themes-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-    }
-<<<<<<< HEAD
-    .fc-face {
-      grid-area: 1 / 1;
-      width: 100%;
-      min-height: 220px;
-      overflow-wrap: break-word;
-      backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
-      border-radius: 16px;
-      padding: 22px 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      background: var(--ios-surface);
-      border: 1px solid var(--ios-separator);
-      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
-    }
-    .fc-front {
-      transform: rotateY(0deg);
-    }
-    .fc-back {
-      transform: rotateY(180deg);
-      background: var(--ios-surface);
-      border-color: var(--ios-tint);
-    }
-
-    /* P0: Mobile Safe-Area Insets (viewport-fit=cover) */
-    #sidebar-header {
-      padding-top: calc(12px + env(safe-area-inset-top, 0px));
-      padding-left: calc(16px + env(safe-area-inset-left, 0px));
-      padding-right: calc(16px + env(safe-area-inset-right, 0px));
-    }
-    .detail-pane > header.ios-nav {
-      height: auto;
-      min-height: calc(54px + env(safe-area-inset-top, 0px));
-      padding-top: env(safe-area-inset-top, 0px);
-      padding-left: calc(16px + env(safe-area-inset-left, 0px));
-      padding-right: calc(16px + env(safe-area-inset-right, 0px));
-    }
-    .ios-tab-bar {
-      padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px));
-      padding-left: calc(6px + env(safe-area-inset-left, 0px));
-      padding-right: calc(6px + env(safe-area-inset-right, 0px));
-    }
-    .tts-mini-bar {
-      bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-    }
-    #zen-exit-pill {
-      bottom: calc(22px + env(safe-area-inset-bottom, 0px));
-      right: calc(22px + env(safe-area-inset-right, 0px));
-    }
-    .sw-update-banner {
-      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
-    }
-    .ios-toast {
-      bottom: calc(84px + env(safe-area-inset-bottom, 0px));
-    }
-    .ios-action-sheet-wrap {
-      padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-    }
-    @media (max-width: 639px) {
-      .ios-sheet {
-        padding-bottom: env(safe-area-inset-bottom, 0px);
-        max-height: calc(88dvh - env(safe-area-inset-top, 0px));
-      }
-    }
-
-    /* P0: Accessibility — Keyboard Focus & Reduced Motion */
-    button:focus-visible,
-    a:focus-visible,
-    input:focus-visible,
-    select:focus-visible,
-    summary:focus-visible,
-    [role="button"]:focus-visible,
-    [tabindex]:focus-visible {
-      outline: 2px solid var(--ios-tint);
-      outline-offset: 2px;
-    }
-    .ios-search:focus-within {
-      box-shadow: 0 0 0 2px var(--ios-tint-soft);
-    }
-    .ios-search input:focus-visible {
-      outline: none;
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-      }
-    }
-
-
-    /* P1 (v6.5.0): Search Highlight, Quick Filter Chips, Map Zoom & Quick Reader Popover */
-    mark.search-hl {
-      background: var(--ios-amber-soft);
-      color: var(--ios-tint);
-      font-weight: 600;
-      border-radius: 3px;
-      padding: 0 2px;
-    }
-    .quick-filter-chip {
-      flex-shrink: 0;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 11.5px;
-      font-weight: 500;
-      color: var(--ios-secondary);
-      background: var(--ios-fill);
-      border: 0.5px solid transparent;
-      cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-    .quick-filter-chip.active {
-      background: var(--ios-jade);
-      color: #FFFFFF;
-      font-weight: 600;
-    }
-    .vn-map-box.expanded {
-      height: 440px;
-    }
-    #btn-toggle-map-zoom {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      z-index: 8;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      font-size: 11.5px;
-      font-weight: 600;
-      background: var(--ios-card-elevated);
-      color: var(--ios-label);
-      border: 0.5px solid var(--ios-separator);
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
-      cursor: pointer;
-    }
-    #quick-reader-popover {
-      position: fixed;
-      top: calc(58px + env(safe-area-inset-top, 0px));
-      right: calc(12px + env(safe-area-inset-right, 0px));
-      z-index: 55;
-      width: 276px;
-      max-width: calc(100vw - 24px);
-      background: var(--ios-card-elevated);
-      border: 0.5px solid var(--ios-separator);
-      border-radius: 16px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.22);
-      padding: 14px;
-      display: none;
-    }
-    #quick-reader-popover.open {
-      display: block;
-    }
-    .detail-header-btn {
-      min-width: 36px;
-      min-height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 999px;
-      transition: background-color 0.14s ease;
-    }
-    .detail-header-btn:hover {
-      background: var(--ios-fill-secondary);
-    }
-    .quiz-link-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 12px;
-      border-radius: 10px;
-      font-size: 12.5px;
-      font-weight: 600;
-      background: var(--ios-jade-soft);
-      color: var(--ios-jade);
-      border: none;
-      cursor: pointer;
-      transition: opacity 0.15s ease;
-    }
-    .quiz-link-btn:hover {
-      opacity: 0.88;
-    }
-    .related-reason-pill {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 600;
-      padding: 1px 6px;
-      border-radius: 999px;
-      background: var(--ios-fill);
-      color: var(--ios-secondary);
-      margin-bottom: 4px;
-    }
-
-    /* P2 (v6.6.0): Lunar Month Grid & Multidimensional Tags */
-    .lunar-cal-grid {
-      display: grid;
-      grid-template-columns: repeat(7, minmax(0, 1fr));
-      gap: 3px;
-    }
-    .lunar-cal-dow {
-      text-align: center;
-      font-size: 10.5px;
-      font-weight: 600;
-      color: var(--ios-secondary);
-      padding: 2px 0 4px 0;
-    }
-    .lunar-cal-cell {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 44px;
-      padding: 3px 1px;
-      border-radius: 10px;
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--ios-label);
-      cursor: pointer;
-      transition: background-color 0.14s ease, border-color 0.14s ease;
-    }
-    .lunar-cal-cell:hover {
-      background: var(--ios-fill-secondary);
-    }
-    .lunar-cal-cell.is-muted {
-      opacity: 0.36;
-    }
-    .lunar-cal-cell.is-today {
-      border-color: var(--ios-tint);
-      background: var(--ios-tint-soft);
-    }
-    .lunar-cal-cell.is-selected {
-      background: var(--ios-tint);
-      color: #FFFFFF;
-    }
-    .lunar-cal-cell.is-selected .lc-lunar,
-    .lunar-cal-cell.is-selected .lc-lunar-special {
-      color: rgba(255, 255, 255, 0.92) !important;
-    }
-    .lc-solar {
-      font-size: 13px;
-      font-weight: 600;
-      line-height: 1.1;
-      font-variant-numeric: tabular-nums;
-    }
-    .lc-lunar {
-      font-size: 9.5px;
-      line-height: 1.15;
-      color: var(--ios-secondary);
-      font-variant-numeric: tabular-nums;
-    }
-    .lc-lunar-special {
-      color: var(--ios-tint);
-      font-weight: 700;
-    }
-    .lc-dots {
-      display: flex;
-      align-items: center;
-      gap: 2px;
-      min-height: 5px;
-      margin-top: 1px;
-    }
-    .lc-dot {
-      width: 4px;
-      height: 4px;
-      border-radius: 999px;
-    }
-    .custom-tag-pill {
-      display: inline-flex;
-      align-items: center;
-      font-size: 11px;
-      font-weight: 600;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: var(--ios-fill);
-      color: var(--ios-secondary);
-      cursor: pointer;
-      border: none;
-      transition: background-color 0.14s ease, color 0.14s ease;
-    }
-    .custom-tag-pill:hover {
-      background: var(--ios-tint-soft);
-      color: var(--ios-tint);
-    }
-    .custom-tag-pill.tag-unesco {
-      background: var(--ios-amber-soft);
-      color: var(--ios-amber);
-    }
-    /* Deep Audit: Missing purged Tailwind utilities & layout polish */
-    .inline-flex { display: inline-flex; }
-    .inline-block { display: inline-block; }
-    .gap-4 { gap: 1rem; }
-    .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .whitespace-nowrap { white-space: nowrap; }
-    .whitespace-pre-line { white-space: pre-line; }
-    .tracking-widest { letter-spacing: 0.1em; }
-    .w-1\.5 { width: 0.375rem; }
-    .max-w-\[148px\] { max-width: 148px; }
-    .space-y-3\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.875rem; }
-    .text-\[17px\] { font-size: 17px; }
-    .text-\[17\.5px\] { font-size: 17.5px; }
-    .text-\[26px\] { font-size: 26px; }
-    .hover\:opacity-90:hover { opacity: 0.9; }
-    @media (min-width: 640px) {
-      .sm\:flex { display: flex; }
-      .sm\:inline-flex { display: inline-flex; }
-      .sm\:gap-2\.5 { gap: 0.625rem; }
-    }
-    .lc-dot {
-      display: inline-block;
-      flex-shrink: 0;
-    }
-    .lunar-legend {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-      margin-top: 8px;
-      font-size: 11px;
-      color: var(--ios-secondary);
-    }
-    .lunar-legend-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      white-space: nowrap;
-    }
-    #sidebar-header .top-pill-btn {
-      white-space: nowrap;
-      flex-shrink: 0;
-      padding: 4px 8px;
-    }
-    #btn-mobile-back {
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-    .lunar-rev-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 6px;
-    }
-    .lunar-rev-field label {
-      display: block;
-      font-size: 10px;
-      font-weight: 600;
-      color: var(--ios-secondary);
-      margin-bottom: 2px;
-    }
-
-    /* =====================================================================
-       GÓI A + B (v6.7.0): Visual Craft, Reading Ergonomics & Deep Features
-       ===================================================================== */
-    :root {
-      --font-body-lh: 1.72;
-      --reading-max-w: 66ch;
-    }
-    html[data-read-width="sm"] { --reading-max-w: 58ch; }
-    html[data-read-width="md"] { --reading-max-w: 66ch; }
-    html[data-read-width="lg"] { --reading-max-w: 74ch; }
-
-    html[data-lh="sm"] { --font-body-lh: 1.56; }
-    html[data-lh="md"] { --font-body-lh: 1.72; }
-    html[data-lh="lg"] { --font-body-lh: 1.88; }
-=======
-    @media (min-width: 480px) {
-      .sc-themes-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-      }
-    }
-    .sc-theme-btn.active {
-      outline: 2px solid var(--ios-tint);
-      outline-offset: 2px;
-    }
-
-    /* Map leader lines */
-    .map-leader-line {
-      stroke: var(--ios-secondary);
-      stroke-width: 0.8;
-      opacity: 0.55;
-      pointer-events: none;
-    }
-    .map-pin-label {
-      paint-order: stroke;
-      stroke: var(--ios-card);
-      stroke-width: 2.6px;
-      stroke-linejoin: round;
-    }
-    .h-36 { height: 9rem; }
-  </style>
-  <script src="./data/nepviet-data.js"></script>
-  <script src="./vn-map.js"></script>
-</head>
-<body data-citations="false">
-  <div class="app-shell">
-    <!-- LEFT / MASTER PANE (iOS Navigation + Tabs) -->
-    <aside class="sidebar-pane">
-      <!-- Top Navigation Bar -->
-      <header id="sidebar-header" class="ios-nav sidebar-header-transition px-4 pt-3 pb-2.5 shrink-0">
-        <div class="flex items-center justify-between mb-1.5">
-          <div class="flex items-center gap-1.5 min-w-0">
-            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-white text-sm font-semibold shrink-0" style="background: var(--ios-tint);">
-              <i data-lucide="scroll-text" class="w-4 h-4"></i>
-            </span>
-            <span class="text-xs font-medium whitespace-nowrap truncate" style="color: var(--ios-secondary);">Nếp Việt</span>
-          </div>
-          <div class="flex items-center gap-1 shrink-0">
-            <button id="btn-open-timeline" type="button" class="top-pill-btn inline-flex items-center gap-1 rounded-full text-xs font-medium transition" style="background: var(--ios-tint-soft); color: var(--ios-tint);" title="Dòng thời gian Lịch sử Văn hóa">
-              <i data-lucide="history" class="w-3.5 h-3.5 shrink-0"></i>
-              <span>Lịch sử</span>
-            </button>
-            <button id="btn-open-quiz" type="button" class="top-pill-btn inline-flex items-center gap-1 rounded-full text-xs font-medium transition" style="background: var(--ios-jade-soft); color: var(--ios-jade);" title="Trắc nghiệm nhanh kiến thức phong tục">
-              <i data-lucide="graduation-cap" class="w-3.5 h-3.5 shrink-0"></i>
-              <span>Ôn tập</span>
-            </button>
-            <button id="btn-open-settings" type="button" class="top-pill-btn inline-flex items-center gap-1 rounded-full text-xs font-medium transition" style="background: var(--ios-fill); color: var(--ios-label);" title="Cài đặt hiển thị & trích dẫn">
-              <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5 shrink-0" style="color: var(--ios-tint);"></i>
-              <span>Tùy chỉnh</span>
-            </button>
-          </div>
-        </div>
-        <div class="flex items-baseline justify-between">
-          <h1 id="sidebar-title" class="text-[28px] font-bold tracking-tight leading-tight">Khám phá</h1>
-          <span id="sidebar-count" class="text-xs font-medium" style="color: var(--ios-secondary);">60 phong tục</span>
-        </div>
-
-        <!-- iOS Search Field -->
-        <div id="search-wrap" class="ios-search flex items-center gap-2 px-3 py-2 mt-2.5">
-          <i data-lucide="search" class="w-4 h-4 shrink-0" style="color: var(--ios-secondary);"></i>
-          <input id="search-input" type="text" placeholder="Tìm phong tục, nghi lễ, vùng miền..." autocomplete="off" />
-          <button id="search-clear" type="button" class="hidden p-0.5 rounded-full" style="color: var(--ios-secondary);" aria-label="Xóa tìm kiếm">
-            <i data-lucide="x-circle" class="w-4 h-4"></i>
-          </button>
-          <button id="btn-open-cmdk" type="button" class="cmdk-shortcut-btn" aria-label="Mở tìm nhanh toàn cục (Ctrl+K hoặc /)" title="Tìm nhanh toàn cục (Ctrl+K hoặc /)">⌘K</button>
-        </div>
->>>>>>> main
 
     /* True Newsreader 400 Regular for Book/Serif Reading Mode */
     html[data-font-family="serif"] .article-prose {
@@ -6968,12 +5843,8 @@
           item.myth ? (typeof item.myth === 'string' ? item.myth : (item.myth.claim + ' ' + item.myth.reality)) : '',
           ...secTexts,
           prayer ? (prayer.title + ' ' + prayer.text) : '',
-<<<<<<< HEAD
           extra && extra.folkQuote ? extra.folkQuote.verse + ' ' + extra.folkQuote.note : '',
           ...((typeof FOLK_PROVERBS !== 'undefined' ? FOLK_PROVERBS : []).filter(p => p.customId === item.id).map(p => p.verse + ' ' + p.meaning))
-=======
-          extra && extra.folkQuote ? extra.folkQuote.verse + ' ' + extra.folkQuote.note : ''
->>>>>>> main
         ].filter(Boolean);
         const bodyText = bodyPassages.concat(refTexts).join(' ');
         const entry = {
@@ -7328,7 +6199,6 @@
               `).join('')}
             </div>
           ` : ''}
-<<<<<<< HEAD
 
           <div class="pt-2 space-y-2" style="border-top: 0.5px solid var(--ios-separator);">
             <div class="ios-segmented w-full" id="lunar-conv-seg">
@@ -7461,140 +6331,6 @@
             <span class="lunar-legend-item"><span class="lc-dot" style="background: var(--ios-tint);"></span><span>Tiết lễ</span></span>
             <span class="lunar-legend-item"><span class="lc-dot" style="background: var(--ios-jade);"></span><span>Ngày giỗ gia đình</span></span>
           </div>
-=======
-
-          <div class="pt-2 space-y-2" style="border-top: 0.5px solid var(--ios-separator);">
-            <div class="ios-segmented w-full" id="lunar-conv-seg">
-              <button type="button" class="ios-seg-btn ${state.lunarConvDir === 's2l' ? 'active' : ''}" data-lunar-dir="s2l">Dương → Âm</button>
-              <button type="button" class="ios-seg-btn ${state.lunarConvDir === 'l2s' ? 'active' : ''}" data-lunar-dir="l2s">Âm → Dương</button>
-            </div>
-            ${state.lunarConvDir === 's2l' ? `
-              <div class="flex items-center justify-between gap-2">
-                <label for="lunar-lookup-input" class="text-[11.5px] font-medium" style="color: var(--ios-secondary);">Chọn ngày Dương:</label>
-                <input id="lunar-lookup-input" type="date" value="${lookupIso}" class="text-xs px-2 py-1 rounded-lg border-0" style="background: var(--ios-fill); color: var(--ios-label);" />
-              </div>
-              <div id="lunar-lookup-result" class="text-xs font-medium" style="color: var(--ios-jade);">
-                → ${ld}/${lm}/${ly} DL = Ngày ${looked.day}/${looked.month}${looked.leap ? ' nhuận' : ''} ÂL (Năm ${VNLunar.getCanChiYear(looked.year)})
-              </div>
-            ` : `
-              <div class="lunar-rev-grid">
-                <div class="lunar-rev-field">
-                  <label for="lunar-rev-day">Ngày (ÂL)</label>
-                  <input id="lunar-rev-day" type="number" min="1" max="30" value="${state.lunarRevDay}" class="w-full text-xs px-2 py-1.5 rounded-lg border-0" style="background: var(--ios-fill); color: var(--ios-label);" />
-                </div>
-                <div class="lunar-rev-field">
-                  <label for="lunar-rev-month">Tháng (ÂL)</label>
-                  <input id="lunar-rev-month" type="number" min="1" max="12" value="${state.lunarRevMonth}" class="w-full text-xs px-2 py-1.5 rounded-lg border-0" style="background: var(--ios-fill); color: var(--ios-label);" />
-                </div>
-                <div class="lunar-rev-field">
-                  <label for="lunar-rev-year">Năm (ÂL)</label>
-                  <input id="lunar-rev-year" type="number" min="1900" max="2100" value="${state.lunarRevYear}" class="w-full text-xs px-2 py-1.5 rounded-lg border-0" style="background: var(--ios-fill); color: var(--ios-label);" />
-                </div>
-              </div>
-              <label class="flex items-center gap-1.5 text-[11.5px] cursor-pointer" style="color: var(--ios-secondary);">
-                <input id="lunar-rev-leap" type="checkbox" ${state.lunarRevLeap ? 'checked' : ''} />
-                <span>Tháng nhuận</span>
-              </label>
-              <div id="lunar-rev-result" class="text-xs font-medium" style="color: var(--ios-jade);">
-                ${(() => {
-                  const s = VNLunar.convertLunar2Solar(Number(state.lunarRevDay), Number(state.lunarRevMonth), Number(state.lunarRevYear), state.lunarRevLeap ? 1 : 0, 7);
-                  if (!s || !s.day) return 'Không có tháng nhuận này trong năm ' + state.lunarRevYear;
-                  return '→ ' + state.lunarRevDay + '/' + state.lunarRevMonth + (state.lunarRevLeap ? ' nhuận' : '') + '/' + state.lunarRevYear + ' ÂL = Ngày ' + s.day + '/' + s.month + '/' + s.year + ' DL (' + VNLunar.getCanChiDay(s.jd) + ')';
-                })()}
-              </div>
-            `}
-          </div>
-        </div>
-      `;
-    }
-
-    function buildLunarMonthGridHtml() {
-      const now = new Date();
-      const todayIso = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
-      const year = state.calYear || now.getFullYear();
-      const month = state.calMonth || (now.getMonth() + 1);
-      const selectedIso = state.calSelectedIso || todayIso;
-
-      const firstOfMonth = new Date(year, month - 1, 1);
-      const daysInMonth = new Date(year, month, 0).getDate();
-      // Monday = 0 .. Sunday = 6
-      const startDow = (firstOfMonth.getDay() + 6) % 7;
-      const totalCells = Math.ceil((startDow + daysInMonth) / 7) * 7;
-
-      const cells = [];
-      let selectedInfo = null;
-      for (let i = 0; i < totalCells; i++) {
-        const dt = new Date(year, month - 1, 1 - startDow + i);
-        const d = dt.getDate(), m = dt.getMonth() + 1, y = dt.getFullYear();
-        const iso = y + '-' + String(m).padStart(2, '0') + '-' + String(d).padStart(2, '0');
-        const inCurrent = m === month && y === year;
-        const lun = VNLunar.convertSolar2Lunar(d, m, y, 7);
-        const fests = VNLunar.getFestivalsForLunarDate(lun.day, lun.month, lun.leap);
-        const famMatches = (state.familyEvents || []).filter(ev => !lun.leap && Number(ev.lDay) === lun.day && Number(ev.lMonth) === lun.month);
-        const isToday = iso === todayIso;
-        const isSel = iso === selectedIso;
-        if (isSel) selectedInfo = { d, m, y, lun, fests, famMatches };
-
-        const lunarLbl = lun.day === 1 ? (lun.day + '/' + lun.month + (lun.leap ? 'n' : '')) : String(lun.day);
-        const isSpecial = lun.day === 1 || lun.day === 15;
-        cells.push(`
-          <button type="button" data-cal-iso="${iso}" class="lunar-cal-cell ${inCurrent ? '' : 'is-muted'} ${isToday ? 'is-today' : ''} ${isSel ? 'is-selected' : ''}" aria-label="Ngày ${d}/${m}/${y} Dương, ${lun.day}/${lun.month} Âm">
-            <span class="lc-solar">${d}</span>
-            <span class="lc-lunar ${isSpecial ? 'lc-lunar-special' : ''}">${lunarLbl}</span>
-            <span class="lc-dots">
-              ${fests.length ? '<span class="lc-dot" style="background:' + (isSel ? '#FFFFFF' : 'var(--ios-tint)') + ';"></span>' : ''}
-              ${famMatches.length ? '<span class="lc-dot" style="background:' + (isSel ? '#FDE68A' : 'var(--ios-jade)') + ';"></span>' : ''}
-            </span>
-          </button>
-        `);
-      }
-
-      const dows = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
-      const detailHtml = selectedInfo ? `
-        <div class="pt-2.5 mt-2 space-y-1.5" style="border-top: 0.5px solid var(--ios-separator);">
-          <div class="flex items-center justify-between gap-2 text-xs">
-            <strong style="color: var(--ios-label);">${selectedInfo.d}/${selectedInfo.m}/${selectedInfo.y} DL</strong>
-            <span style="color: var(--ios-tint); font-weight: 600;">${selectedInfo.lun.day}/${selectedInfo.lun.month}${selectedInfo.lun.leap ? ' nhuận' : ''} ÂL · ${VNLunar.getCanChiDay(selectedInfo.lun.jd)}</span>
-          </div>
-          ${selectedInfo.fests.map(f => `
-            <button type="button" data-open-custom="${f.customId}" class="w-full text-left px-2.5 py-1.5 rounded-lg text-[11.5px] font-semibold flex items-center justify-between" style="background: var(--ios-tint-soft); color: var(--ios-tint);">
-              <span class="truncate">• ${escapeHtml(f.name)}</span>
-              <span>Xem →</span>
-            </button>
-          `).join('')}
-          ${selectedInfo.famMatches.map(ev => `
-            <button type="button" data-open-custom="${escapeHtml(ev.customId || 'tho-cung-to-tien')}" class="w-full text-left px-2.5 py-1.5 rounded-lg text-[11.5px] font-semibold flex items-center justify-between" style="background: var(--ios-jade-soft); color: var(--ios-jade);">
-              <span class="truncate">★ Giỗ: ${escapeHtml(ev.title)}</span>
-              <span>Văn khấn →</span>
-            </button>
-          `).join('')}
-          ${(!selectedInfo.fests.length && !selectedInfo.famMatches.length) ? '<div class="text-[11px]" style="color: var(--ios-secondary);">Không có tiết lễ lớn hoặc ngày giỗ gia đình trùng ngày này.</div>' : ''}
-        </div>
-      ` : '';
-
-      return `
-        <div class="ios-group p-3.5" style="border: 0.5px solid var(--ios-separator);">
-          <div class="flex items-center justify-between gap-2 mb-2.5">
-            <button type="button" id="btn-cal-prev" class="w-8 h-8 rounded-full flex items-center justify-center" style="background: var(--ios-fill); color: var(--ios-label);" aria-label="Tháng trước">
-              <i data-lucide="chevron-left" class="w-4 h-4"></i>
-            </button>
-            <div class="text-center">
-              <div class="editorial-serif text-[16px] font-bold">Tháng ${month} / ${year}</div>
-              <button type="button" id="btn-cal-today" class="text-[11px] font-semibold" style="color: var(--ios-tint);">Về hôm nay</button>
-            </div>
-            <button type="button" id="btn-cal-next" class="w-8 h-8 rounded-full flex items-center justify-center" style="background: var(--ios-fill); color: var(--ios-label);" aria-label="Tháng sau">
-              <i data-lucide="chevron-right" class="w-4 h-4"></i>
-            </button>
-          </div>
-          <div class="lunar-cal-grid">
-            ${dows.map(d => '<div class="lunar-cal-dow">' + d + '</div>').join('')}
-            ${cells.join('')}
-          </div>
-          <div class="lunar-legend">
-            <span class="lunar-legend-item"><span class="lc-dot" style="background: var(--ios-tint);"></span><span>Tiết lễ</span></span>
-            <span class="lunar-legend-item"><span class="lc-dot" style="background: var(--ios-jade);"></span><span>Ngày giỗ gia đình</span></span>
-          </div>
->>>>>>> main
           ${detailHtml}
         </div>
       `;
@@ -7977,7 +6713,6 @@
             }).join('')}
           </div>
 
-<<<<<<< HEAD
           <div class="ios-group p-2">
             <div class="vn-map-frame">
               <div class="vn-map-controls" aria-label="Điều khiển bản đồ">
@@ -7999,19 +6734,10 @@
                 <div id="vn-map-scale-line" class="vn-map-scale-line" style="width: 48px;"></div>
               </div>
               <span id="vn-map-zoom-pill" class="vn-map-zoom-pill">1.0×</span>
-=======
-                    <div class="ios-group p-2.5">
-            <div class="relative">
-              <button type="button" id="btn-toggle-map-zoom" aria-label="${state.mapExpanded ? 'Thu gọn bản đồ' : 'Phóng to bản đồ'}">
-                <i data-lucide="${state.mapExpanded ? 'zoom-out' : 'zoom-in'}" class="w-3.5 h-3.5"></i>
-                <span>${state.mapExpanded ? 'Thu gọn' : 'Phóng to'}</span>
-              </button>
->>>>>>> main
               <div id="vn-vector-map" class="vn-map-box ${state.mapExpanded ? 'expanded' : ''}">
                 <div class="absolute inset-0 flex items-center justify-center text-xs" style="color: var(--ios-secondary);">Đang tải bản đồ Việt Nam...</div>
               </div>
             </div>
-<<<<<<< HEAD
             <div class="vn-map-legend">
               <div class="vn-map-legend-items">
                 <span><span class="vn-map-legend-dot" style="background: #B45309; box-shadow: 0 0 0 1.5px rgba(212,175,55,0.45);"></span>UNESCO</span>
@@ -8019,11 +6745,6 @@
                 <span><span class="vn-map-legend-dot" style="background: var(--ios-tint);"></span>Đang chọn</span>
               </div>
               <span class="text-[10.5px] opacity-80">Cuộn / chụm 2 ngón để thu phóng</span>
-=======
-            <div class="flex items-center justify-between gap-2 px-1.5 pt-2 text-[11.5px]" style="color: var(--ios-secondary);">
-              <span class="truncate">Chạm vào điểm để lọc phong tục</span>
-              <span class="font-medium whitespace-nowrap shrink-0" style="color: var(--ios-jade);">Vector nội bộ</span>
->>>>>>> main
             </div>
           </div>
 
@@ -8301,87 +7022,6 @@
       return candidates.slice(0, limit);
     }
 
-<<<<<<< HEAD
-=======
-    // =========================================================================
-    // 8. RENDER DETAIL READING PANE
-    // =========================================================================
-    let _readDwellTimer = null;
-    function estimateReadingMinutes(custom) {
-      const parts = [
-        custom.summary || '',
-        ...(custom.sections || []).flatMap(s => [s.heading, ...(s.paragraphs || []).map(p => p.text)]),
-        ...(custom.ritualSteps || []),
-        custom.regional ? (custom.regional.bac + ' ' + custom.regional.trung + ' ' + custom.regional.nam) : ''
-      ];
-      const words = parts.join(' ').trim().split(/\s+/).filter(Boolean).length;
-      return Math.max(2, Math.round(words / 220));
-    }
-
-    let _customHubMapsCache = null;
-    function getCustomHubMaps() {
-      if (_customHubMapsCache) return _customHubMapsCache;
-      const hubsByCustom = {};
-      const regionsByCustom = {};
-      for (const h of CULTURAL_HUBS) {
-        for (const cid of (h.customIds || [])) {
-          if (!hubsByCustom[cid]) hubsByCustom[cid] = new Set();
-          if (!regionsByCustom[cid]) regionsByCustom[cid] = new Set();
-          hubsByCustom[cid].add(h.id);
-          regionsByCustom[cid].add(h.region);
-        }
-      }
-      _customHubMapsCache = { hubsByCustom, regionsByCustom };
-      return _customHubMapsCache;
-    }
-
-    function getRelatedCustoms(custom, limit = 3) {
-      const { hubsByCustom, regionsByCustom } = getCustomHubMaps();
-      const myHubs = hubsByCustom[custom.id] || new Set();
-      const myRegions = regionsByCustom[custom.id] || new Set();
-      const myEra = (typeof CUSTOM_ERA_MAP !== 'undefined' && CUSTOM_ERA_MAP[custom.id]) || '';
-      const mySrcs = new Set((custom.references || []).map(r => r.sourceId));
-      const seedOffset = custom.id.split('').reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
-
-      const candidates = CUSTOMS.filter(c => c.id !== custom.id).map((c, idx) => {
-        let score = 0;
-        let reason = 'Gợi ý khám phá';
-        let bestWeight = 0;
-        const cHubs = hubsByCustom[c.id] || new Set();
-        const cRegions = regionsByCustom[c.id] || new Set();
-        const shareHub = [...myHubs].some(h => cHubs.has(h));
-        const shareRegion = [...myRegions].some(r => cRegions.has(r));
-        if (shareHub) {
-          score += 3;
-          if (3 > bestWeight) { bestWeight = 3; reason = 'Cùng vùng di sản'; }
-        } else if (shareRegion) {
-          score += 1.5;
-          if (1.5 > bestWeight) { bestWeight = 1.5; reason = 'Cùng miền văn hóa'; }
-        }
-        const cEra = (typeof CUSTOM_ERA_MAP !== 'undefined' && CUSTOM_ERA_MAP[c.id]) || '';
-        if (myEra && cEra === myEra) {
-          score += 2.5;
-          if (2.5 > bestWeight) { bestWeight = 2.5; reason = 'Cùng thời kỳ'; }
-        }
-        if (c.category === custom.category) {
-          score += 2;
-          if (2 > bestWeight) { bestWeight = 2; reason = 'Cùng chuyên mục'; }
-        }
-        let sharedSrc = 0;
-        for (const r of (c.references || [])) {
-          if (mySrcs.has(r.sourceId)) sharedSrc += 1;
-        }
-        if (sharedSrc > 0) score += Math.min(2, sharedSrc);
-        if (!state.readIds.includes(c.id)) score += 1.5;
-        // Small deterministic tie-breaker per article so suggestions vary naturally
-        score += ((idx + seedOffset) % 13) * 0.01;
-        return { item: c, score, reason };
-      });
-      candidates.sort((a, b) => b.score - a.score);
-      return candidates.slice(0, limit);
-    }
-
->>>>>>> main
     function renderDetail() {
       const custom = CUSTOMS.find(c => c.id === state.selectedCustomId) || CUSTOMS[0];
       if (!custom) return;
@@ -8854,11 +7494,7 @@
         { id: 'sec-regional', label: 'Ba miền' },
         ...(historySteps.length ? [{ id: 'sec-history', label: 'Lịch sử' }] : []),
         ...(prayerObj ? [{ id: 'sec-prayer', label: 'Văn khấn' }] : []),
-<<<<<<< HEAD
         ...(hasExtraEtiquette || hasCustomEtiquette ? [{ id: 'sec-etiquette', label: 'Kiêng kỵ' }] : []),
-=======
-        ...(extra && extra.etiquette ? [{ id: 'sec-etiquette', label: 'Kiêng kỵ' }] : []),
->>>>>>> main
         ...(pastPresentObj ? [{ id: 'sec-compare', label: 'Xưa & Nay' }] : []),
         { id: 'citations-section', label: 'Nguồn' }
       ];
@@ -9211,7 +7847,6 @@
         openQuizForCustom(launchQuizBtn.dataset.launchCustomQuiz);
         return;
       }
-<<<<<<< HEAD
       const copyProvBtn = e.target.closest('[data-copy-proverb]');
       if (copyProvBtn) {
         const prov = FOLK_PROVERBS.find(p => p.id === copyProvBtn.dataset.copyProverb);
@@ -9236,8 +7871,6 @@
         openProverbsDeckForCustom(openProvDeckBtn.dataset.openProverbDeck);
         return;
       }
-=======
->>>>>>> main
       const openCustomBtn = e.target.closest('[data-open-custom]');
       if (openCustomBtn && openCustomBtn.dataset.openCustom) {
         openCustom(openCustomBtn.dataset.openCustom);
@@ -9530,7 +8163,6 @@
         return;
       }
 
-<<<<<<< HEAD
       // Reset zoom/pan cleanly when user switches region tab
       if (vnMapViewState.region !== state.selectedMapRegion) {
         vnMapViewState.region = state.selectedMapRegion;
@@ -9550,19 +8182,6 @@
       };
       const bounds = MAP_REGION_BOUNDS[state.selectedMapRegion] || MAP_REGION_BOUNDS.all;
       const padX = 20, padY = 16;
-=======
-      const width = el.clientWidth || 340;
-      const height = el.clientHeight || 300;
-      const MAP_REGION_BOUNDS = {
-        all: { minLon: 101.6, maxLon: 115.6, minLat: 8.0, maxLat: 23.6 },
-        bac: { minLon: 101.5, maxLon: 110.4, minLat: 19.2, maxLat: 23.85 },
-        trung: { minLon: 105.4, maxLon: 113.5, minLat: 10.6, maxLat: 19.6 },
-        'tay-nguyen': { minLon: 106.4, maxLon: 109.6, minLat: 11.2, maxLat: 15.6 },
-        nam: { minLon: 103.5, maxLon: 112.5, minLat: 8.2, maxLat: 12.2 }
-      };
-      const bounds = MAP_REGION_BOUNDS[state.selectedMapRegion] || MAP_REGION_BOUNDS.all;
-      const padX = 18, padY = 14;
->>>>>>> main
       const { minLon, maxLon, minLat, maxLat } = bounds;
 
       const mercX = (lon) => (lon * Math.PI) / 180;
@@ -9680,11 +8299,7 @@
 
       const archSvg = (data.archipelagos || []).filter(a => {
         const [lon, lat] = a.coords || [0, 0];
-<<<<<<< HEAD
         return lon >= minLon - 0.5 && lon <= maxLon + 0.5 && lat >= minLat - 0.5 && lat <= maxLat + 0.5;
-=======
-        return lon >= minLon && lon <= maxLon && lat >= minLat && lat <= maxLat;
->>>>>>> main
       }).map(a => {
         const [lx, ly] = project(a.coords);
         const dots = (a.dots || []).map(d => {
@@ -9699,7 +8314,6 @@
         </g>`;
       }).join('');
 
-<<<<<<< HEAD
       // Subtle Côn Đảo island silhouette (offshore South Vietnam)
       const [cdx, cdy] = project([106.605, 8.683]);
       const conDaoSvg = (106.605 >= minLon && 106.605 <= maxLon && 8.683 >= minLat && 8.683 <= maxLat)
@@ -9707,9 +8321,6 @@
         : '';
 
       // 5. Smart 12-slot Collision Solver + Zoom-Reveal Hidden Labels
-=======
-      // Gói C (v6.8.0): Smart 12-slot collision solver + dot obstacles + leader lines
->>>>>>> main
       const dotBoxes = visibleHubs.map(h => {
         const [hx, hy] = project(h.coords);
         const r = h.id === activeHubId ? 8 : 5.5;
@@ -9717,11 +8328,7 @@
       });
       const placedBoxes = [];
       const overlaps = (b, ownerId) => {
-<<<<<<< HEAD
         if (b.x0 < 5 || b.x1 > width - 5 || b.y0 < 12 || b.y1 > height - 6) return true;
-=======
-        if (b.x0 < 5 || b.x1 > width - 5 || b.y0 < 10 || b.y1 > height - 5) return true;
->>>>>>> main
         for (const d of dotBoxes) {
           if (d.id === ownerId) continue;
           if (!(b.x1 + 2 < d.x0 || b.x0 - 2 > d.x1 || b.y1 + 1.5 < d.y0 || b.y0 - 1.5 > d.y1)) return true;
@@ -9736,17 +8343,12 @@
       const labelPlan = {};
       for (const hub of orderedHubs) {
         const [px, py] = project(hub.coords);
-<<<<<<< HEAD
         const estW = Math.max(40, hub.name.length * 5.5);
-=======
-        const estW = Math.max(40, hub.name.length * 5.65);
->>>>>>> main
         const mkBox = (dx, dy, anchor) => {
           const x0 = anchor === 'start' ? px + dx : (anchor === 'end' ? px + dx - estW : px + dx - estW / 2);
           return { x0, y0: py + dy - 9.5, x1: x0 + estW, y1: py + dy + 2.5 };
         };
         const candidates = [
-<<<<<<< HEAD
           { dx: 8.5, dy: 3.5, anchor: 'start', leader: false },
           { dx: -8.5, dy: 3.5, anchor: 'end', leader: false },
           { dx: 0, dy: -9.5, anchor: 'middle', leader: false },
@@ -9757,20 +8359,6 @@
           { dx: -22, dy: 13, anchor: 'end', leader: true },
           { dx: 22, dy: -15, anchor: 'start', leader: true },
           { dx: -22, dy: -15, anchor: 'end', leader: true },
-=======
-          // Close slots (no leader line)
-          { dx: 8.5, dy: 3.5, anchor: 'start', leader: false },
-          { dx: -8.5, dy: 3.5, anchor: 'end', leader: false },
-          { dx: 0, dy: -9.5, anchor: 'middle', leader: false },
-          { dx: 0, dy: 16, anchor: 'middle', leader: false },
-          { dx: 8, dy: -8, anchor: 'start', leader: false },
-          { dx: -8, dy: 14, anchor: 'end', leader: false },
-          // Extended leader-line slots for dense clusters like Hà Nội / Bắc Ninh / Phú Thọ
-          { dx: 22, dy: 14, anchor: 'start', leader: true },
-          { dx: -22, dy: 14, anchor: 'end', leader: true },
-          { dx: 22, dy: -16, anchor: 'start', leader: true },
-          { dx: -22, dy: -16, anchor: 'end', leader: true },
->>>>>>> main
           { dx: 26, dy: 3, anchor: 'start', leader: true },
           { dx: -26, dy: 3, anchor: 'end', leader: true }
         ].map(c => ({ ...c, box: mkBox(c.dx, c.dy, c.anchor) }));
@@ -9782,16 +8370,10 @@
             break;
           }
         }
-<<<<<<< HEAD
         if (!chosen) {
           // Hidden at 1x to keep map clean, automatically revealed when zoomed in >= 1.45x
           chosen = { dx: 8.5, dy: 3.5, anchor: 'start', leader: false, zoomReveal: hub.id !== activeHubId };
           if (hub.id === activeHubId) placedBoxes.push(candidates[0].box);
-=======
-        if (!chosen && hub.id === activeHubId) {
-          chosen = candidates[0];
-          placedBoxes.push(chosen.box);
->>>>>>> main
         }
         labelPlan[hub.id] = chosen;
       }
@@ -9810,7 +8392,6 @@
         const leaderSvg = (plan && plan.leader)
           ? `<line class="map-leader-line" x1="0" y1="0" x2="${plan.dx + (plan.anchor === 'start' ? -2 : 2)}" y2="${plan.dy - 3}" />`
           : '';
-<<<<<<< HEAD
         const labelCls = `map-pin-label${plan && plan.zoomReveal ? ' zoom-reveal' : ''}`;
         const labelSvg = plan
           ? `${leaderSvg}<text class="${labelCls}" x="${plan.dx}" y="${plan.dy}" text-anchor="${plan.anchor}" style="${isActive ? 'font-weight:700;font-size:10.8px;' : ''}">${hub.name}</text>`
@@ -9823,16 +8404,6 @@
             <circle class="map-pin-circle" r="${isActive ? 5.8 : (isUnesco ? 4.4 : 3.9)}" fill="${baseFill}" stroke="#FAF8F4" stroke-width="1.5" />
             ${labelSvg}
           </g>
-=======
-        const labelSvg = plan
-          ? `${leaderSvg}<text class="map-pin-label" x="${plan.dx}" y="${plan.dy}" text-anchor="${plan.anchor}" style="${isActive ? 'font-weight:700;' : ''}">${hub.name}</text>`
-          : '';
-        return `<g transform="translate(${px.toFixed(1)}, ${py.toFixed(1)})" data-select-hub="${hub.id}" style="cursor:pointer;">
-          <title>${hub.name} — ${hub.label} (${hub.customIds.length} phong tục)</title>
-          ${ring}
-          <circle class="map-pin-circle" r="${isActive ? 6.2 : 4.2}" fill="${fill}" stroke="#FFFFFF" stroke-width="1.5" />
-          ${labelSvg}
->>>>>>> main
         </g>`;
       }).join('');
 
@@ -10574,423 +9145,6 @@
       }
     });
 
-<<<<<<< HEAD
-=======
-
-
-
-    // =========================================================================
-    // GÓI C (v6.8.0): Global Command Palette (Cmd/Ctrl+K or /) & Mobile Swipes
-    // =========================================================================
-    const cmdkBackdropEl = document.getElementById('cmdk-backdrop');
-    const cmdkInputEl = document.getElementById('cmdk-input');
-    const cmdkResultsEl = document.getElementById('cmdk-results');
-    const cmdkCountEl = document.getElementById('cmdk-count');
-    let cmdkItems = [];
-    let cmdkActiveIdx = 0;
-
-    function openCmdk() {
-      if (!cmdkBackdropEl || !cmdkInputEl) return;
-      cmdkBackdropEl.classList.add('open');
-      cmdkInputEl.value = '';
-      renderCmdkResults('');
-      setTimeout(() => { cmdkInputEl.focus(); }, 30);
-      safeCreateIcons();
-    }
-    function closeCmdk() {
-      if (!cmdkBackdropEl) return;
-      cmdkBackdropEl.classList.remove('open');
-    }
-    function renderCmdkResults(rawQ) {
-      if (!cmdkResultsEl) return;
-      const q = normalizeVi(rawQ || '');
-      const groups = [];
-
-      // 1. Customs
-      const matchedCustoms = CUSTOMS.filter(c => {
-        if (!q) return true;
-        return normalizeVi(c.title + ' ' + c.subtitle + ' ' + (c.lunarTime || '') + ' ' + (c.tags || []).join(' ')).includes(q);
-      }).slice(0, q ? 8 : 6);
-      if (matchedCustoms.length) {
-        groups.push({ label: 'Phong tục', items: matchedCustoms.map(c => ({
-          type: 'custom', id: c.id, title: c.title, sub: c.lunarTime || c.subtitle, badge: getCategoryMeta(c.category).name, icon: c.icon || 'book-open'
-        })) });
-      }
-
-      // 2. Prayers (only when searching or 2 quick suggestions)
-      const prayerKeys = typeof CUSTOM_PRAYERS !== 'undefined' ? Object.keys(CUSTOM_PRAYERS) : [];
-      const matchedPrayers = prayerKeys.map(cid => {
-        const p = CUSTOM_PRAYERS[cid];
-        const c = CUSTOMS.find(x => x.id === cid);
-        return { cid, p, c };
-      }).filter(({ p, c }) => {
-        if (!p || !c) return false;
-        if (!q) return false;
-        return normalizeVi(p.title + ' ' + c.title + ' van khan').includes(q);
-      }).slice(0, 4);
-      if (matchedPrayers.length) {
-        groups.push({ label: 'Văn khấn cổ truyền', items: matchedPrayers.map(({ cid, p, c }) => ({
-          type: 'prayer', id: cid, title: p.title, sub: c.title, badge: 'Văn khấn', icon: 'scroll-text'
-        })) });
-      }
-
-      // 3. Glossary terms
-      const gKeys = typeof GLOSSARY !== 'undefined' ? Object.keys(GLOSSARY) : [];
-      const matchedGloss = gKeys.filter(k => {
-        if (!q) return false;
-        const entry = GLOSSARY[k];
-        const def = typeof entry === 'string' ? entry : ((entry && entry.def) || '');
-        return normalizeVi(k + ' ' + def).includes(q);
-      }).slice(0, 5);
-      if (matchedGloss.length) {
-        groups.push({ label: 'Thuật ngữ cổ', items: matchedGloss.map(term => {
-          const entry = GLOSSARY[term];
-          const tag = (entry && typeof entry === 'object' && entry.tag) ? entry.tag : 'Thuật ngữ';
-          return { type: 'glossary', id: term, title: term, sub: (entry && entry.def) || '', badge: tag, icon: 'book-marked' };
-        }) });
-      }
-
-      // 4. Sources
-      const matchedSources = Object.values(SOURCES || {}).filter(s => {
-        if (!q) return false;
-        return normalizeVi((s.title || '') + ' ' + (s.author || '') + ' ' + (s.shortTitle || '')).includes(q);
-      }).slice(0, 4);
-      if (matchedSources.length) {
-        groups.push({ label: 'Nguồn học thuật', items: matchedSources.map(s => ({
-          type: 'source', id: s.id, title: s.title, sub: s.author || s.publication || '', badge: 'Nguồn', icon: 'book-open-check'
-        })) });
-      }
-
-      cmdkItems = [];
-      let html = '';
-      if (!groups.length) {
-        html = '<div class="p-8 text-center text-xs" style="color: var(--ios-secondary);">Không tìm thấy kết quả phù hợp. Thử từ khóa khác như “Tết”, “giỗ”, “trầu cau” hoặc “Hùng Vương”.</div>';
-      } else {
-        for (const g of groups) {
-          html += '<div class="cmdk-group-lbl">' + escapeHtml(g.label) + '</div>';
-          for (const it of g.items) {
-            const idx = cmdkItems.length;
-            cmdkItems.push(it);
-            html += '<button type="button" class="cmdk-item' + (idx === 0 ? ' active' : '') + '" data-cmdk-idx="' + idx + '" role="option">' +
-              '<span class="ios-squircle shrink-0" style="width: 30px; height: 30px; background: var(--ios-fill); color: var(--ios-tint);"><i data-lucide="' + escapeHtml(it.icon) + '" class="w-3.5 h-3.5"></i></span>' +
-              '<div class="min-w-0 flex-1">' +
-                '<div class="text-[13.5px] font-semibold truncate">' + escapeHtml(it.title) + '</div>' +
-                '<div class="text-[11.5px] truncate" style="color: var(--ios-secondary);">' + escapeHtml(it.sub) + '</div>' +
-              '</div>' +
-              '<span class="cmdk-item-badge">' + escapeHtml(it.badge) + '</span>' +
-            '</button>';
-          }
-        }
-      }
-      cmdkActiveIdx = 0;
-      cmdkResultsEl.innerHTML = html;
-      if (cmdkCountEl) cmdkCountEl.textContent = cmdkItems.length + ' kết quả';
-      safeCreateIcons();
-    }
-    function activateCmdkItem(idx) {
-      const it = cmdkItems[idx];
-      if (!it) return;
-      closeCmdk();
-      if (it.type === 'custom') {
-        openCustom(it.id);
-      } else if (it.type === 'prayer') {
-        openCustom(it.id);
-        setTimeout(() => {
-          const sec = document.getElementById('sec-prayer');
-          if (sec) {
-            const det = sec.querySelector('details');
-            if (det) det.open = true;
-            sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
-        }, 80);
-      } else if (it.type === 'glossary') {
-        openGlossaryTerm(it.id);
-      } else if (it.type === 'source') {
-        state.activeTab = 'sources';
-        renderSidebar();
-        closeMobileDetail();
-      }
-    }
-    const btnOpenCmdk = document.getElementById('btn-open-cmdk');
-    if (btnOpenCmdk) btnOpenCmdk.addEventListener('click', openCmdk);
-    const btnCloseCmdk = document.getElementById('btn-close-cmdk');
-    if (btnCloseCmdk) btnCloseCmdk.addEventListener('click', closeCmdk);
-    if (cmdkBackdropEl) {
-      cmdkBackdropEl.addEventListener('click', e => {
-        if (e.target === cmdkBackdropEl) { closeCmdk(); return; }
-        const itemBtn = e.target.closest('[data-cmdk-idx]');
-        if (itemBtn) activateCmdkItem(parseInt(itemBtn.dataset.cmdkIdx, 10));
-      });
-    }
-    if (cmdkInputEl) {
-      cmdkInputEl.addEventListener('input', e => renderCmdkResults(e.target.value));
-      cmdkInputEl.addEventListener('keydown', e => {
-        if (!cmdkItems.length) return;
-        if (e.key === 'ArrowDown') {
-          e.preventDefault();
-          cmdkActiveIdx = (cmdkActiveIdx + 1) % cmdkItems.length;
-        } else if (e.key === 'ArrowUp') {
-          e.preventDefault();
-          cmdkActiveIdx = (cmdkActiveIdx - 1 + cmdkItems.length) % cmdkItems.length;
-        } else if (e.key === 'Enter') {
-          e.preventDefault();
-          activateCmdkItem(cmdkActiveIdx);
-          return;
-        } else {
-          return;
-        }
-        cmdkResultsEl.querySelectorAll('.cmdk-item').forEach((el, i) => {
-          el.classList.toggle('active', i === cmdkActiveIdx);
-          if (i === cmdkActiveIdx) el.scrollIntoView({ block: 'nearest' });
-        });
-      });
-    }
-
-    // Mobile Swipe Gestures: Flashcard horizontal swipe + Lightbox vertical swipe-down
-    (function initMobileSwipes() {
-      let fcStartX = 0, fcStartY = 0, fcTracking = false;
-      const _qbEl = document.getElementById('quiz-body');
-      if (_qbEl) {
-        _qbEl.addEventListener('touchstart', e => {
-          if (typeof studyState === 'undefined' || studyState.mode !== 'flashcard' || e.touches.length !== 1) return;
-          if (!e.target.closest('.fc-scene')) return;
-          fcStartX = e.touches[0].clientX;
-          fcStartY = e.touches[0].clientY;
-          fcTracking = true;
-        }, { passive: true });
-        _qbEl.addEventListener('touchend', e => {
-          if (!fcTracking || e.changedTouches.length !== 1) return;
-          fcTracking = false;
-          const dx = e.changedTouches[0].clientX - fcStartX;
-          const dy = Math.abs(e.changedTouches[0].clientY - fcStartY);
-          if (Math.abs(dx) > 52 && dy < 44 && typeof studyState !== 'undefined' && studyState.fcKeys.length) {
-            studyState.fcIndex = dx < 0
-              ? (studyState.fcIndex + 1) % studyState.fcKeys.length
-              : (studyState.fcIndex - 1 + studyState.fcKeys.length) % studyState.fcKeys.length;
-            studyState.fcFlipped = false;
-            renderFlashcardMode();
-          }
-        }, { passive: true });
-      }
-
-      const lbEl = document.getElementById('lightbox-backdrop');
-      if (lbEl) {
-        let lbStartY = 0, lbStartX = 0, lbTracking = false;
-        lbEl.addEventListener('touchstart', e => {
-          if (e.touches.length !== 1) return;
-          lbStartY = e.touches[0].clientY;
-          lbStartX = e.touches[0].clientX;
-          lbTracking = true;
-        }, { passive: true });
-        lbEl.addEventListener('touchend', e => {
-          if (!lbTracking || e.changedTouches.length !== 1) return;
-          lbTracking = false;
-          const dy = e.changedTouches[0].clientY - lbStartY;
-          const dx = Math.abs(e.changedTouches[0].clientX - lbStartX);
-          if (dy > 75 && dx < 60) {
-            lbEl.classList.remove('open');
-          }
-        }, { passive: true });
-      }
-    })();
-
-    // =========================================================================
-    // GÓI A + B (v6.7.0): Footnote Preview, Jump Indicator, Back-to-Top & Prayer Reader
-    // =========================================================================
-    function updateJumpIndicator() {
-      const inner = detailBodyEl.querySelector('.jump-bar-inner');
-      const active = detailBodyEl.querySelector('.jump-pill.active');
-      const ind = detailBodyEl.querySelector('.jump-indicator');
-      if (!inner || !active || !ind) return;
-      ind.style.width = active.offsetWidth + 'px';
-      ind.style.transform = 'translateX(' + active.offsetLeft + 'px)';
-    }
-    window.addEventListener('resize', () => {
-      requestAnimationFrame(updateJumpIndicator);
-    }, { passive: true });
-
-    const btnBackToTop = document.getElementById('btn-back-to-top');
-    if (btnBackToTop) {
-      btnBackToTop.addEventListener('click', () => {
-        detailBodyEl.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-    }
-
-    // Inline Footnote Preview Popover
-    const citePreviewEl = document.getElementById('cite-preview-popover');
-    function closeCitePreview() {
-      if (citePreviewEl) citePreviewEl.classList.remove('open');
-    }
-    function openCitePreview(anchorEl, refId) {
-      if (!citePreviewEl || !refId) return;
-      const src = SOURCES[refId];
-      const entry = (window.__nvCurrentRefsMap && window.__nvCurrentRefsMap[refId]) || null;
-      if (!src) return;
-      const numLabel = entry ? '[' + entry.num + ']' : '';
-      const refDetail = entry && entry.ref ? entry.ref : {};
-      citePreviewEl.innerHTML =
-        '<div class="flex items-start justify-between gap-2 mb-1.5">' +
-          '<span class="text-[11px] font-bold px-1.5 py-0.5 rounded" style="background: var(--ios-tint-soft); color: var(--ios-tint);">Nguồn ' + escapeHtml(numLabel) + '</span>' +
-          '<button type="button" id="btn-close-cite-preview" class="text-xs font-semibold" style="color: var(--ios-secondary);">Đóng</button>' +
-        '</div>' +
-        '<div class="text-[13.5px] font-semibold leading-snug">' + escapeHtml(src.title) + '</div>' +
-        '<div class="text-[11.5px] font-medium mt-0.5" style="color: var(--ios-tint);">' + escapeHtml(src.author || '') + (refDetail.chapter ? ' · ' + escapeHtml(refDetail.chapter) : '') + '</div>' +
-        '<div class="text-[11.5px] mt-0.5" style="color: var(--ios-secondary);">' + escapeHtml(src.publication || '') + '</div>' +
-        (refDetail.detail ? '<p class="text-[12.5px] leading-relaxed mt-2 mb-0" style="color: var(--ios-label);">' + escapeHtml(refDetail.detail) + '</p>' : '') +
-        (refDetail.quote ? '<blockquote>“' + escapeHtml(refDetail.quote) + '”</blockquote>' : '') +
-        '<div class="mt-2.5 pt-2 flex justify-end" style="border-top: 0.5px solid var(--ios-separator);">' +
-          '<button type="button" id="btn-cite-goto-full" data-goto-ref="' + escapeHtml(refId) + '" class="text-[12px] font-semibold" style="color: var(--ios-jade);">Xem đầy đủ ở cuối bài →</button>' +
-        '</div>';
-      citePreviewEl.classList.add('open');
-
-      // Position near anchor cleanly within viewport
-      const rect = anchorEl.getBoundingClientRect();
-      const pw = Math.min(320, window.innerWidth - 24);
-      const ph = citePreviewEl.offsetHeight || 200;
-      let left = rect.left + rect.width / 2 - pw / 2;
-      left = Math.max(12, Math.min(window.innerWidth - pw - 12, left));
-      let top = rect.bottom + 8;
-      if (top + ph > window.innerHeight - 16) {
-        top = Math.max(12, rect.top - ph - 8);
-      }
-      citePreviewEl.style.left = left + 'px';
-      citePreviewEl.style.top = top + 'px';
-    }
-    if (citePreviewEl) {
-      citePreviewEl.addEventListener('click', e => {
-        e.stopPropagation();
-        if (e.target.closest('#btn-close-cite-preview')) {
-          closeCitePreview();
-          return;
-        }
-        const goBtn = e.target.closest('[data-goto-ref]');
-        if (goBtn) {
-          const refId = goBtn.dataset.gotoRef;
-          closeCitePreview();
-          if (!state.showCitations) {
-            toggleCitations();
-          }
-          requestAnimationFrame(() => {
-            const target = document.getElementById('ref-card-' + refId);
-            if (target) {
-              target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-              target.classList.remove('cite-card-highlight');
-              void target.offsetWidth;
-              target.classList.add('cite-card-highlight');
-            }
-          });
-        }
-      });
-    }
-    document.addEventListener('click', e => {
-      if (citePreviewEl && citePreviewEl.classList.contains('open') && !citePreviewEl.contains(e.target) && !e.target.closest('[data-jump-ref]')) {
-        closeCitePreview();
-      }
-    });
-
-    // Fullscreen Ritual Prayer Reader with Wake Lock API
-    const prayerReaderBackdrop = document.getElementById('prayer-reader-backdrop');
-    const prayerReaderTitle = document.getElementById('prayer-reader-title');
-    const prayerReaderText = document.getElementById('prayer-reader-text');
-    const prWakeBtn = document.getElementById('pr-wakelock-btn');
-    let prFontSize = 22;
-    let prWakeLock = null;
-    let prWantWake = false;
-
-    async function requestPrayerWakeLock() {
-      if (!('wakeLock' in navigator) || !navigator.wakeLock) {
-        showToast('Trình duyệt này chưa hỗ trợ giữ sáng màn hình tự động');
-        return false;
-      }
-      try {
-        prWakeLock = await navigator.wakeLock.request('screen');
-        prWakeLock.addEventListener('release', () => {
-          prWakeLock = null;
-          if (prWakeBtn && !prWantWake) {
-            prWakeBtn.classList.remove('active');
-            prWakeBtn.setAttribute('aria-pressed', 'false');
-          }
-        });
-        return true;
-      } catch (_) {
-        showToast('Không thể kích hoạt giữ sáng màn hình');
-        return false;
-      }
-    }
-    function releasePrayerWakeLock() {
-      if (prWakeLock) {
-        try { prWakeLock.release(); } catch (_) {}
-        prWakeLock = null;
-      }
-      if (prWakeBtn) {
-        prWakeBtn.classList.remove('active');
-        prWakeBtn.setAttribute('aria-pressed', 'false');
-      }
-    }
-    function openPrayerReader() {
-      const prayerObj = typeof CUSTOM_PRAYERS !== 'undefined' ? CUSTOM_PRAYERS[state.selectedCustomId] : null;
-      if (!prayerReaderBackdrop || !prayerObj) return;
-      const defaultTheme = state.darkMode ? 'dark' : 'sepia';
-      prayerReaderBackdrop.setAttribute('data-pr-theme', defaultTheme);
-      document.querySelectorAll('[data-pr-theme-btn]').forEach(b => b.classList.toggle('active', b.dataset.prThemeBtn === defaultTheme));
-      prayerReaderTitle.textContent = prayerObj.title || 'Văn khấn cổ truyền';
-      prayerReaderText.textContent = buildPersonalizedPrayerText(prayerObj.text || '');
-      prayerReaderText.style.fontSize = prFontSize + 'px';
-      prayerReaderBackdrop.classList.add('open');
-      safeCreateIcons();
-    }
-    function closePrayerReader() {
-      prWantWake = false;
-      releasePrayerWakeLock();
-      if (prayerReaderBackdrop) prayerReaderBackdrop.classList.remove('open');
-    }
-    if (prayerReaderBackdrop) {
-      prayerReaderBackdrop.addEventListener('click', async e => {
-        if (e.target.closest('#btn-close-prayer-reader')) {
-          closePrayerReader();
-          return;
-        }
-        if (e.target.closest('#pr-font-dec')) {
-          prFontSize = Math.max(16, prFontSize - 2);
-          prayerReaderText.style.fontSize = prFontSize + 'px';
-          return;
-        }
-        if (e.target.closest('#pr-font-inc')) {
-          prFontSize = Math.min(34, prFontSize + 2);
-          prayerReaderText.style.fontSize = prFontSize + 'px';
-          return;
-        }
-        const thBtn = e.target.closest('[data-pr-theme-btn]');
-        if (thBtn) {
-          const t = thBtn.dataset.prThemeBtn;
-          prayerReaderBackdrop.setAttribute('data-pr-theme', t);
-          document.querySelectorAll('[data-pr-theme-btn]').forEach(b => b.classList.toggle('active', b === thBtn));
-          return;
-        }
-        if (e.target.closest('#pr-wakelock-btn')) {
-          if (prWantWake) {
-            prWantWake = false;
-            releasePrayerWakeLock();
-            showToast('Đã tắt giữ sáng màn hình');
-          } else {
-            const ok = await requestPrayerWakeLock();
-            if (ok) {
-              prWantWake = true;
-              prWakeBtn.classList.add('active');
-              prWakeBtn.setAttribute('aria-pressed', 'true');
-              showToast('Đang giữ sáng màn hình khi đọc văn khấn');
-            }
-          }
-        }
-      });
-    }
-    document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible' && prWantWake && prayerReaderBackdrop && prayerReaderBackdrop.classList.contains('open')) {
-        requestPrayerWakeLock();
-      }
-    });
-
->>>>>>> main
     // =========================================================================
     // GÓI 3: GLOSSARY (TỪ ĐIỂN THUẬT NGỮ CỔ), REGIONAL CHECKLISTS & QUIZ
     // =========================================================================
@@ -12420,11 +10574,7 @@
       // Full Backup allowlist (intentionally excludes nepviet_vieneu_key so personal API keys are never exported)
       const BACKUP_KEYS = [
         'nepviet_saved', 'nepviet_read_ids', 'nepviet_family_events',
-<<<<<<< HEAD
         'nepviet_prayer_profile', 'nepviet_checklists', 'nepviet_flashcards_known', 'nepviet_proverbs_known',
-=======
-        'nepviet_prayer_profile', 'nepviet_checklists', 'nepviet_flashcards_known',
->>>>>>> main
         'nepviet_daily_streak', 'nepviet_dark', 'nepviet_sepia',
         'nepviet_font', 'nepviet_font_family', 'nepviet_read_width', 'nepviet_line_height', 'nepviet_thumbs',
         'nepviet_tts_engine', 'nepviet_tts_provider', 'nepviet_vieneu_voice',
@@ -12514,10 +10664,7 @@
               }
               if (typeof studyState === 'object') {
                 studyState.fcKnown = safeJson('nepviet_flashcards_known', []);
-<<<<<<< HEAD
           studyState.fcProverbKnown = safeJson('nepviet_proverbs_known', []);
-=======
->>>>>>> main
                 studyState.dailyData = safeJson('nepviet_daily_streak', studyState.dailyData);
               }
               syncGlobalPreferences();
@@ -12706,19 +10853,11 @@
             const pct = Math.min(100, Math.max(0, (detailScrollEl.scrollTop / maxScroll) * 100));
             if (progressFillEl) progressFillEl.style.width = pct.toFixed(1) + '%';
             if (pct >= 65 && state.selectedCustomId) markCustomRead(state.selectedCustomId);
-<<<<<<< HEAD
 
             const bttBtn = document.getElementById('btn-back-to-top');
             if (bttBtn) bttBtn.classList.toggle('show', detailScrollEl.scrollTop > 520);
             if (typeof closeCitePreview === 'function') closeCitePreview();
 
-=======
-
-            const bttBtn = document.getElementById('btn-back-to-top');
-            if (bttBtn) bttBtn.classList.toggle('show', detailScrollEl.scrollTop > 520);
-            if (typeof closeCitePreview === 'function') closeCitePreview();
-
->>>>>>> main
             // ScrollSpy for jump-bar pills + sliding indicator + contextual sticky title
             const pills = [...detailScrollEl.querySelectorAll('.jump-pill[data-jump-sec]')];
             if (pills.length) {
@@ -13769,11 +11908,7 @@
       return `
         <div class="ios-segmented w-full mb-2">
           <button type="button" data-study-mode="quiz" class="ios-seg-btn ${studyState.mode === 'quiz' ? 'active' : ''}">Trắc nghiệm (${QUIZ_QUESTIONS.length})</button>
-<<<<<<< HEAD
           <button type="button" data-study-mode="flashcard" class="ios-seg-btn ${studyState.mode === 'flashcard' ? 'active' : ''}">Thẻ nhớ (${totalCards})</button>
-=======
-          <button type="button" data-study-mode="flashcard" class="ios-seg-btn ${studyState.mode === 'flashcard' ? 'active' : ''}">Thẻ nhớ (${totalTerms})</button>
->>>>>>> main
           <button type="button" data-study-mode="daily" class="ios-seg-btn ${studyState.mode === 'daily' ? 'active' : ''}">Hôm nay${streak > 0 ? ' 🔥' + streak : ''}</button>
         </div>
       `;
@@ -13783,7 +11918,6 @@
       ensureFcDeck();
       const isProv = studyState.fcDeck === 'proverbs';
       const totalTerms = Object.keys(GLOSSARY).length;
-<<<<<<< HEAD
       const totalProverbs = FOLK_PROVERBS.length;
       const totalInDeck = isProv ? totalProverbs : totalTerms;
       const knownList = isProv ? studyState.fcProverbKnown : studyState.fcKnown;
@@ -13825,20 +11959,10 @@
           <span class="fc-flip-hint"><i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i><span>Chạm để quay lại mặt trước</span></span>
         `;
       }
-=======
-      const knownCount = studyState.fcKnown.filter(k => GLOSSARY[k]).length;
-      const knownPct = totalTerms ? Math.round((knownCount / totalTerms) * 100) : 0;
-      const term = studyState.fcKeys[studyState.fcIndex] || Object.keys(GLOSSARY)[0];
-      const entry = GLOSSARY[term];
-      const def = typeof entry === 'string' ? entry : ((entry && entry.def) || '');
-      const tag = (entry && typeof entry === 'object' && entry.tag) ? entry.tag : 'Thuật ngữ văn hóa Việt';
-      const isKnown = studyState.fcKnown.includes(term);
->>>>>>> main
 
       quizProgressLabelEl.textContent = `Thẻ ${studyState.fcIndex + 1}/${studyState.fcKeys.length}`;
       quizBodyEl.innerHTML = `
         ${buildStudyModeBarHtml()}
-<<<<<<< HEAD
         <div class="fc-deck-switch mb-2" role="tablist" aria-label="Chọn bộ thẻ ghi nhớ">
           <button type="button" data-fc-deck="glossary" class="fc-deck-btn ${!isProv ? 'active' : ''}">Thuật ngữ (${totalTerms})</button>
           <button type="button" data-fc-deck="proverbs" class="fc-deck-btn ${isProv ? 'active' : ''}">Ca dao – Tục ngữ (${totalProverbs})</button>
@@ -13846,11 +11970,6 @@
         <div class="space-y-2">
           <div class="flex items-center justify-between gap-2 text-xs">
             <span class="font-semibold whitespace-nowrap tabular-nums" style="color: var(--ios-jade);">${knownCount}/${totalInDeck} đã thuộc</span>
-=======
-        <div class="space-y-2">
-          <div class="flex items-center justify-between gap-2 text-xs">
-            <span class="font-semibold whitespace-nowrap tabular-nums" style="color: var(--ios-jade);">${knownCount}/${totalTerms} đã thuộc</span>
->>>>>>> main
             <div class="flex items-center gap-1.5 shrink-0">
               <button type="button" id="btn-fc-filter-unknown" class="px-2.5 py-1 rounded-full font-medium whitespace-nowrap transition"
                 style="background: ${studyState.fcOnlyUnknown ? 'var(--ios-tint)' : 'var(--ios-fill)'}; color: ${studyState.fcOnlyUnknown ? '#fff' : 'var(--ios-label)'};">
@@ -13865,21 +11984,8 @@
         <div class="fc-deck-wrap">
           <div class="fc-scene" id="fc-flip-area" role="button" tabindex="0" aria-label="Chạm để lật thẻ ghi nhớ">
             <div class="fc-card ${studyState.fcFlipped ? 'flipped' : ''}">
-<<<<<<< HEAD
               <div class="fc-face fc-front">${frontHtml}</div>
               <div class="fc-face fc-back">${backHtml}</div>
-=======
-              <div class="fc-face fc-front">
-                <span class="text-[11px] font-semibold uppercase tracking-widest mb-2" style="color: var(--ios-tint);">${escapeHtml(tag)}</span>
-                <div class="editorial-serif text-[26px] font-bold leading-snug" style="color: var(--ios-label);">${escapeHtml(term)}</div>
-                <span class="fc-flip-hint"><i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i><span>Chạm để xem giải nghĩa</span></span>
-              </div>
-              <div class="fc-face fc-back">
-                <span class="text-[11px] font-semibold uppercase tracking-widest mb-2" style="color: var(--ios-jade);">${escapeHtml(term)}</span>
-                <p class="text-[15px] leading-relaxed m-0" style="color: var(--ios-label);">${escapeHtml(def)}</p>
-                <span class="fc-flip-hint"><i data-lucide="rotate-cw" class="w-3.5 h-3.5"></i><span>Chạm để quay lại mặt trước</span></span>
-              </div>
->>>>>>> main
             </div>
           </div>
         </div>
