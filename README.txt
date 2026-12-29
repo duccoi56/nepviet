@@ -1,8 +1,8 @@
-NẾP VIỆT — GÓI TRIỂN KHAI PWA (v6.7.0)
+NẾP VIỆT — GÓI TRIỂN KHAI PWA (v6.8.0)
 ======================================
 
 Cấu trúc thư mục:
-- index.html                      : Ứng dụng Nếp Việt hoàn chỉnh (60 phong tục, 7 danh mục & nhãn đa chiều, 42 nguồn học thuật & UNESCO, Lịch Âm tháng dạng lưới + đổi ngày 2 chiều, xem trước trích dẫn tại chỗ, chế độ đọc văn khấn khi hành lễ, Ôn tập, Sao lưu JSON, TTS đa tầng).
+- index.html                      : Ứng dụng Nếp Việt hoàn chỉnh (60 phong tục, 7 danh mục & nhãn đa chiều, 42 nguồn học thuật & UNESCO, Lịch Âm tháng + dải lễ sắp tới + đổi ngày 2 chiều, Tìm nhanh Ctrl+K, Bản đồ tách nhãn leader-line, Thẻ trích dẫn PNG 4 mẫu, xem trước trích dẫn tại chỗ, chế độ đọc văn khấn khi hành lễ, Ôn tập hỗ trợ vuốt/phím tắt, Sao lưu JSON, TTS đa tầng).
 - data/nepviet-data.js            : Dữ liệu 60 phong tục (đã dọn trường image thừa, bổ sung tags đa chiều), 42 nguồn tham khảo, 92 thuật ngữ, 56 câu trắc nghiệm (gắn liên kết bài), 16 bài văn khấn và 23 điểm bản đồ văn hóa (60/60 phong tục).
 - vn-map.js                       : Dữ liệu bản đồ vector Việt Nam (đầy đủ quần đảo Hoàng Sa & Trường Sa).
 - photos/                         : 60 ảnh minh họa WebP (cache lười theo nhu cầu trong kho bền vững).

@@ -9,7 +9,7 @@
  * và bật thông báo "Đã có phiên bản mới của Nếp Việt" cho người dùng bấm Cập nhật.
  */
 
-const CACHE_VERSION = 'nep-viet-v6.7.0';
+const CACHE_VERSION = 'nep-viet-v6.8.0';
 const CORE_CACHE = `${CACHE_VERSION}-core`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 const PHOTO_CACHE = 'nep-viet-photos-v1';

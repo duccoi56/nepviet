@@ -936,7 +936,7 @@
         background: #FFFFFF !important;
         color: #000000 !important;
       }
-      .app-shell, .ios-toast, #settings-backdrop, #action-sheet-backdrop, #glossary-backdrop, #quiz-backdrop, #sharecard-backdrop, #timeline-backdrop, #lightbox-backdrop, #quick-reader-popover, #zen-exit-pill, .sw-update-banner, .tts-mini-bar, #btn-back-to-top, #cite-preview-popover, #prayer-reader-backdrop {
+      .app-shell, .ios-toast, #settings-backdrop, #action-sheet-backdrop, #glossary-backdrop, #quiz-backdrop, #sharecard-backdrop, #timeline-backdrop, #lightbox-backdrop, #quick-reader-popover, #zen-exit-pill, .sw-update-banner, .tts-mini-bar, #btn-back-to-top, #cite-preview-popover, #prayer-reader-backdrop, #cmdk-backdrop {
         display: none !important;
       }
       #print-backdrop {
@@ -2085,6 +2085,238 @@
     @media (min-width: 640px) {
       .sm\:px-10 { padding-left: 2.5rem; padding-right: 2.5rem; }
     }
+
+    /* =====================================================================
+       GÓI C (v6.8.0): Featured Daily Card, Map Leader Lines, Cmd+K, Swipes
+       ===================================================================== */
+    /* Fix slight bleed-through on scrolled mobile Jump Bar */
+    .jump-bar {
+      top: -20px;
+      padding-top: 4px;
+      background-color: var(--ios-bg) !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    /* Sidebar thumbnail wrapper + subtle jade read indicator dot */
+    .sidebar-thumb-wrap {
+      position: relative;
+      flex-shrink: 0;
+      display: inline-flex;
+    }
+    .sidebar-read-dot {
+      position: absolute;
+      right: -2px;
+      bottom: -2px;
+      width: 11px;
+      height: 11px;
+      border-radius: 999px;
+      background: var(--ios-jade);
+      border: 2px solid var(--ios-card);
+      box-sizing: border-box;
+      pointer-events: none;
+    }
+    .featured-daily-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--ios-tint-soft);
+      color: var(--ios-tint);
+    }
+
+    /* Desktop Cmd+K hint badge inside search bar */
+    .cmdk-shortcut-btn {
+      display: none;
+      align-items: center;
+      gap: 2px;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 0.5px solid var(--ios-separator);
+      background: var(--ios-card-elevated);
+      color: var(--ios-secondary);
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .cmdk-shortcut-btn:hover {
+      color: var(--ios-tint);
+      border-color: var(--ios-tint);
+    }
+    @media (min-width: 900px) {
+      .cmdk-shortcut-btn { display: inline-flex; }
+    }
+
+    /* Command Palette Modal (Cmd/Ctrl + K or /) */
+    #cmdk-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      padding: calc(10vh + env(safe-area-inset-top, 0px)) 16px 20px 16px;
+      background: rgba(18, 14, 12, 0.54);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    #cmdk-backdrop.open {
+      display: flex;
+      animation: articleFadeIn 0.16s ease both;
+    }
+    .cmdk-panel {
+      width: 100%;
+      max-width: 580px;
+      max-height: 74dvh;
+      display: flex;
+      flex-direction: column;
+      background: var(--ios-card-elevated);
+      border: 0.5px solid var(--ios-separator);
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+      overflow: hidden;
+    }
+    .cmdk-input-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 16px;
+      border-bottom: 0.5px solid var(--ios-separator);
+    }
+    #cmdk-input {
+      flex: 1;
+      border: none;
+      outline: none;
+      background: transparent;
+      color: var(--ios-label);
+      font-size: 15.5px;
+      font-family: var(--font-sans);
+    }
+    #cmdk-input::placeholder {
+      color: var(--ios-secondary);
+    }
+    #cmdk-results {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px;
+    }
+    .cmdk-group-lbl {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ios-secondary);
+      padding: 8px 10px 4px 10px;
+    }
+    .cmdk-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: none;
+      background: transparent;
+      color: var(--ios-label);
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.12s ease;
+    }
+    .cmdk-item:hover,
+    .cmdk-item.active {
+      background: var(--ios-tint-soft);
+    }
+    .cmdk-item-badge {
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: var(--ios-fill);
+      color: var(--ios-secondary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .cmdk-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 14px;
+      border-top: 0.5px solid var(--ios-separator);
+      font-size: 11px;
+      color: var(--ios-secondary);
+      background: var(--ios-fill-secondary);
+    }
+    .cmdk-foot kbd {
+      display: inline-block;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--ios-card);
+      border: 0.5px solid var(--ios-separator);
+      color: var(--ios-label);
+      font-size: 10px;
+      margin-right: 3px;
+    }
+
+    /* Calendar Upcoming Strip */
+    .lunar-upcoming-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .lunar-upcoming-mini {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 8px 9px;
+      border-radius: 10px;
+      background: var(--ios-fill-secondary);
+      border: 0.5px solid var(--ios-separator);
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.14s ease;
+    }
+    .lunar-upcoming-mini:hover {
+      background: var(--ios-fill);
+    }
+
+    /* Sharecard 4-theme grid + active ring */
+    .sc-themes-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (min-width: 480px) {
+      .sc-themes-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+    .sc-theme-btn.active {
+      outline: 2px solid var(--ios-tint);
+      outline-offset: 2px;
+    }
+
+    /* Map leader lines */
+    .map-leader-line {
+      stroke: var(--ios-secondary);
+      stroke-width: 0.8;
+      opacity: 0.55;
+      pointer-events: none;
+    }
+    .map-pin-label {
+      paint-order: stroke;
+      stroke: var(--ios-card);
+      stroke-width: 2.6px;
+      stroke-linejoin: round;
+    }
+    .h-36 { height: 9rem; }
   </style>
   <script src="./data/nepviet-data.js"></script>
   <script src="./vn-map.js"></script>
@@ -2129,6 +2361,7 @@
           <button id="search-clear" type="button" class="hidden p-0.5 rounded-full" style="color: var(--ios-secondary);" aria-label="Xóa tìm kiếm">
             <i data-lucide="x-circle" class="w-4 h-4"></i>
           </button>
+          <button id="btn-open-cmdk" type="button" class="cmdk-shortcut-btn" aria-label="Mở tìm nhanh toàn cục (Ctrl+K hoặc /)" title="Tìm nhanh toàn cục (Ctrl+K hoặc /)">⌘K</button>
         </div>
 
         <!-- Category Filter Pills (shown in Explore & Categories) -->
@@ -2648,10 +2881,11 @@
 
         <div>
           <div class="text-xs font-semibold mb-1.5" style="color: var(--ios-secondary);">Phong cách ấn phẩm</div>
-          <div id="sharecard-themes" class="grid grid-cols-3 gap-2">
-            <button type="button" data-sc-theme="giay-do" class="py-2 px-2 rounded-xl text-xs font-semibold border transition" style="background: #FBF6EC; color: #3D2418; border-color: #9E3A2A;">Giấy Dó</button>
-            <button type="button" data-sc-theme="son-mai" class="py-2 px-2 rounded-xl text-xs font-semibold border transition" style="background: #181412; color: #EFE8DC; border-color: #D4AF37;">Sơn Mài Đêm</button>
-            <button type="button" data-sc-theme="ngoc-bich" class="py-2 px-2 rounded-xl text-xs font-semibold border transition" style="background: #16302B; color: #F7F2E7; border-color: #D4AF37;">Ngọc Bích</button>
+          <div id="sharecard-themes" class="sc-themes-grid">
+            <button type="button" data-sc-theme="giay-do" class="sc-theme-btn active py-2 px-2 rounded-xl text-xs font-semibold border transition" style="background: #FBF6EC; color: #3D2418; border-color: #9E3A2A;">Giấy Dó</button>
+            <button type="button" data-sc-theme="son-mai" class="sc-theme-btn py-2 px-2 rounded-xl text-xs font-semibold border transition" style="background: #181412; color: #EFE8DC; border-color: #D4AF37;">Sơn Mài Đêm</button>
+            <button type="button" data-sc-theme="ngoc-bich" class="sc-theme-btn py-2 px-2 rounded-xl text-xs font-semibold border transition" style="background: #16302B; color: #F7F2E7; border-color: #D4AF37;">Ngọc Bích</button>
+            <button type="button" data-sc-theme="toi-gian" class="sc-theme-btn py-2 px-2 rounded-xl text-xs font-semibold border transition" style="background: #FFFFFF; color: #1C1917; border-color: #265955;">Tối Giản</button>
           </div>
         </div>
 
@@ -2726,6 +2960,22 @@
     <img id="lightbox-img" class="lightbox-img" src="" alt="" />
     <div id="lightbox-caption" class="mt-4 max-w-2xl text-center text-sm leading-relaxed" style="color: #EFE8DC; font-family: var(--font-serif);"></div>
     <div id="lightbox-credit" class="mt-1 text-xs" style="color: #B9AFA2;"></div>
+  </div>
+
+  <!-- Gói C: Global Command Palette (Cmd/Ctrl + K or /) -->
+  <div id="cmdk-backdrop" role="dialog" aria-modal="true" aria-label="Tìm nhanh toàn cục">
+    <div class="cmdk-panel">
+      <div class="cmdk-input-row">
+        <i data-lucide="search" class="w-4 h-4 shrink-0" style="color: var(--ios-tint);"></i>
+        <input id="cmdk-input" type="text" placeholder="Tìm phong tục, thuật ngữ, văn khấn, nguồn..." autocomplete="off" />
+        <button type="button" id="btn-close-cmdk" class="text-xs font-semibold px-2 py-1 rounded-lg" style="background: var(--ios-fill); color: var(--ios-secondary);">Esc</button>
+      </div>
+      <div id="cmdk-results" class="no-scrollbar" role="listbox" aria-label="Kết quả tìm nhanh"></div>
+      <div class="cmdk-foot">
+        <span><kbd>↑↓</kbd>Chọn <kbd>Enter</kbd>Mở <kbd>Esc</kbd>Đóng</span>
+        <span id="cmdk-count" class="tabular-nums"></span>
+      </div>
+    </div>
   </div>
 
   <!-- Gói B: Inline Footnote Preview Popover -->
@@ -5454,20 +5704,23 @@
         return FIXED_FESTIVALS.filter(f => f.lDay === lDay && f.lMonth === lMonth);
       }
 
-      function getNextUpcomingFestival(refDate = new Date()) {
-        let best = null;
+      function getNextUpcomingFestivals(refDate = new Date(), limit = 3) {
+        const list = [];
         for (const f of FIXED_FESTIVALS) {
           const occ = nextOccurrenceOfLunar(f.lDay, f.lMonth, refDate);
-          if (occ && (!best || occ.daysLeft < best.daysLeft)) {
-            best = { ...f, ...occ };
-          }
+          if (occ) list.push({ ...f, ...occ });
         }
-        return best;
+        list.sort((a, b) => a.daysLeft - b.daysLeft);
+        return list.slice(0, limit);
+      }
+
+      function getNextUpcomingFestival(refDate = new Date()) {
+        return getNextUpcomingFestivals(refDate, 1)[0] || null;
       }
 
       return {
         FIXED_FESTIVALS, jdFromDate, convertSolar2Lunar, convertLunar2Solar,
-        getCanChiYear, getCanChiDay, nextOccurrenceOfLunar, getNextUpcomingFestival, getFestivalsForLunarDate
+        getCanChiYear, getCanChiDay, nextOccurrenceOfLunar, getNextUpcomingFestival, getNextUpcomingFestivals, getFestivalsForLunarDate
       };
     })();
 
@@ -5478,7 +5731,9 @@
       const lun = VNLunar.convertSolar2Lunar(dd, mm, yy, 7);
       const canChiYear = VNLunar.getCanChiYear(lun.year);
       const canChiDay = VNLunar.getCanChiDay(lun.jd);
-      const nextFest = VNLunar.getNextUpcomingFestival(now);
+      const upcomingFests = VNLunar.getNextUpcomingFestivals(now, 3);
+      const nextFest = upcomingFests[0] || null;
+      const moreFests = upcomingFests.slice(1);
       const isoToday = `${yy}-${String(mm).padStart(2, '0')}-${String(dd).padStart(2, '0')}`;
       const lookupIso = state.lunarLookupIso || isoToday;
       const [ly, lm, ld] = lookupIso.split('-').map(Number);
@@ -5506,10 +5761,20 @@
                 <div class="text-[13px] font-semibold truncate" style="color: var(--ios-label);">${nextFest.name}</div>
                 <div class="text-[11px]" style="color: var(--ios-secondary);">Dương lịch: ${nextFest.solar.day}/${nextFest.solar.month}/${nextFest.solar.year}</div>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-xs font-bold shrink-0 text-white" style="background: var(--ios-tint);">
+              <span class="px-2.5 py-1 rounded-full text-xs font-bold shrink-0 text-white tabular-nums" style="background: var(--ios-tint);">
                 ${nextFest.daysLeft === 0 ? 'Hôm nay' : `Còn ${nextFest.daysLeft} ngày`}
               </span>
             </button>
+          ` : ''}
+          ${moreFests.length ? `
+            <div class="lunar-upcoming-strip">
+              ${moreFests.map(mf => `
+                <button type="button" class="lunar-upcoming-mini" data-open-custom="${mf.customId}">
+                  <span class="text-[11.5px] font-semibold truncate" style="color: var(--ios-label);">${mf.name}</span>
+                  <span class="text-[10.5px] tabular-nums" style="color: var(--ios-secondary);">${mf.solar.day}/${mf.solar.month} DL · Còn ${mf.daysLeft} ngày</span>
+                </button>
+              `).join('')}
+            </div>
           ` : ''}
 
           <div class="pt-2 space-y-2" style="border-top: 0.5px solid var(--ios-separator);">
@@ -5916,20 +6181,29 @@
           </div>
         `;
 
-        // Editorial Feature Card (clean framed photo + typographic masthead, no dark gradient wash)
-        if (!state.searchQuery && state.selectedCategory === 'all' && state.quickFilter === 'all') {
+        // Gói C: Dynamic Daily Featured Card ("Phong tục hôm nay") rotating deterministically by day-of-year
+        if (!state.searchQuery && state.selectedCategory === 'all' && state.quickFilter === 'all' && CUSTOMS.length) {
+          const _now = new Date();
+          const _start = new Date(_now.getFullYear(), 0, 0);
+          const _doy = Math.floor((_now - _start) / 86400000);
+          const dailyPick = CUSTOMS[_doy % CUSTOMS.length];
+          const dailyPhoto = CUSTOM_PHOTOS[dailyPick.id] && CUSTOM_PHOTOS[dailyPick.id].src ? CUSTOM_PHOTOS[dailyPick.id].src : IMAGES.hero;
+          const dailyCat = getCategoryMeta(dailyPick.category);
           html += `
-            <article class="ios-group overflow-hidden cursor-pointer" style="border: 0.5px solid var(--ios-separator);" data-open-custom="van-hoa-trau-cau-giao-tiep">
-              <div class="h-40 w-full overflow-hidden">
-                <img src="${IMAGES.hero}" alt="Hộp trầu khảm trai truyền thống tại Bảo tàng Dân tộc học Việt Nam" class="w-full h-full object-cover" />
+            <article class="ios-group overflow-hidden cursor-pointer" style="border: 0.5px solid var(--ios-separator);" data-open-custom="${dailyPick.id}">
+              <div class="h-36 w-full overflow-hidden relative">
+                <img src="${dailyPhoto}" alt="${escapeHtml(dailyPick.title)}" class="w-full h-full object-cover" />
               </div>
               <div class="p-3.5">
-                <div class="text-[11.5px] font-medium mb-1" style="color: var(--ios-tint);">Tiêu điểm biên tập</div>
-                <div class="editorial-serif text-[20px] font-semibold leading-snug">Miếng trầu là đầu câu chuyện</div>
-                <p class="text-xs leading-relaxed mt-1 mb-2.5" style="color: var(--ios-secondary);">Từ phép ứng xử thường nhật đến lễ nghi cưới hỏi và thờ cúng cổ truyền ba miền.</p>
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="featured-daily-badge">Phong tục hôm nay</span>
+                  <span class="text-[11px] font-medium tabular-nums" style="color: var(--ios-secondary);">~${estimateReadingMinutes(dailyPick)} phút đọc</span>
+                </div>
+                <div class="editorial-serif text-[19px] font-semibold leading-snug">${escapeHtml(dailyPick.title)}</div>
+                <p class="text-xs leading-relaxed mt-1 mb-2.5 line-clamp-2" style="color: var(--ios-secondary);">${escapeHtml(dailyPick.subtitle || dailyPick.summary)}</p>
                 <div class="flex items-center justify-between pt-2 text-xs" style="border-top: 0.5px solid var(--ios-separator); color: var(--ios-secondary);">
-                  <span>Đối chiếu 42 nguồn khảo cứu</span>
-                  <span class="font-semibold" style="color: var(--ios-tint);">Đọc bài</span>
+                  <span style="color: ${dailyCat.color}; font-weight: 600;">${dailyCat.name}</span>
+                  <span class="font-semibold" style="color: var(--ios-tint);">Khám phá →</span>
                 </div>
               </div>
             </article>
@@ -5956,11 +6230,12 @@
                   const cat = getCategoryMeta(item.category);
                   const selected = item.id === state.selectedCustomId;
                   const saved = state.savedIds.includes(item.id);
+                  const isRead = state.readIds.includes(item.id);
                   return `
                     <div class="ios-row ios-row-clickable ${selected ? 'ios-row-selected' : ''}" data-open-custom="${item.id}">
                       ${state.showThumbnails && CUSTOM_PHOTOS[item.id] && CUSTOM_PHOTOS[item.id].src
-                        ? `<img src="${CUSTOM_PHOTOS[item.id].src}" alt="${escapeHtml(item.title)}" class="sidebar-thumb" loading="lazy" />`
-                        : `<span class="ios-squircle" style="background: ${cat.bg}; color: ${cat.color};"><i data-lucide="${item.icon}" class="w-4 h-4"></i></span>`
+                        ? `<span class="sidebar-thumb-wrap"><img src="${CUSTOM_PHOTOS[item.id].src}" alt="${escapeHtml(item.title)}" class="sidebar-thumb" loading="lazy" />${isRead ? '<span class="sidebar-read-dot" title="Đã đọc"></span>' : ''}</span>`
+                        : `<span class="sidebar-thumb-wrap"><span class="ios-squircle" style="background: ${cat.bg}; color: ${cat.color};"><i data-lucide="${item.icon}" class="w-4 h-4"></i></span>${isRead ? '<span class="sidebar-read-dot" title="Đã đọc"></span>' : ''}</span>`
                       }
                       <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-1.5">
@@ -7247,13 +7522,23 @@
 
     // Keyboard Escape to close sheet or mobile detail
     document.addEventListener('keydown', e => {
+      const cmdkOpen = typeof cmdkBackdropEl !== 'undefined' && cmdkBackdropEl && cmdkBackdropEl.classList.contains('open');
+      if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) {
+        e.preventDefault();
+        if (typeof openCmdk === 'function') {
+          if (cmdkOpen) closeCmdk();
+          else openCmdk();
+        }
+        return;
+      }
       if (e.key === 'Escape') {
         const pr = document.getElementById('prayer-reader-backdrop');
         const cp = document.getElementById('cite-preview-popover');
         const lb = document.getElementById('lightbox-backdrop');
         const sc = document.getElementById('sharecard-backdrop');
         const tl = document.getElementById('timeline-backdrop');
-        if (pr && pr.classList.contains('open')) closePrayerReader();
+        if (cmdkOpen) closeCmdk();
+        else if (pr && pr.classList.contains('open')) closePrayerReader();
         else if (cp && cp.classList.contains('open')) closeCitePreview();
         else if (lb && lb.classList.contains('open')) lb.classList.remove('open');
         else if (sc && sc.classList.contains('open')) sc.classList.remove('open');
@@ -7268,8 +7553,13 @@
         else closeMobileDetail();
         return;
       }
-      // Flashcard keyboard shortcuts (when Flashcard modal is active & not typing in an input)
       const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+      if (e.key === '/' && !cmdkOpen && tag !== 'input' && tag !== 'textarea' && tag !== 'select' && !quizState.open) {
+        e.preventDefault();
+        if (typeof openCmdk === 'function') openCmdk();
+        return;
+      }
+      // Flashcard keyboard shortcuts (when Flashcard modal is active & not typing in an input)
       if (quizState.open && studyState.mode === 'flashcard' && tag !== 'input' && tag !== 'textarea' && tag !== 'select') {
         if (e.code === 'Space') {
           e.preventDefault();
@@ -7317,7 +7607,7 @@
       const height = el.clientHeight || 300;
       const MAP_REGION_BOUNDS = {
         all: { minLon: 101.6, maxLon: 115.6, minLat: 8.0, maxLat: 23.6 },
-        bac: { minLon: 101.6, maxLon: 109.6, minLat: 19.2, maxLat: 23.7 },
+        bac: { minLon: 101.5, maxLon: 110.4, minLat: 19.2, maxLat: 23.85 },
         trung: { minLon: 105.4, maxLon: 113.5, minLat: 10.6, maxLat: 19.6 },
         'tay-nguyen': { minLon: 106.4, maxLon: 109.6, minLat: 11.2, maxLat: 15.6 },
         nam: { minLon: 103.5, maxLon: 112.5, minLat: 8.2, maxLat: 12.2 }
@@ -7377,41 +7667,59 @@
         return `<g>${dots}<text x="${lx.toFixed(1)}" y="${(ly + 10).toFixed(1)}" text-anchor="middle" font-size="8.5" font-style="italic" fill="${seaLabelColor}">${a.name}</text></g>`;
       }).join('');
 
-      // Đợt 14 (v6.4.1): Smart 6-slot label de-collision so 23 hubs never overlap
+      // Gói C (v6.8.0): Smart 12-slot collision solver + dot obstacles + leader lines
+      const dotBoxes = visibleHubs.map(h => {
+        const [hx, hy] = project(h.coords);
+        const r = h.id === activeHubId ? 8 : 5.5;
+        return { id: h.id, x0: hx - r, y0: hy - r, x1: hx + r, y1: hy + r };
+      });
       const placedBoxes = [];
-      const overlaps = (b) => {
-        if (b.x0 < 4 || b.x1 > width - 4 || b.y0 < 8 || b.y1 > height - 4) return true;
+      const overlaps = (b, ownerId) => {
+        if (b.x0 < 5 || b.x1 > width - 5 || b.y0 < 10 || b.y1 > height - 5) return true;
+        for (const d of dotBoxes) {
+          if (d.id === ownerId) continue;
+          if (!(b.x1 + 2 < d.x0 || b.x0 - 2 > d.x1 || b.y1 + 1.5 < d.y0 || b.y0 - 1.5 > d.y1)) return true;
+        }
         for (const p of placedBoxes) {
           if (!(b.x1 + 3 < p.x0 || b.x0 - 3 > p.x1 || b.y1 + 2 < p.y0 || b.y0 - 2 > p.y1)) return true;
         }
         return false;
       };
 
-      // Prioritize active hub first so its label is always guaranteed visible
       const orderedHubs = [...visibleHubs].sort((a, b) => (b.id === activeHubId ? 1 : 0) - (a.id === activeHubId ? 1 : 0));
       const labelPlan = {};
 
       for (const hub of orderedHubs) {
         const [px, py] = project(hub.coords);
-        const estW = Math.max(40, hub.name.length * 5.9);
-        const estH = 11.5;
+        const estW = Math.max(40, hub.name.length * 5.65);
+        const mkBox = (dx, dy, anchor) => {
+          const x0 = anchor === 'start' ? px + dx : (anchor === 'end' ? px + dx - estW : px + dx - estW / 2);
+          return { x0, y0: py + dy - 9.5, x1: x0 + estW, y1: py + dy + 2.5 };
+        };
         const candidates = [
-          { dx: 8.5, dy: 3.5, anchor: 'start', box: { x0: px + 8, y0: py - 7, x1: px + 8 + estW, y1: py + 4.5 } },
-          { dx: -8.5, dy: 3.5, anchor: 'end', box: { x0: px - 8 - estW, y0: py - 7, x1: px - 8, y1: py + 4.5 } },
-          { dx: 0, dy: -9.5, anchor: 'middle', box: { x0: px - estW / 2, y0: py - 19, x1: px + estW / 2, y1: py - 7.5 } },
-          { dx: 0, dy: 15.5, anchor: 'middle', box: { x0: px - estW / 2, y0: py + 6, x1: px + estW / 2, y1: py + 17.5 } },
-          { dx: 7, dy: -8, anchor: 'start', box: { x0: px + 6, y0: py - 17, x1: px + 6 + estW, y1: py - 5.5 } },
-          { dx: -7, dy: 14, anchor: 'end', box: { x0: px - 6 - estW, y0: py + 4, x1: px - 6, y1: py + 15.5 } }
-        ];
+          // Close slots (no leader line)
+          { dx: 8.5, dy: 3.5, anchor: 'start', leader: false },
+          { dx: -8.5, dy: 3.5, anchor: 'end', leader: false },
+          { dx: 0, dy: -9.5, anchor: 'middle', leader: false },
+          { dx: 0, dy: 16, anchor: 'middle', leader: false },
+          { dx: 8, dy: -8, anchor: 'start', leader: false },
+          { dx: -8, dy: 14, anchor: 'end', leader: false },
+          // Extended leader-line slots for dense clusters like Hà Nội / Bắc Ninh / Phú Thọ
+          { dx: 22, dy: 14, anchor: 'start', leader: true },
+          { dx: -22, dy: 14, anchor: 'end', leader: true },
+          { dx: 22, dy: -16, anchor: 'start', leader: true },
+          { dx: -22, dy: -16, anchor: 'end', leader: true },
+          { dx: 26, dy: 3, anchor: 'start', leader: true },
+          { dx: -26, dy: 3, anchor: 'end', leader: true }
+        ].map(c => ({ ...c, box: mkBox(c.dx, c.dy, c.anchor) }));
         let chosen = null;
         for (const c of candidates) {
-          if (!overlaps(c.box)) {
+          if (!overlaps(c.box, hub.id)) {
             chosen = c;
             placedBoxes.push(c.box);
             break;
           }
         }
-        // Always show label for active hub even if tight
         if (!chosen && hub.id === activeHubId) {
           chosen = candidates[0];
           placedBoxes.push(chosen.box);
@@ -7427,11 +7735,14 @@
           ? `<circle r="11.5" fill="${state.darkMode ? 'rgba(255,69,58,0.25)' : 'rgba(185,28,28,0.20)'}" />`
           : '';
         const plan = labelPlan[hub.id];
+        const leaderSvg = (plan && plan.leader)
+          ? `<line class="map-leader-line" x1="0" y1="0" x2="${plan.dx + (plan.anchor === 'start' ? -2 : 2)}" y2="${plan.dy - 3}" />`
+          : '';
         const labelSvg = plan
-          ? `<text class="map-pin-label" x="${plan.dx}" y="${plan.dy}" text-anchor="${plan.anchor}" style="${isActive ? 'font-weight:700;' : ''}">${hub.name}</text>`
+          ? `${leaderSvg}<text class="map-pin-label" x="${plan.dx}" y="${plan.dy}" text-anchor="${plan.anchor}" style="${isActive ? 'font-weight:700;' : ''}">${hub.name}</text>`
           : '';
         return `<g transform="translate(${px.toFixed(1)}, ${py.toFixed(1)})" data-select-hub="${hub.id}" style="cursor:pointer;">
-          <title>${hub.name} — ${hub.label}</title>
+          <title>${hub.name} — ${hub.label} (${hub.customIds.length} phong tục)</title>
           ${ring}
           <circle class="map-pin-circle" r="${isActive ? 6.2 : 4.2}" fill="${fill}" stroke="#FFFFFF" stroke-width="1.5" />
           ${labelSvg}
@@ -7566,6 +7877,222 @@
     });
 
 
+
+
+    // =========================================================================
+    // GÓI C (v6.8.0): Global Command Palette (Cmd/Ctrl+K or /) & Mobile Swipes
+    // =========================================================================
+    const cmdkBackdropEl = document.getElementById('cmdk-backdrop');
+    const cmdkInputEl = document.getElementById('cmdk-input');
+    const cmdkResultsEl = document.getElementById('cmdk-results');
+    const cmdkCountEl = document.getElementById('cmdk-count');
+    let cmdkItems = [];
+    let cmdkActiveIdx = 0;
+
+    function openCmdk() {
+      if (!cmdkBackdropEl || !cmdkInputEl) return;
+      cmdkBackdropEl.classList.add('open');
+      cmdkInputEl.value = '';
+      renderCmdkResults('');
+      setTimeout(() => { cmdkInputEl.focus(); }, 30);
+      safeCreateIcons();
+    }
+    function closeCmdk() {
+      if (!cmdkBackdropEl) return;
+      cmdkBackdropEl.classList.remove('open');
+    }
+    function renderCmdkResults(rawQ) {
+      if (!cmdkResultsEl) return;
+      const q = normalizeVi(rawQ || '');
+      const groups = [];
+
+      // 1. Customs
+      const matchedCustoms = CUSTOMS.filter(c => {
+        if (!q) return true;
+        return normalizeVi(c.title + ' ' + c.subtitle + ' ' + (c.lunarTime || '') + ' ' + (c.tags || []).join(' ')).includes(q);
+      }).slice(0, q ? 8 : 6);
+      if (matchedCustoms.length) {
+        groups.push({ label: 'Phong tục', items: matchedCustoms.map(c => ({
+          type: 'custom', id: c.id, title: c.title, sub: c.lunarTime || c.subtitle, badge: getCategoryMeta(c.category).name, icon: c.icon || 'book-open'
+        })) });
+      }
+
+      // 2. Prayers (only when searching or 2 quick suggestions)
+      const prayerKeys = typeof CUSTOM_PRAYERS !== 'undefined' ? Object.keys(CUSTOM_PRAYERS) : [];
+      const matchedPrayers = prayerKeys.map(cid => {
+        const p = CUSTOM_PRAYERS[cid];
+        const c = CUSTOMS.find(x => x.id === cid);
+        return { cid, p, c };
+      }).filter(({ p, c }) => {
+        if (!p || !c) return false;
+        if (!q) return false;
+        return normalizeVi(p.title + ' ' + c.title + ' van khan').includes(q);
+      }).slice(0, 4);
+      if (matchedPrayers.length) {
+        groups.push({ label: 'Văn khấn cổ truyền', items: matchedPrayers.map(({ cid, p, c }) => ({
+          type: 'prayer', id: cid, title: p.title, sub: c.title, badge: 'Văn khấn', icon: 'scroll-text'
+        })) });
+      }
+
+      // 3. Glossary terms
+      const gKeys = typeof GLOSSARY !== 'undefined' ? Object.keys(GLOSSARY) : [];
+      const matchedGloss = gKeys.filter(k => {
+        if (!q) return false;
+        const entry = GLOSSARY[k];
+        const def = typeof entry === 'string' ? entry : ((entry && entry.def) || '');
+        return normalizeVi(k + ' ' + def).includes(q);
+      }).slice(0, 5);
+      if (matchedGloss.length) {
+        groups.push({ label: 'Thuật ngữ cổ', items: matchedGloss.map(term => {
+          const entry = GLOSSARY[term];
+          const tag = (entry && typeof entry === 'object' && entry.tag) ? entry.tag : 'Thuật ngữ';
+          return { type: 'glossary', id: term, title: term, sub: (entry && entry.def) || '', badge: tag, icon: 'book-marked' };
+        }) });
+      }
+
+      // 4. Sources
+      const matchedSources = Object.values(SOURCES || {}).filter(s => {
+        if (!q) return false;
+        return normalizeVi((s.title || '') + ' ' + (s.author || '') + ' ' + (s.shortTitle || '')).includes(q);
+      }).slice(0, 4);
+      if (matchedSources.length) {
+        groups.push({ label: 'Nguồn học thuật', items: matchedSources.map(s => ({
+          type: 'source', id: s.id, title: s.title, sub: s.author || s.publication || '', badge: 'Nguồn', icon: 'book-open-check'
+        })) });
+      }
+
+      cmdkItems = [];
+      let html = '';
+      if (!groups.length) {
+        html = '<div class="p-8 text-center text-xs" style="color: var(--ios-secondary);">Không tìm thấy kết quả phù hợp. Thử từ khóa khác như “Tết”, “giỗ”, “trầu cau” hoặc “Hùng Vương”.</div>';
+      } else {
+        for (const g of groups) {
+          html += '<div class="cmdk-group-lbl">' + escapeHtml(g.label) + '</div>';
+          for (const it of g.items) {
+            const idx = cmdkItems.length;
+            cmdkItems.push(it);
+            html += '<button type="button" class="cmdk-item' + (idx === 0 ? ' active' : '') + '" data-cmdk-idx="' + idx + '" role="option">' +
+              '<span class="ios-squircle shrink-0" style="width: 30px; height: 30px; background: var(--ios-fill); color: var(--ios-tint);"><i data-lucide="' + escapeHtml(it.icon) + '" class="w-3.5 h-3.5"></i></span>' +
+              '<div class="min-w-0 flex-1">' +
+                '<div class="text-[13.5px] font-semibold truncate">' + escapeHtml(it.title) + '</div>' +
+                '<div class="text-[11.5px] truncate" style="color: var(--ios-secondary);">' + escapeHtml(it.sub) + '</div>' +
+              '</div>' +
+              '<span class="cmdk-item-badge">' + escapeHtml(it.badge) + '</span>' +
+            '</button>';
+          }
+        }
+      }
+      cmdkActiveIdx = 0;
+      cmdkResultsEl.innerHTML = html;
+      if (cmdkCountEl) cmdkCountEl.textContent = cmdkItems.length + ' kết quả';
+      safeCreateIcons();
+    }
+    function activateCmdkItem(idx) {
+      const it = cmdkItems[idx];
+      if (!it) return;
+      closeCmdk();
+      if (it.type === 'custom') {
+        openCustom(it.id);
+      } else if (it.type === 'prayer') {
+        openCustom(it.id);
+        setTimeout(() => {
+          const sec = document.getElementById('sec-prayer');
+          if (sec) {
+            const det = sec.querySelector('details');
+            if (det) det.open = true;
+            sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }, 80);
+      } else if (it.type === 'glossary') {
+        openGlossaryTerm(it.id);
+      } else if (it.type === 'source') {
+        state.activeTab = 'sources';
+        renderSidebar();
+        closeMobileDetail();
+      }
+    }
+    const btnOpenCmdk = document.getElementById('btn-open-cmdk');
+    if (btnOpenCmdk) btnOpenCmdk.addEventListener('click', openCmdk);
+    const btnCloseCmdk = document.getElementById('btn-close-cmdk');
+    if (btnCloseCmdk) btnCloseCmdk.addEventListener('click', closeCmdk);
+    if (cmdkBackdropEl) {
+      cmdkBackdropEl.addEventListener('click', e => {
+        if (e.target === cmdkBackdropEl) { closeCmdk(); return; }
+        const itemBtn = e.target.closest('[data-cmdk-idx]');
+        if (itemBtn) activateCmdkItem(parseInt(itemBtn.dataset.cmdkIdx, 10));
+      });
+    }
+    if (cmdkInputEl) {
+      cmdkInputEl.addEventListener('input', e => renderCmdkResults(e.target.value));
+      cmdkInputEl.addEventListener('keydown', e => {
+        if (!cmdkItems.length) return;
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          cmdkActiveIdx = (cmdkActiveIdx + 1) % cmdkItems.length;
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          cmdkActiveIdx = (cmdkActiveIdx - 1 + cmdkItems.length) % cmdkItems.length;
+        } else if (e.key === 'Enter') {
+          e.preventDefault();
+          activateCmdkItem(cmdkActiveIdx);
+          return;
+        } else {
+          return;
+        }
+        cmdkResultsEl.querySelectorAll('.cmdk-item').forEach((el, i) => {
+          el.classList.toggle('active', i === cmdkActiveIdx);
+          if (i === cmdkActiveIdx) el.scrollIntoView({ block: 'nearest' });
+        });
+      });
+    }
+
+    // Mobile Swipe Gestures: Flashcard horizontal swipe + Lightbox vertical swipe-down
+    (function initMobileSwipes() {
+      let fcStartX = 0, fcStartY = 0, fcTracking = false;
+      const _qbEl = document.getElementById('quiz-body');
+      if (_qbEl) {
+        _qbEl.addEventListener('touchstart', e => {
+          if (typeof studyState === 'undefined' || studyState.mode !== 'flashcard' || e.touches.length !== 1) return;
+          if (!e.target.closest('.fc-scene')) return;
+          fcStartX = e.touches[0].clientX;
+          fcStartY = e.touches[0].clientY;
+          fcTracking = true;
+        }, { passive: true });
+        _qbEl.addEventListener('touchend', e => {
+          if (!fcTracking || e.changedTouches.length !== 1) return;
+          fcTracking = false;
+          const dx = e.changedTouches[0].clientX - fcStartX;
+          const dy = Math.abs(e.changedTouches[0].clientY - fcStartY);
+          if (Math.abs(dx) > 52 && dy < 44 && typeof studyState !== 'undefined' && studyState.fcKeys.length) {
+            studyState.fcIndex = dx < 0
+              ? (studyState.fcIndex + 1) % studyState.fcKeys.length
+              : (studyState.fcIndex - 1 + studyState.fcKeys.length) % studyState.fcKeys.length;
+            studyState.fcFlipped = false;
+            renderFlashcardMode();
+          }
+        }, { passive: true });
+      }
+
+      const lbEl = document.getElementById('lightbox-backdrop');
+      if (lbEl) {
+        let lbStartY = 0, lbStartX = 0, lbTracking = false;
+        lbEl.addEventListener('touchstart', e => {
+          if (e.touches.length !== 1) return;
+          lbStartY = e.touches[0].clientY;
+          lbStartX = e.touches[0].clientX;
+          lbTracking = true;
+        }, { passive: true });
+        lbEl.addEventListener('touchend', e => {
+          if (!lbTracking || e.changedTouches.length !== 1) return;
+          lbTracking = false;
+          const dy = e.changedTouches[0].clientY - lbStartY;
+          const dx = Math.abs(e.changedTouches[0].clientX - lbStartX);
+          if (dy > 75 && dx < 60) {
+            lbEl.classList.remove('open');
+          }
+        }, { passive: true });
+      }
+    })();
 
     // =========================================================================
     // GÓI A + B (v6.7.0): Footnote Preview, Jump Indicator, Back-to-Top & Prayer Reader
@@ -9890,6 +10417,16 @@
         muted: '#A3BCB5',
         sealBg: '#9E3A2A',
         sealText: '#F7F2E7'
+      },
+      'toi-gian': {
+        bg: '#FFFFFF',
+        frame: '#265955',
+        accent: '#265955',
+        title: '#1C1917',
+        body: '#292524',
+        muted: '#78716C',
+        sealBg: '#265955',
+        sealText: '#FFFFFF'
       }
     };
 
@@ -9899,6 +10436,8 @@
 
     function buildQuotesForCustom(custom) {
       const list = [];
+      const extra = typeof CUSTOM_MONOGRAPH_EXTRAS !== 'undefined' ? CUSTOM_MONOGRAPH_EXTRAS[custom.id] : null;
+      if (extra && extra.folkQuote && extra.folkQuote.verse) list.push(extra.folkQuote.verse);
       if (custom.subtitle) list.push(custom.subtitle);
       if (custom.summary) list.push(custom.summary);
       if (custom.myth && custom.myth.reality) list.push(custom.myth.reality);
@@ -10067,6 +10606,7 @@
         const tBtn = e.target.closest('[data-sc-theme]');
         if (tBtn) {
           scActiveTheme = tBtn.dataset.scTheme;
+          sharecardBackdropEl.querySelectorAll('.sc-theme-btn').forEach(b => b.classList.toggle('active', b === tBtn));
           drawShareCard();
         }
       });
