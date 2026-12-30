@@ -1,5 +1,5 @@
-// Nếp Việt PWA Service Worker — v9.3.0 (Offline-First + 72 Customs)
-const CACHE_NAME = 'nep-viet-v9.3.0';
+// Nếp Việt PWA Service Worker — v13.5.0 (Offline-First · 120 Customs · 65 Prayers · 8 Life Events · 18 Feasts · 24 Comparisons · 200 Quizzes · 200 Glossary · 8 Podcasts · 140 Photos · 360 Proverbs)
+const CACHE_NAME = 'nep-viet-v13.5.0';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -8,6 +8,18 @@ const PRECACHE_ASSETS = [
   "./lucide-lite.js",
   "./vn-map.js",
   "./data/nepviet-data.js",
+  "./js/nepviet-core.js",
+  "./js/nepviet-heritage-tools.js",
+  "./js/nepviet-gallery-ics.js",
+  "./js/nepviet-features.js",
+  "./js/nepviet-family-tree.js",
+  "./js/nepviet-feast.js",
+  "./js/nepviet-solar-terms.js",
+  "./js/nepviet-audio-collections.js",
+  "./js/nepviet-life-events.js",
+  "./js/nepviet-proverbs-hub.js",
+  "./js/nepviet-perf-cache.js",
+  "./js/nepviet-a11y-polish.js",
   "./fonts/be-vietnam-pro-latin-400-italic.woff2",
   "./fonts/be-vietnam-pro-latin-400.woff2",
   "./fonts/be-vietnam-pro-latin-500.woff2",
@@ -143,7 +155,37 @@ const PRECACHE_ASSETS = [
   "./photos/le-hoi-den-tran-khai-an.webp",
   "./photos/nghe-lam-tuong-ban-hung-yen.webp",
   "./photos/van-hoa-bun-bo-hue.webp",
-  "./photos/le-hoi-chua-huong.webp"
+  "./photos/le-hoi-chua-huong.webp",
+  "./photos/le-cung-giao-thua.webp",
+  "./photos/tuc-cung-ram-mung-mot.webp",
+  "./photos/le-hoi-phu-day-nam-dinh.webp",
+  "./photos/tuc-hai-loc-dau-xuan.webp",
+  "./photos/tuc-lai-mat-sau-cuoi.webp",
+  "./photos/tuc-nhap-hoc-le-khai-tam.webp",
+  "./photos/tuc-thuong-luong-mung-nha-moi.webp",
+  "./photos/le-hoi-yen-tu-quang-ninh.webp",
+  "./photos/le-hoi-nghinh-ong-can-gio.webp",
+  "./photos/van-hoa-banh-mi-viet-nam.webp",
+  "./photos/van-hoa-com-tam-sai-gon.webp",
+  "./photos/nghe-cham-bac-dong-xam.webp",
+  "./photos/nghe-non-ngua-phu-gia.webp",
+  "./photos/nghe-banh-tet-tra-cuon.webp",
+  "./photos/mua-roi-can-dan-gian.webp",
+  "./photos/ho-khoan-le-thuy.webp",
+  "./photos/gom-bat-trang-men-lam-can-canh.webp",
+  "./photos/cham-bac-dong-xam-can-canh.webp",
+  "./photos/lua-van-phuc-hoa-van-can-canh.webp",
+  "./photos/ao-dai-ngu-than-khuy-nut-can-canh.webp",
+  "./photos/tra-sen-tay-ho-am-tu-sa-can-canh.webp",
+  "./photos/tranh-dong-ho-ban-khac-go-can-canh.webp",
+  "./photos/banh-mi-viet-nam-nhan-can-canh.webp",
+  "./photos/mam-cung-giao-thua-can-canh.webp",
+  "./photos/mung-tho-tra-dao-can-canh.webp",
+  "./photos/doan-ngo-ruou-nep-banh-tro-can-canh.webp",
+  "./photos/non-la-bai-tho-hue-can-canh.webp",
+  "./photos/com-lang-vong-la-sen-can-canh.webp",
+  "./photos/pho-ha-noi-nuoc-dung-can-canh.webp",
+  "./photos/trung-thu-den-ong-sao-banh-nuong-can-canh.webp"
 ];
 
 self.addEventListener('install', (event) => {
@@ -188,7 +230,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   event.respondWith(
-    caches.match(req).then((cached) => {
+    caches.match(req, { ignoreSearch: true }).then((cached) => {
       if (cached) return cached;
       return fetch(req).then((resp) => {
         if (resp && resp.ok) {
@@ -196,7 +238,23 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((c) => c.put(req, clone));
         }
         return resp;
-      });
+      }).catch(() => caches.match('./index.html'));
     })
   );
+});
+
+self.addEventListener('message', (event) => {
+  const data = event && event.data;
+  if (!data || !data.type) return;
+  if (data.type === 'WARM_CACHE') {
+    event.waitUntil(
+      caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_ASSETS)).catch(() => {})
+    );
+  } else if (data.type === 'PRUNE_OLD_CACHES') {
+    event.waitUntil(
+      caches.keys().then((keys) => Promise.all(
+        keys.filter((k) => k.startsWith('nep-viet-') && k !== CACHE_NAME).map((k) => caches.delete(k))
+      )).catch(() => {})
+    );
+  }
 });

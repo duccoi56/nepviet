@@ -4023,3 +4023,2237 @@ window.NEPVIET_DATA.CUSTOM_EXTRA_PHOTOS = {"tet-nguyen-dan": [{"src": "./photos/
     }
   }
 })();
+
+
+/* === ĐỢT U (v10.0.0): CỘT MỐC 120 PHONG TỤC & CÂN BẰNG 7 NHÓM === */
+(function () {
+  const d = window.NEPVIET_DATA;
+  const p = {"sources": {"bvhttdl-phuday-yentu": {"id": "bvhttdl-phuday-yentu", "shortTitle": "Bộ VHTTDL — Di sản Lễ hội Phủ Dầy (2013) & Quần thể Yên Tử", "author": "Bộ Văn hóa, Thể thao và Du lịch", "title": "Hồ sơ Di sản văn hóa phi vật thể quốc gia Lễ hội Phủ Dầy & Quần thể di tích danh thắng Yên Tử – Trúc Lâm", "publication": "Cục Di sản văn hóa (dsvh.gov.vn), Hà Nội.", "type": "Hồ sơ Di sản Quốc gia", "sourceGroup": "di-san", "summary": "Ghi nhận giá trị tín ngưỡng thờ Thánh Mẫu Liễu Hạnh tại Phủ Dầy và truyền thống Thiền phái Trúc Lâm do Phật hoàng Trần Nhân Tông sáng lập tại Yên Tử."}, "bvhttdl-nghinhong-cangio": {"id": "bvhttdl-nghinhong-cangio", "shortTitle": "Bộ VHTTDL (2013) — Di sản Lễ hội Nghinh Ông Cần Giờ", "author": "Bộ Văn hóa, Thể thao và Du lịch", "title": "Quyết định ghi danh Lễ hội Nghinh Ông Cần Giờ (TP. Hồ Chí Minh) vào Danh mục Di sản văn hóa phi vật thể quốc gia", "publication": "Ban hành năm 2013; tư liệu Bảo tàng TP. Hồ Chí Minh.", "type": "Hồ sơ Di sản Quốc gia", "sourceGroup": "di-san", "summary": "Hồ sơ di sản về nghi thức rước Thủy tướng trên biển Rằm tháng Tám và sinh hoạt văn hóa ngư dân vùng biển Cần Giờ."}, "bvhttdl-hokhoan-roican": {"id": "bvhttdl-hokhoan-roican", "shortTitle": "Bộ VHTTDL — Di sản Hò khoan Lệ Thủy (2017) & Múa Rối Cạn", "author": "Bộ Văn hóa, Thể thao và Du lịch & Viện Âm nhạc", "title": "Hồ sơ Di sản văn hóa phi vật thể quốc gia Hò khoan Lệ Thủy (Quảng Bình) & Khảo cứu Múa Rối Cạn dân gian Việt Nam", "publication": "Cục Di sản văn hóa & NXB Sân khấu, Hà Nội.", "type": "Hồ sơ Di sản Quốc gia", "sourceGroup": "di-san", "summary": "Hệ thống hóa 9 mái Hò khoan sông Kiến Giang cùng kỹ thuật điêu khắc và điều khiển quân rối que – rối dây truyền thống Bắc Bộ."}, "bvhttdl-langnghe-v10": {"id": "bvhttdl-langnghe-v10", "shortTitle": "Bộ VHTTDL — Di sản Chạm bạc Đồng Xâm, Nón ngựa Phú Gia & Bánh tét Trà Cuôn", "author": "Bộ Văn hóa, Thể thao và Du lịch", "title": "Hồ sơ Di sản văn hóa phi vật thể quốc gia Nghề chạm bạc Đồng Xâm (2014), Nghề làm Nón ngựa Phú Gia (2024) & Nghề Bánh tét Trà Cuôn", "publication": "Cục Di sản văn hóa & Sở VHTTDL các địa phương.", "type": "Hồ sơ Di sản Quốc gia", "sourceGroup": "di-san", "summary": "Tư liệu chi tiết về kỹ thuật chạm thúc bạc trên bàn nhựa thông, kết cấu 10 lớp của Nón ngựa đất võ và bí quyết nhuộm xanh tự nhiên Bánh tét Trà Cuôn."}, "vhtt-amthuc-duongpho": {"id": "vhtt-amthuc-duongpho", "shortTitle": "Hội Văn hóa Ẩm thực Việt Nam — Bánh mì & Cơm tấm Sài Gòn", "author": "Hội Văn hóa Ẩm thực Việt Nam & Khảo cứu Đô thị Nam Bộ", "title": "Từ điển Ẩm thực Việt Nam: Hành trình bản địa hóa Bánh mì Việt & Văn hóa Cơm tấm Sài Gòn", "publication": "NXB Tổng hợp TP. Hồ Chí Minh & Oxford English Dictionary (mục từ 'banh mi', 2011).", "type": "Khảo cứu Ẩm thực", "sourceGroup": "khao-cuu", "summary": "Phân tích quá trình tiếp biến sáng tạo biến bánh mì phương Tây thành biểu tượng ẩm thực Việt toàn cầu và sự hình thành văn hóa Cơm tấm bình dân đất Sài Gòn."}, "tvh-giale-cotruyen": {"id": "tvh-giale-cotruyen", "shortTitle": "Nghi lễ Gia đình & Kiến trúc Cổ truyền Việt Nam (Viện Nghiên cứu Văn hóa)", "author": "Viện Nghiên cứu Văn hóa — Viện Hàn lâm KHXH Việt Nam", "title": "Tục cúng Sóc – Vọng, Lễ Trừ tịch, Lễ Thượng lương & Truyền thống Khai tâm nhập học của người Việt", "publication": "NXB Khoa học Xã hội, Hà Nội.", "type": "Khảo cứu Học thuật", "sourceGroup": "khao-cuu", "summary": "Hệ thống hóa các nghi thức tâm linh thường nhật và vòng đời của gia đình Việt từ thời điểm Giao thừa đến lễ Lại mặt, Khai tâm và Thượng lương."}}, "customs": [{"id": "le-cung-giao-thua", "title": "Lễ cúng Giao thừa (Trừ tịch)", "subtitle": "Nghi thức tiễn cựu nghênh tân ngoài trời và trong nhà đúng giờ Tý", "category": "tin-nguong", "lunarTime": "Đêm 30 (hoặc 29) tháng Chạp · 23h00 – 01h00", "icon": "flame", "summary": "Nghi lễ thiêng liêng nhất trong đêm chuyển giao năm cũ sang năm mới, gồm hai mâm lễ cúng ngoài trời tiễn vị Hành khiển cũ – đón vị mới và cúng trong nhà kính cáo gia tiên.", "sections": [{"heading": "Ý nghĩa Trừ tịch và nghi thức cúng ngoài trời", "paragraphs": [{"text": "Giao thừa (còn gọi là Lễ Trừ tịch — xua đi điều cũ kỹ để đón vận mới) diễn ra vào đúng giờ Chính Tý đêm cuối năm. Theo tín ngưỡng dân gian, mỗi năm có một vị Quan Hành khiển và Phán quan trông coi việc nhân gian, nên gia chủ bày mâm lễ ngoài trời để tiễn vị cũ và nghênh đón vị mới.", "cites": ["pkb-1915", "tvh-giale-cotruyen"]}, {"text": "Lễ vật cúng ngoài trời truyền thống thường có gà trống hoa luộc ngậm hoa hồng (hoặc thủ lợn), xôi gấc, bánh chưng/bánh tét, trầu cau, rượu trà, hoa quả và đèn nến sáng rực giữa sân hoặc ban công.", "cites": ["nt-1970", "tvh-giale-cotruyen"]}]}, {"heading": "Lễ cúng trong nhà và khoảnh khắc sum vầy đầu năm", "paragraphs": [{"text": "Sau khi hoàn tất lễ ngoài trời, gia chủ bước vào nhà thắp hương bàn thờ Thổ công và Gia tiên, kính mời tổ tiên về chứng giám lòng thành và phù hộ cho con cháu một năm mới bình an, hòa thuận.", "cites": ["pkb-1915", "ta-1997"]}, {"text": "Ngay sau tuần hương Giao thừa là giây phút ấm áp nhất: cả gia đình quây quần nâng chén rượu xuân, con cháu chúc thọ ông bà cha mẹ và đón nhận phong bao lì xì đỏ thắm.", "cites": ["tvh-giale-cotruyen"]}]}], "ritualSteps": ["Chuẩn bị sạch sẽ hai mâm lễ (ngoài trời và trong nhà) trước 23h30 đêm 30 Tết.", "Đúng khoảnh khắc Giao thừa, thắp đèn nến và hương tại bàn lễ ngoài trời, đọc văn khấn tiễn cựu nghênh tân.", "Vào trong nhà thắp hương bàn thờ Gia tiên và Thổ công, khấn nguyện một năm mới an khang.", "Đợi hương tàn bớt thì hóa sớ (nếu có), hạ lễ và cả nhà chúc Tết, mừng tuổi nhau."], "regional": {"bac": "Chuộng gà trống luộc cánh tiên ngậm hoa hồng, bánh chưng xanh, xôi gấc đỏ và giò lụa.", "trung": "Bày biện tinh tế, nhiều gia đình cúng thêm bánh tét, nem chua, tré và giữ lễ nghi trang trọng.", "nam": "Mâm lễ ngoài trời thường có dừa tươi, mâm ngũ quả cầu – dừa – đủ – xoài, bánh tét và trà rượu phóng khoáng."}, "pastVsPresent": {"past": "Nhà nào cũng đặt bàn hương án giữa sân gạch rộng, đốt pháo nổ giòn giã ngay sau hồi trống Giao thừa.", "present": "Các gia đình chung cư đô thị bày mâm lễ gọn gàng ngoài ban công hoặc cúng tập trung tại bàn thờ chính trong nhà, chú trọng sự ấm cúng và an toàn phòng cháy."}, "myth": {"claim": "Nếu không có sân rộng để bày mâm cúng ngoài trời thì không được làm lễ Giao thừa.", "reality": "Cốt lõi của lễ Giao thừa là lòng thành kính tri ân trời đất và tổ tiên; các gia đình ở căn hộ hoàn toàn có thể mở cửa sổ/ban công hướng ra ngoài trời để hành lễ trang nghiêm.", "cites": ["tvh-giale-cotruyen"]}, "references": [{"sourceId": "pkb-1915", "chapter": "Chương Tiết lễ — Lễ Trừ tịch", "detail": "Mô tả lễ cúng Giao thừa và tục tiễn cựu nghênh tân của người Việt."}, {"sourceId": "tvh-giale-cotruyen", "chapter": "Nghi lễ đêm Giao thừa", "detail": "Phân biệt ý nghĩa mâm cúng ngoài trời và mâm cúng gia tiên trong nhà."}], "tags": ["Toàn quốc", "Mùa Xuân", "Gia lễ"]}, {"id": "tuc-cung-ram-mung-mot", "title": "Tục cúng Rằm & Mùng Một (Sóc – Vọng)", "subtitle": "Nếp sống hướng về cội nguồn theo chu kỳ trăng tròn – trăng non mỗi tháng", "category": "tin-nguong", "lunarTime": "Mùng 1 & Ngày 15 Âm lịch hằng tháng", "icon": "moon", "summary": "Thói quen tâm linh dung dị mà bền bỉ nhất trong mỗi gia đình Việt, dâng hương hoa trà quả vào ngày đầu tháng (Sóc) và giữa tháng (Vọng) để nhắc nhớ lòng biết ơn.", "sections": [{"heading": "Ý nghĩa chu kỳ Sóc – Vọng trong văn hóa Việt", "paragraphs": [{"text": "Theo lịch pháp cổ truyền, ngày Mùng Một gọi là ngày Sóc (khởi đầu chu kỳ mặt trăng mới), còn ngày Rằm (15 Âm lịch) gọi là ngày Vọng (trăng tròn đầy nhất). Cúng Sóc – Vọng là dịp để gia đình dừng lại giữa nhịp sống bận rộn, giữ cho bàn thờ tổ tiên luôn ấm khói hương.", "cites": ["pkb-1915", "tvh-giale-cotruyen"]}, {"text": "Người Việt có câu \"Lễ quanh năm không bằng Rằm tháng Giêng\", nhưng trong suốt 12 tháng, lễ Rằm và Mùng Một thường ngày đều đề cao sự thanh tịnh, giản dị chứ không đòi hỏi mâm cao cỗ đầy.", "cites": ["nt-1970"]}]}, {"heading": "Lễ vật thanh tịnh và nếp giữ nhà sạch đẹp", "paragraphs": [{"text": "Mâm lễ thường kỳ chỉ cần hương thơm, hoa tươi theo mùa (hoa cúc, hoa sen, hoa huệ), đĩa trái cây sạch, chén nước trong, đĩa trầu cau hoặc ấm trà nóng. Gia đình nào có điều kiện hoặc vào các kỳ Rằm lớn (Tháng Giêng, Tháng Bảy) mới chuẩn bị thêm mâm cơm chay hoặc mặn.", "cites": ["tvh-giale-cotruyen", "ta-1997"]}, {"text": "Trước khi thắp hương, gia chủ lau dọn bàn thờ sạch sẽ, thay nước mới và ăn mặc chỉnh tề — coi đây là bài học tự nhiên dạy con trẻ sự ngăn nắp và hiếu kính.", "cites": ["tvh-giale-cotruyen"]}]}], "ritualSteps": ["Lau dọn bàn thờ gọn gàng, thay nước sạch trong chén thờ và cắm bình hoa tươi mới.", "Bày lễ vật thanh tịnh (trái cây theo mùa, trầu cau, bánh kẹo hoặc chén trà nóng).", "Thắp số nén hương lẻ (1 hoặc 3 nén), thành tâm khấn cáo gia tiên và Thổ công cầu gia đạo bình an.", "Đợi hương tàn thì thụ lộc trái cây cùng cả gia đình."], "regional": {"bac": "Thường bày hoa cúc vàng hoặc hoa huệ trắng, trầu cau têm sẵn và chén nước lọc thanh khiết.", "trung": "Nhiều gia đình kết hợp ăn chay ngày Mùng Một và ngày Rằm, dâng trà và trái cây vườn nhà.", "nam": "Phổ biến nếp ăn chay kỳ 2 ngày/tháng, đi chùa lễ Phật buổi sáng và thắp hương ông bà, Ông Địa – Thần Tài tại gia."}, "pastVsPresent": {"past": "Gắn liền với nếp sinh hoạt nông nghiệp tính thời gian theo con nước và tuần trăng.", "present": "Vẫn được duy trì rộng rãi ở cả đô thị lẫn nông thôn như khoảng lặng tinh thần kết nối gia đình mỗi nửa tháng."}, "myth": {"claim": "Cúng Rằm và Mùng Một bắt buộc phải đốt thật nhiều vàng mã và làm cỗ mặn lớn mới linh ứng.", "reality": "Các sách phong tục cổ truyền đều khẳng định lễ Sóc – Vọng cốt ở hương hoa thanh tịnh và lòng thành; việc hạn chế đốt vàng mã vừa văn minh vừa giữ gìn môi trường.", "cites": ["pkb-1915", "tvh-giale-cotruyen"]}, "references": [{"sourceId": "pkb-1915", "chapter": "Chương Gia tộc — Lễ Sóc Vọng", "detail": "Trình bày nếp cúng Mùng Một và ngày Rằm thường kỳ trong gia đình Việt."}, {"sourceId": "tvh-giale-cotruyen", "chapter": "Tục cúng Sóc – Vọng", "detail": "Phân tích giá trị tinh thần và sự giản dị của lễ vật hương hoa."}], "tags": ["Toàn quốc", "Gia lễ", "Quanh năm"]}, {"id": "le-hoi-phu-day-nam-dinh", "title": "Lễ hội Phủ Dầy — Quốc Mẫu Liễu Hạnh", "subtitle": "Trung tâm hành hương lớn nhất của Tín ngưỡng thờ Mẫu Tam phủ Việt Nam", "category": "tin-nguong", "lunarTime": "Ngày 1 – 10 tháng 3 Âm lịch (Chính kỵ mùng 3/3)", "icon": "sparkles", "summary": "Đại lễ mùa xuân tại quần thể hơn 20 đền phủ, lăng tẩm vùng đất Thiên Bản xưa (Nam Định cũ), tôn vinh Thánh Mẫu Liễu Hạnh — một trong Tứ Bất Tử của tâm thức Việt.", "sections": [{"heading": "Thánh Mẫu Liễu Hạnh và quần thể di tích Phủ Dầy", "paragraphs": [{"text": "Quần thể di tích Phủ Dầy (xã Kim Thái, huyện Vụ Bản, Nam Định xưa) gắn với huyền tích giáng sinh của Công chúa Liễu Hạnh — vị Thánh Mẫu tối linh đứng đầu hệ thống Tứ phủ và là một trong \"Tứ Bất Tử\" của người Việt. Ba trung tâm lớn nhất của quần thể là Phủ Chính Tiên Hương, Phủ Vân Cát và Lăng Mẫu.", "cites": ["bvhttdl-phuday-yentu", "unesco-2016"]}, {"text": "Lễ hội Phủ Dầy được Bộ VHTTDL công nhận là Di sản văn hóa phi vật thể quốc gia năm 2013, góp phần quan trọng vào hồ sơ Thực hành Tín ngưỡng thờ Mẫu Tam phủ được UNESCO vinh danh năm 2016.", "cites": ["bvhttdl-phuday-yentu", "unesco-2016"]}]}, {"heading": "Nghi lễ rước Mẫu thỉnh kinh và nghệ thuật Kéo chữ Hoa trượng hội", "paragraphs": [{"text": "Mùa hội Phủ Dầy mở đầu bằng câu ca quen thuộc \"Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ\". Nổi bật nhất trong chuỗi lễ hội là lễ rước Mẫu thỉnh kinh từ Phủ Chính lên Chùa Báng thể hiện sự hòa hợp dung dị giữa Đạo Mẫu bản địa và Phật giáo.", "cites": ["bvhttdl-phuday-yentu", "ta-1997"]}, {"text": "Nét độc đáo hiếm có của hội Phủ Dầy là nghi thức Hoa trượng hội (Kéo chữ): hàng trăm thanh niên nam nữ cầm gậy hoa xếp thành những chữ Hán lớn mang nghĩa cầu thái bình như \"Mẫu Nghi Thiên Hạ\", \"Thiên Hạ Thái Bình\" theo nhịp trống hiệu rộn ràng.", "cites": ["bvhttdl-phuday-yentu"]}]}], "ritualSteps": ["Lễ khai hội và dâng hương tưởng niệm ngày kỵ Thánh Mẫu (mùng 3 tháng Ba Âm lịch).", "Lễ rước Mẫu thỉnh kinh trang nghiêm từ Phủ Chính Tiên Hương và Phủ Vân Cát đến chùa làng.", "Trình diễn nghệ thuật hát Chầu văn và các giá hầu thanh tịnh trong khuôn viên đền, phủ.", "Tổ chức Hoa trượng hội (Kéo chữ) cầu quốc thái dân an trên sân hội rộng lớn."], "regional": {"bac": "Là tâm điểm lớn nhất cả nước của tín ngưỡng thờ Mẫu, thu hút hàng chục vạn lượt khách hành hương mỗi độ tháng Ba.", "trung": "Kết nối tinh thần với lễ hội Điện Hòn Chén (Huế) và tín ngưỡng thờ Mẫu Thiên Y A Na.", "nam": "Gắn kết dòng chảy tôn vinh Nữ thần bảo hộ phương Nam cùng Bà Chúa Xứ núi Sam và Linh Sơn Thánh Mẫu."}, "pastVsPresent": {"past": "Người dân khắp vùng đồng bằng đi bộ hàng ngày trời về Phủ Dầy dự hội, xem kéo chữ và nghe hát văn.", "present": "Được bảo tồn bài bản trong khuôn khổ Di sản UNESCO, tăng cường quản lý văn minh lễ hội và vinh danh các nghệ nhân Chầu văn xuất sắc."}, "myth": {"claim": "Phủ Dầy chỉ là một ngôi đền duy nhất.", "reality": "Phủ Dầy là một quần thể di tích rộng lớn gồm hơn 20 công trình đền, phủ, chùa, lăng phân bố quanh xã Kim Thái, trong đó tiêu biểu nhất là Phủ Tiên Hương, Phủ Vân Cát và Lăng Mẫu.", "cites": ["bvhttdl-phuday-yentu"]}, "references": [{"sourceId": "bvhttdl-phuday-yentu", "chapter": "Hồ sơ Di sản Quốc gia Lễ hội Phủ Dầy (2013)", "detail": "Ghi nhận chuỗi nghi lễ rước Mẫu thỉnh kinh, Hoa trượng hội và giá trị cộng đồng."}, {"sourceId": "unesco-2016", "chapter": "Hồ sơ UNESCO Tín ngưỡng thờ Mẫu Tam phủ", "detail": "Xác lập vị thế trung tâm của Phủ Dầy trong thực hành thờ Mẫu Việt Nam."}], "tags": ["Di sản Quốc gia", "UNESCO", "Bắc Bộ", "Mùa Xuân"]}, {"id": "tuc-hai-loc-dau-xuan", "title": "Tục Hái lộc & Đi lễ Chùa đầu xuân", "subtitle": "Nếp du xuân cầu an và ước vọng sinh sôi nảy nở ngày đầu năm", "category": "tin-nguong", "lunarTime": "Đêm Giao thừa · Mùng 1 – Rằm tháng Giêng", "icon": "sprout", "summary": "Phong tục đẹp của người Việt mỗi dịp đầu năm mới: lên chùa lễ Phật cầu bình an cho gia đạo và đón nhận \"lộc xuân\" như biểu tượng của sức sống tươi mới.", "sections": [{"heading": "Từ chiếc lộc non đến tinh thần hướng thiện đầu năm", "paragraphs": [{"text": "Trong tiếng Việt, \"lộc\" vừa chỉ chồi non mới nhú mùa xuân, vừa đồng âm với \"phúc lộc\". Sau giờ Giao thừa hoặc sáng sớm mùng Một Tết, người Việt thường đi lễ chùa, đền gần nhà để hít thở không khí thanh tịnh, thắp nén hương cầu sức khỏe và bình an cho cả gia đình.", "cites": ["ta-1997", "tvh-giale-cotruyen"]}, {"text": "Tục lệ xưa quan niệm mang một cành lộc nhỏ từ chốn linh thiêng về đặt cạnh bàn thờ là rước sinh khí mùa xuân vào nhà. Bên cạnh đó, nhiều nơi còn có tục mua muối đầu năm (\"đầu năm mua muối, cuối năm mua vôi\") để cầu sự đậm đà, mặn nồng tình cảm.", "cites": ["nt-1970", "tvh-giale-cotruyen"]}]}, {"heading": "Hái lộc văn minh trong đời sống đương đại", "paragraphs": [{"text": "Ngày nay, tinh thần của tục hái lộc được chuyển hóa ngày càng nhân văn và xanh sạch: thay vì bẻ cành vặt lá làm hư hại cây xanh nơi sân chùa, nhiều ngôi chùa chuẩn bị sẵn các túi muối nhỏ, bao lì xì chứa câu chúc thiện lành, cuốn sách nhỏ hoặc cây giống non để Phật tử \"thỉnh lộc\".", "cites": ["tvh-giale-cotruyen"]}, {"text": "Đi lễ chùa đầu xuân nhờ vậy trở thành dịp để các thế hệ cùng diện áo dài truyền thống, vãn cảnh thanh bình và khởi đầu năm mới bằng tâm thế an nhiên.", "cites": ["tvh-giale-cotruyen"]}]}], "ritualSteps": ["Chọn trang phục kín đáo, lịch sự (thường là áo dài truyền thống) khi đến cửa chùa, đền.", "Dâng lễ hương hoa thanh tịnh, thắp hương vừa đủ (1 hoặc 3 nén) tại lư hương chung ngoài sân.", "Chiêm bái tam bảo, tĩnh tâm cầu sức khỏe, trí tuệ và bình an cho gia đình.", "Đón nhận lộc xuân văn minh (túi muối, bao câu chúc, chữ thư pháp hoặc cây non) thay vì bẻ cành cây."], "regional": {"bac": "Phổ biến tục đi lễ đền chùa ngay sau Giao thừa kết hợp mua túi muối nhỏ, cành mía lộc dọc đường về.", "trung": "Chuộng đi lễ chùa sáng sớm mùng Một trong không khí tĩnh lặng, thanh nhã và ăn sáng chay cùng gia đình.", "nam": "Nhộn nhịp lễ chùa từ đêm Giao thừa đến suốt tháng Giêng với nếp xin quẻ thơ cầu an và phát lộc bao đỏ."}, "pastVsPresent": {"past": "Thường hái một cành lá đa, lá đề nhỏ nơi cửa đình, cửa chùa mang về cài trước bàn thờ.", "present": "Chuyển mạnh sang \"thỉnh lộc\" văn minh (lộc chữ, túi muối, câu chúc, cây giống) để bảo vệ cảnh quan di tích."}, "myth": {"claim": "Phải bẻ cành cây thật to trong sân chùa đêm Giao thừa mới rước được nhiều tài lộc.", "reality": "Việc bẻ cành phá cây đi ngược lại tinh thần từ bi, bảo vệ sự sống của nhà Phật; lộc thật sự nằm ở tâm thiện lành và những món lộc chúc phúc do nhà chùa trao tặng.", "cites": ["tvh-giale-cotruyen"]}, "references": [{"sourceId": "ta-1997", "chapter": "Nếp cũ: Tín ngưỡng & Hội xuân", "detail": "Ghi chép tục đi lễ chùa, hái lộc và mua muối đầu năm của người Việt."}, {"sourceId": "tvh-giale-cotruyen", "chapter": "Tập quán du xuân đầu năm", "detail": "Phân tích ý nghĩa biểu tượng của chữ Lộc và xu hướng hái lộc văn minh."}], "tags": ["Toàn quốc", "Mùa Xuân", "Tín ngưỡng"]}, {"id": "tuc-lai-mat-sau-cuoi", "title": "Lễ Lại mặt (Nhị hỷ) sau ngày cưới", "subtitle": "Nghi thức ấm áp gắn kết tình thông gia và lòng hiếu thảo của đôi tân hôn", "category": "vong-doi", "lunarTime": "1 – 3 ngày sau lễ thành hôn", "icon": "heart-handshake", "summary": "Nghi lễ khép lại chu trình hôn nhân cổ truyền khi đôi vợ chồng trẻ mang lễ vật trở về thăm cha mẹ nhà gái, thể hiện sự trân trọng công ơn sinh thành và tình thông gia bền chặt.", "sections": [{"heading": "Nguồn gốc và ý nghĩa nhân văn của Lễ Nhị hỷ", "paragraphs": [{"text": "Theo phong tục cổ truyền Việt Nam, sau lễ rước dâu từ một đến ba ngày (xưa thường gọi là lễ Nhị hỷ hoặc Tứ hỷ), nhà trai chuẩn bị mâm lễ vật để đôi vợ chồng mới cưới mang về thăm bố mẹ vợ. Đây là lời cảm tạ sâu sắc của chàng rể và gia đình nhà trai đối với công ơn nuôi dưỡng của nhà gái.", "cites": ["pkb-1915", "tvh-giale-cotruyen"]}, {"text": "Đồng thời, lễ Lại mặt giúp cô dâu vơi bớt nỗi nhớ nhà trong những ngày đầu về làm dâu, tạo cơ hội để đôi trẻ và bố mẹ vợ trò chuyện thân tình trong không khí gia đình ấm cúng.", "cites": ["nt-1970"]}]}, {"heading": "Lễ vật giản dị và bữa cơm sum họp nhà ngoại", "paragraphs": [{"text": "Mâm lễ Lại mặt không cần cầu kỳ như lễ ăn hỏi: thường gồm cặp gà luộc hoặc thịt vai, đĩa xôi gấc, trầu cau, chai rượu, bánh trái theo mùa. Đôi vợ chồng trẻ dâng lễ lên bàn thờ gia tiên nhà gái để trình diện chàng rể mới, sau đó quây quần dùng bữa cơm thân mật cùng gia đình bên ngoại.", "cites": ["pkb-1915", "tvh-giale-cotruyen"]}, {"text": "Tùy khoảng cách địa lý, nhiều cặp đôi hiện đại tổ chức lễ Lại mặt ngay sáng hôm sau ngày cưới để kịp trở lại công việc, nhưng vẫn giữ trọn nét đẹp lễ nghĩa truyền thống.", "cites": ["tvh-giale-cotruyen"]}]}], "ritualSteps": ["Nhà trai chuẩn bị mâm lễ gọn gàng (xôi gà, trầu cau, rượu trà, hoa quả hoặc bánh đặc sản).", "Đôi vợ chồng trẻ cùng nhau về thăm nhà gái vào buổi sáng sau ngày cưới (1–3 ngày).", "Thắp hương kính cáo bàn thờ tổ tiên nhà gái, ra mắt chính thức chàng rể mới.", "Cả gia đình bên ngoại sum họp dùng bữa cơm thân mật và gửi lời chúc phúc cho đôi trẻ."], "regional": {"bac": "Gọi phổ biến là Lễ Lại mặt (xưa gọi Nhị hỷ), thường diễn ra vào sáng hôm sau hoặc ngày thứ ba sau lễ cưới.", "trung": "Gọi là Lễ Lại mặt hoặc Phản bái, coi trọng nghi thức thắp hương bàn thờ tổ tiên nhà gái trang nghiêm.", "nam": "Gọi là Lễ Phản bái (Lại mặt), không khí rất cởi mở, vui vẻ, thường kết hợp bữa tiệc nhỏ ấm cúng cùng họ hàng bên ngoại."}, "pastVsPresent": {"past": "Nghi thức chặt chẽ về ngày giờ (nhất định ngày thứ hai hoặc thứ tư sau cưới), có kèm lễ vật truyền thống đầy đủ.", "present": "Linh hoạt theo lịch trình của đôi trẻ, đặc biệt với các cặp đôi cưới khác tỉnh, nhưng vẫn giữ nguyên ý nghĩa tri ân cha mẹ vợ."}, "myth": {"claim": "Lễ Lại mặt bắt buộc phải làm thật linh đình và mời đông đủ họ hàng hai bên như đám cưới lần hai.", "reality": "Lại mặt vốn là buổi sum họp riêng tư, ấm cúng giữa đôi vợ chồng mới cưới và gia đình nhà gái, không cần tổ chức phô trương tốn kém.", "cites": ["tvh-giale-cotruyen"]}, "references": [{"sourceId": "pkb-1915", "chapter": "Chương Gia tộc — Hôn nhân & Lễ Nhị hỷ", "detail": "Ghi chép trình tự lễ Lại mặt sau ngày rước dâu của người Việt."}, {"sourceId": "tvh-giale-cotruyen", "chapter": "Nghi lễ Hôn nhân cổ truyền", "detail": "Phân tích vai trò gắn kết tình cảm gia đình của lễ Lại mặt."}], "tags": ["Toàn quốc", "Vòng đời", "Gia lễ"]}, {"id": "tuc-nhap-hoc-le-khai-tam", "title": "Tục Khai tâm & Lễ Nhập học cổ truyền", "subtitle": "Truyền thống tôn sư trọng đạo khi trẻ nhỏ lần đầu cầm bút học chữ", "category": "vong-doi", "lunarTime": "Đầu năm học · Ngày lành tháng Giêng / Tháng Tám", "icon": "book-open", "summary": "Nghi lễ vòng đời giàu ý nghĩa giáo dục của cha ông xưa: cha mẹ đưa con đến bái kiến thầy đồ, làm lễ Khai tâm để mở mang trí tuệ và khắc sâu đạo lý tôn sư trọng đạo.", "sections": [{"heading": "Lễ Nhập học xưa — Khởi đầu hành trình làm người", "paragraphs": [{"text": "Người Việt có truyền thống hiếu học ngàn đời với câu \"Nhất tự vi sư, bán tự vi sư\". Xưa kia, khi con trai hay con gái lên sáu, lên bảy tuổi bắt đầu đi học, cha mẹ chọn ngày lành mang cơi trầu, cặp gà hoặc gói chè đến nhà thầy đồ xin làm lễ Nhập học (lễ Khai tâm).", "cites": ["pkb-1915", "tvh-giale-cotruyen"]}, {"text": "Trong buổi lễ đầu tiên, thầy đồ thắp hương tiên sư Khổng Tử (hoặc Chu Văn An), sau đó cầm tay trò nhỏ viết những nét chữ đầu đời như chữ \"Nhân\" (người), chữ \"Hiếu\", chữ \"Lễ\" — gửi gắm thông điệp \"Tiên học lễ, hậu học văn\".", "cites": ["tvh-giale-cotruyen"]}]}, {"heading": "Sức sống của tinh thần hiếu học trong giáo dục hôm nay", "paragraphs": [{"text": "Tinh thần của lễ Khai tâm vẫn tiếp nối trọn vẹn qua ngày Khai giảng năm học mới, Tết Thầy (Mùng 3 Tết), Ngày Nhà giáo Việt Nam 20/11 và các hoạt động lễ báo công, dâng hương tại Văn Miếu – Quốc Tử Giám.", "cites": ["tvh-giale-cotruyen"]}, {"text": "Nhiều gia đình ngày nay vẫn giữ thói quen chuẩn bị cho con bộ sách vở mới thật chỉn chu, viết vài dòng chúc đầu trang vở trong ngày đầu con bước vào lớp Một như một nghi thức Khai tâm hiện đại đầy yêu thương.", "cites": ["tvh-giale-cotruyen"]}]}], "ritualSteps": ["Cha mẹ chọn ngày tốt, chuẩn bị lễ vật giản dị (trầu cau, chè, sách vở mới) đưa con đến bái kiến thầy.", "Làm lễ kính cáo tiên sư và bày tỏ lòng gửi gắm con em nhờ thầy dạy dỗ nên người.", "Thầy đồ cầm tay trò nhỏ viết nét chữ Khai tâm đầu tiên (chữ Nhân, Tâm, Trí hoặc Hiếu).", "Gia đình dặn dò con giữ nếp chăm ngoan, kính trọng thầy cô và quý trọng sách vở."], "regional": {"bac": "Gắn sâu với truyền thống khoa bảng đồng bằng sông Hồng, Văn Miếu Hà Nội và Văn Miếu Mao Điền.", "trung": "Nổi tiếng với tinh thần hiếu học đất học Nghệ Tĩnh, Quảng Nam, Thừa Thiên Huế dù cuộc sống còn nhiều gian khó.", "nam": "Tôn vinh hình ảnh những bậc thầy đồ mở trường dạy chữ nghĩa, nhân cách như cụ Nguyễn Đình Chiểu, Võ Trường Toản."}, "pastVsPresent": {"past": "Diễn ra tại lớp học tư thục nhà thầy đồ làng với bút lông, nghiên mực, giấy bản và sách Tam tự kinh.", "present": "Tiếp nối qua lễ Khai giảng trang trọng, lễ Khai bút đầu xuân và hoạt động tôn vinh truyền thống hiếu học ở các dòng họ."}, "myth": {"claim": "Lễ Khai tâm xưa chỉ nhằm cầu thi đỗ làm quan lớn.", "reality": "Chữ đầu tiên thầy đồ dạy trò viết thường là chữ Nhân (làm người), Lễ, Hiếu — đặt đạo đức và nhân cách làm gốc trước khi học văn chương khoa cử.", "cites": ["tvh-giale-cotruyen"]}, "references": [{"sourceId": "pkb-1915", "chapter": "Chương Hương đảng — Sự học hành", "detail": "Ghi chép nếp học hành, lễ nhập học và đạo thầy trò Việt Nam truyền thống."}, {"sourceId": "tvh-giale-cotruyen", "chapter": "Truyền thống Khai tâm nhập học", "detail": "Phân tích ý nghĩa giáo dục của nghi lễ viết nét chữ đầu đời."}], "tags": ["Toàn quốc", "Vòng đời", "Giáo dục"]}, {"id": "tuc-thuong-luong-mung-nha-moi", "title": "Lễ Thượng lương & Tục Mừng nhà mới", "subtitle": "Nghi thức gác đòn dông cầu bình an và niềm vui an cư lạc nghiệp", "category": "vong-doi", "lunarTime": "Ngày lành khi dựng mái / hoàn thiện ngôi nhà", "icon": "home", "summary": "Nghi lễ trọng đại trong chu trình dựng nhà truyền thống của người Việt: gác thanh đòn dông (cất nóc) đánh dấu hình hài tổ ấm và chia vui cùng xóm giềng trong ngày tân gia.", "sections": [{"heading": "Lễ Thượng lương — Trái tim của ngôi nhà gỗ cổ truyền", "paragraphs": [{"text": "Trong kiến trúc nhà gỗ truyền thống Việt Nam, thanh đòn dông (nóc nhà) giữ vai trò kết nối toàn bộ hệ vì kèo, cột trụ thành một khối vững chãi. Lễ Thượng lương (cất nóc) được cử hành đúng giờ hoàng đạo để kính cáo Thổ công và Tổ nghề mộc trước khi nâng đòn dông lên vị trí cao nhất.", "cites": ["pkb-1915", "tvh-giale-cotruyen"]}, {"text": "Trên thanh đòn dông thường buộc dải lụa đỏ ghi ngày tháng dựng nhà cùng cành tre xanh tượng trưng cho sự vững bền, sinh sôi. Xưa kia, bác thợ cả còn thả đồng tiền xu hoặc bánh trái từ trên mái xuống sân gọi là \"lộc nóc\" tạo không khí vui tươi rộn rã.", "cites": ["tvh-giale-cotruyen"]}]}, {"heading": "Tục Mừng nhà mới (Tân gia) và tình làng nghĩa xóm", "paragraphs": [{"text": "Khi ngôi nhà hoàn tất và gia đình làm lễ nhập trạch, gia chủ tổ chức bữa cơm Mừng nhà mới mời họ hàng, bạn bè và hàng xóm láng giềng đến chung vui, \"làm ấm nhà\". Khách đến mừng thường gửi tặng vật dụng thiết thực, bức tranh thư pháp hay chậu cây xanh kèm lời chúc an cư lạc nghiệp.", "cites": ["nt-1970", "tvh-giale-cotruyen"]}, {"text": "Tục mừng tân gia phản ánh sâu sắc tinh thần \"bán anh em xa, mua láng giềng gần\", mở đầu mối giao hảo tốt đẹp tại nơi ở mới.", "cites": ["tnt-1997"]}]}], "ritualSteps": ["Chọn ngày giờ lành, chuẩn bị mâm lễ cúng Thổ công và Tổ nghề xây dựng (gà luộc, xôi, trầu cau, rượu trà).", "Buộc dải vải đỏ và cành lá xanh lên thanh đòn dông (hoặc vị trí đổ mái sàn nóc).", "Gia chủ và bác thợ cả thắp hương hành lễ, sau đó tiến hành gác đòn dông/đổ mẻ bê tông nóc đầu tiên.", "Hoàn thiện nhà, làm lễ nhập trạch và mời người thân, hàng xóm dự bữa cơm Mừng nhà mới ấm cúng."], "regional": {"bac": "Giữ đậm nghi thức Thượng lương nhà gỗ ba gian, năm gian và lễ cúng Tổ nghề mộc Lỗ Ban trang nghiêm.", "trung": "Chú trọng nghi thức gác đòn dông nhà rường xứ Huế – Quảng Nam với hoa văn chạm khắc tinh xảo.", "nam": "Gọi thân mật là lễ Cất nóc và tiệc Tân gia, không khí rộng mở, hiếu khách và đầm ấm tình xóm giềng."}, "pastVsPresent": {"past": "Cả xóm sang phụ kéo cột, lợp mái tranh/ngói và chia vui quanh mâm cỗ dựng nhà.", "present": "Nhà phố hiện đại chuyển Lễ Thượng lương thành lễ Cất nóc đổ mái tầng trên cùng, vẫn giữ trọn nét đẹp tri ân đội thợ xây dựng và mừng tân gia."}, "myth": {"claim": "Chỉ dựng nhà gỗ cổ mới làm lễ Thượng lương, còn nhà bê tông hiện đại không có nghi thức này.", "reality": "Ngày nay lễ Thượng lương vẫn được duy trì rộng rãi dưới hình thức lễ Cất nóc khi đổ sàn mái cuối cùng, mang ý nghĩa đánh dấu mốc hoàn thành phần khung ngôi nhà và tri ân thợ xây.", "cites": ["tvh-giale-cotruyen"]}, "references": [{"sourceId": "pkb-1915", "chapter": "Chương Gia tộc — Làm nhà & Thượng lương", "detail": "Mô tả tục chọn ngày dựng nhà, cất nóc và khao thợ của người Việt xưa."}, {"sourceId": "tvh-giale-cotruyen", "chapter": "Kiến trúc cổ truyền & Lễ Thượng lương", "detail": "Giải thích biểu tượng dải lụa đỏ, đòn dông và ý nghĩa cộng đồng của tiệc tân gia."}], "tags": ["Toàn quốc", "Vòng đời", "Kiến trúc"]}, {"id": "le-hoi-yen-tu-quang-ninh", "title": "Lễ hội Xuân Yên Tử — Thiền phái Trúc Lâm", "subtitle": "Hành trình về đất tổ Phật giáo Việt Nam nơi non thiêng mây phủ", "category": "le-tet", "lunarTime": "Mùng 10 tháng Giêng đến hết tháng 3 Âm lịch", "icon": "mountain", "summary": "Lễ hội hành hương mùa xuân lớn tại danh sơn Yên Tử (Quảng Ninh), tưởng niệm Phật hoàng Trần Nhân Tông — vị vua anh minh sáng lập Thiền phái Trúc Lâm mang đậm bản sắc Việt.", "sections": [{"heading": "Phật hoàng Trần Nhân Tông và tinh thần Cư trần lạc đạo", "paragraphs": [{"text": "Sau hai lần lãnh đạo quân dân Đại Việt đánh thắng giặc Nguyên Mông, năm 1299, Thượng hoàng Trần Nhân Tông nhường ngôi và lên đỉnh Yên Tử xuất gia tu hành, sáng lập Thiền phái Trúc Lâm Yên Tử — dòng thiền thuần Việt đề cao tinh thần nhập thế \"Cư trần lạc đạo\" (ở giữa đời mà vui với đạo).", "cites": ["bvhttdl-phuday-yentu", "dvsktt"]}, {"text": "Lễ hội Xuân Yên Tử chính thức khai hội vào ngày mùng 10 tháng Giêng và kéo dài suốt ba tháng xuân, thu hút hàng triệu tăng ni, Phật tử và du khách về chiêm bái chốn tổ.", "cites": ["bvhttdl-phuday-yentu"]}]}, {"heading": "Cung đường hành hương qua rừng tùng cổ lên Chùa Đồng", "paragraphs": [{"text": "Hành trình leo núi Yên Tử dài khoảng 6 km đưa người hành hương đi qua suối Giải Oan, rừng tùng đại cổ thụ hơn 700 năm tuổi, chùa Hoa Yên, tượng Phật hoàng trên đỉnh An Kỳ Sinh và chạm tới Chùa Đồng ở độ cao 1.068m giữa biển mây.", "cites": ["bvhttdl-phuday-yentu"]}, {"text": "Không chỉ là chuyến du xuân thưởng ngoạn cảnh sắc hùng vĩ vùng Đông Bắc, mỗi bước chân lên non thiêng còn là dịp rèn luyện sự bền bỉ, buông bỏ sân si và nuôi dưỡng lòng yêu nước thương dân.", "cites": ["bvhttdl-phuday-yentu"]}]}], "ritualSteps": ["Dâng hương khai lễ tại Chùa Trình (Bí Thượng) và cầu bình an bên suối Giải Oan.", "Hành hương qua đường tùng cổ, chiêm bái Tháp Tổ và Chùa Hoa Yên — nơi Phật hoàng từng thuyết pháp.", "Tiếp tục men theo bậc đá (hoặc đi cáp treo) lên tượng Phật hoàng Trần Nhân Tông và Chùa Đồng trên đỉnh thiêng.", "Nghe chuông chùa ngân vang giữa biển mây, cầu quốc thái dân an và vãn cảnh làng Nương Yên Tử."], "regional": {"bac": "Là trung tâm hành hương Phật giáo lớn bậc nhất vùng Đông Bắc (Quảng Ninh – Bắc Giang – Hải Dương xưa).", "trung": "Kết nối tinh thần nhập thế của Thiền phái Trúc Lâm với các thiền viện Trúc Lâm tại Huế (Bạch Mã) và Đà Lạt.", "nam": "Nhiều Phật tử và du khách phương Nam xem hành trình về Yên Tử đầu xuân là chuyến đi tâm linh giàu ý nghĩa lịch sử."}, "pastVsPresent": {"past": "Khách hành hương phải đi bộ cả ngày trời qua dốc đá cheo leo, nghỉ lại trong các am tranh trên núi.", "present": "Hệ thống cáp treo, không gian văn hóa Làng Nương và công tác bảo tồn rừng tùng cổ giúp việc hành hương an toàn, văn minh mà vẫn giữ vẻ uy nghiêm cổ kính."}, "myth": {"claim": "Chùa Đồng trên đỉnh Yên Tử đã có sẵn bằng đồng nguyên khối từ thời nhà Trần.", "reality": "Ngôi chùa trên đỉnh Yên Tử khởi dựng từ thời Hậu Lê (Thiên Trúc tự), trải qua nhiều lần trùng tu và đến năm 2006 được đúc mới hoàn toàn bằng đồng nguyên chất nặng khoảng 70 tấn.", "cites": ["bvhttdl-phuday-yentu"]}, "references": [{"sourceId": "bvhttdl-phuday-yentu", "chapter": "Hồ sơ Quần thể Di tích & Danh thắng Yên Tử", "detail": "Tư liệu về Thiền phái Trúc Lâm, rừng tùng cổ và tuyến hành hương Chùa Đồng."}, {"sourceId": "dvsktt", "chapter": "Kỷ nhà Trần — Vua Trần Nhân Tông", "detail": "Ghi chép lịch sử về việc Thượng hoàng xuất gia tu hành tại núi Yên Tử năm 1299."}], "tags": ["Bắc Bộ", "Mùa Xuân", "Di tích đặc biệt", "Lễ hội lớn"]}, {"id": "le-hoi-nghinh-ong-can-gio", "title": "Lễ hội Nghinh Ông Cần Giờ", "subtitle": "Đại lễ sông biển Rằm tháng Tám của ngư dân cửa biển phương Nam", "category": "le-tet", "lunarTime": "Ngày 15 – 17 tháng 8 Âm lịch", "icon": "waves", "summary": "Lễ hội dân gian truyền thống lớn nhất của ngư dân vùng biển Cần Giờ (TP. Hồ Chí Minh), được ghi danh Di sản văn hóa phi vật thể quốc gia năm 2013 để tri ân Cá Ông và cầu mùa biển bình an.", "sections": [{"heading": "Tín ngưỡng Nam Hải Tướng quân nơi cửa biển Cần Giờ", "paragraphs": [{"text": "Hình thành hơn một thế kỷ tại thị trấn Cần Thạnh (huyện Cần Giờ, TP. Hồ Chí Minh), Lễ hội Nghinh Ông là dịp cộng đồng ngư dân tri ân Đức Ngài Nam Hải (Cá Ông) — vị thần hộ mệnh giữa sóng gió biển khơi, đồng thời tưởng nhớ các bậc tiền hiền có công khai phá vùng đất ngập mặn.", "cites": ["bvhttdl-nghinhong-cangio", "hnt-sthh"]}, {"text": "Khác với nhiều lễ hội Cầu Ngư miền Trung tổ chức đầu xuân, Lễ hội Nghinh Ông Cần Giờ diễn ra đúng dịp Rằm tháng Tám Âm lịch, hòa quyện rộn ràng cùng không khí Tết Trung Thu của trẻ em vùng biển.", "cites": ["bvhttdl-nghinhong-cangio"]}]}, {"heading": "Đoàn tàu rước kiệu trên biển và đêm thả đèn hoa đăng", "paragraphs": [{"text": "Khoảnh khắc hùng tráng nhất là sáng ngày 16 tháng Tám: hàng trăm tàu thuyền đánh cá được trang hoàng rực rỡ cờ ngũ sắc, đèn lồng và bàn hương án nối đuôi nhau ra cửa biển làm lễ Nghinh Ông (rước Thủy tướng) rồi rước kiệu về Lăng Ông Thủy Tướng trong tiếng trống lân vang dội.", "cites": ["bvhttdl-nghinhong-cangio"]}, {"text": "Phần Hội diễn ra suốt ba ngày đêm với hát Bội xây chầu, thả đèn hoa đăng cầu an trên biển, giải đua thuyền chải và lễ cầu ngư ấm tình cộng đồng.", "cites": ["bvhttdl-nghinhong-cangio"]}]}], "ritualSteps": ["Lễ viếng Nghĩa trang Liệt sĩ Rừng Sác và lễ cúng Tiền hiền – Hậu hiền tại Lăng Ông Thủy Tướng.", "Sáng 16/8 ÂL: Đoàn tàu ngư dân kết cờ hoa xuất phát ra biển làm nghi thức Nghinh Ông và rước kiệu về Lăng.", "Đại lễ tế thần, nghi thức Xây chầu – Hát Bội và cúng đại bội cầu quốc thái dân an.", "Phần Hội sôi nổi với thả đèn hoa đăng trên biển, biểu diễn lân sư rồng và trò chơi dân gian vùng biển."], "regional": {"bac": "Tương đồng tinh thần tri ân biển cả với các lễ hội cầu ngư vùng duyên hải Hải Phòng – Quảng Ninh.", "trung": "Cùng mạch tín ngưỡng thờ Cá Ông với lễ hội Cầu Ngư Đà Nẵng, Bình Định, Phan Thiết nhưng khác về mùa tổ chức.", "nam": "Là một trong những lễ hội Nghinh Ông quy mô lớn nhất Nam Bộ cùng Vũng Tàu (Thắng Tam), Bến Tre (Bình Thắng) và Bạc Liêu (Gành Hào)."}, "pastVsPresent": {"past": "Ngư dân dùng ghe chèo, thuyền buồm gỗ tụ họp tự phát trước Lăng Ông để cúng tạ ơn sau vụ đánh bắt.", "present": "Trở thành Di sản văn hóa phi vật thể quốc gia và ngày hội văn hóa – du lịch biển tiêu biểu của TP. Hồ Chí Minh mỗi mùa thu."}, "myth": {"claim": "Lễ hội Nghinh Ông chỉ diễn ra tại miền Trung, Nam Bộ không có tục thờ Cá Ông.", "reality": "Dọc duyên hải Nam Bộ từ Cần Giờ, Vũng Tàu đến Bến Tre, Bạc Liêu, Kiên Giang đều có hệ thống Lăng Ông Thủy Tướng lâu đời với những lễ hội Nghinh Ông vô cùng rực rỡ.", "cites": ["bvhttdl-nghinhong-cangio", "hnt-sthh"]}, "references": [{"sourceId": "bvhttdl-nghinhong-cangio", "chapter": "Hồ sơ Di sản Quốc gia Lễ hội Nghinh Ông Cần Giờ (2013)", "detail": "Ghi nhận chuỗi nghi lễ rước trên biển, hát Bội và đời sống ngư dân Cần Giờ."}, {"sourceId": "hnt-sthh", "chapter": "Tín ngưỡng thờ Cá Ông Nam Bộ", "detail": "Phân tích hệ thống Lăng Ông và nghi lễ Nghinh Ông ven biển phương Nam."}], "tags": ["Di sản Quốc gia", "Nam Bộ", "Mùa Thu", "Lễ hội lớn"]}, {"id": "van-hoa-banh-mi-viet-nam", "title": "Văn hóa Bánh mì Việt Nam", "subtitle": "Kiệt tác tiếp biến ẩm thực đường phố vươn tầm từ điển thế giới", "category": "giao-tiep", "lunarTime": "Quanh năm · Ẩm thực đường phố thường nhật", "icon": "utensils", "summary": "Hành trình sáng tạo tài tình của người Việt: biến chiếc bánh baguette phương Tây thành ổ bánh mì vỏ mỏng giòn tan, ruột xốp nhẹ, kẹp hài hòa pa-tê, thịt nguội, đồ chua và rau thơm.", "sections": [{"heading": "Hành trình bản địa hóa từ Sài Gòn thập niên 1950", "paragraphs": [{"text": "Du nhập vào Việt Nam từ cuối thế kỷ XIX, bánh mì baguette Pháp vốn đặc ruột và thường ăn kèm bơ thịt trên đĩa. Đến thập niên 1950 tại Sài Gòn, người Việt đã sáng tạo ra ổ bánh mì ngắn hơn, vỏ giòn rụm, ruột nhẹ xốp và xẻ dọc kẹp trọn nguyên liệu bản địa vào bên trong để cầm tay tiện lợi.", "cites": ["vhtt-amthuc-duongpho"]}, {"text": "Năm 2011, danh từ \"banh mi\" chính thức được đưa vào Từ điển tiếng Anh Oxford (OED) mà không cần dịch nghĩa, khẳng định vị thế biểu tượng ẩm thực đường phố toàn cầu của Việt Nam.", "cites": ["vhtt-amthuc-duongpho"]}]}, {"heading": "Bản giao hưởng cân bằng ngũ vị trong một ổ bánh nhỏ", "paragraphs": [{"text": "Sức hấp dẫn khó cưỡng của Bánh mì Việt nằm ở sự cân bằng âm dương và cấu trúc vị giác hoàn hảo: vị béo ngậy của bơ trứng gà tươi và pa-tê gan, vị mặn đậm của chả lụa, thịt nguội hay xíu mại, vị chua ngọt giòn sần sật của đồ chua củ cải – cà rốt, vị mát của dưa leo, ngò rí và chút cay nồng của ớt tươi.", "cites": ["vhtt-amthuc-duongpho", "tnt-1997"]}, {"text": "Mỗi vùng miền lại thổi hồn riêng vào chiếc bánh mì: bánh mì que cay Hải Phòng, bánh mì Phượng Hội An đậm nước sốt, bánh mì chả cá Nha Trang hay bánh mì bì – xíu mại – thịt nướng Sài Gòn.", "cites": ["vhtt-amthuc-duongpho"]}]}], "ritualSteps": ["Nướng lại ổ bánh mì trên bếp than hoặc lò cho vỏ ngoài nóng giòn, xẻ dọc thân bánh.", "Phết đều lớp bơ trứng gà béo thơm và pa-tê gan nóng hổi vào hai mặt ruột bánh.", "Xếp lần lượt nhân thịt nguội, chả lụa, thịt nướng hoặc ốp la cùng đồ chua, dưa leo, ngò rí và ớt.", "Rưới thêm chút nước tương hoặc nước sốt thịt gia truyền, thưởng thức ngay khi vỏ bánh còn giòn nóng bên ly cà phê sữa đá."], "regional": {"bac": "Nổi tiếng với bánh mì pate Hà Nội béo thơm, bánh mì dân tổ xào thập cẩm và bánh mì que chấm chí chương Hải Phòng.", "trung": "Độc đáo với bánh mì Hội An đầy ắp nhân và nước sốt đậm đà, bánh mì bột lọc Huế và bánh mì chả cá duyên hải.", "nam": "Cái nôi của bánh mì kẹp hiện đại với vô vàn biến tấu: bánh mì Sài Gòn thập cẩm, bánh mì bì, phá lấu, xíu mại khô."}, "pastVsPresent": {"past": "Khởi nguồn từ những xe đẩy kính gỗ đơn sơ nơi góc phố Sài Gòn phục vụ bữa sáng nhanh cho người lao động và học sinh.", "present": "Hiện diện trên khắp thế giới từ London, Paris đến New York và thường xuyên đứng đầu bảng xếp hạng bánh kẹp ngon nhất toàn cầu."}, "myth": {"claim": "Bánh mì Việt Nam chỉ là bánh baguette Pháp kẹp thịt bình thường.", "reality": "Công thức bột pha nhẹ giúp vỏ mỏng giòn tan, cách kẹp kết hợp đồ chua lên men, rau thơm nhiệt đới và nước sốt bản địa đã biến Bánh mì Việt thành một sáng tạo ẩm thực hoàn toàn riêng biệt.", "cites": ["vhtt-amthuc-duongpho"]}, "references": [{"sourceId": "vhtt-amthuc-duongpho", "chapter": "Bánh mì Việt Nam & Oxford English Dictionary (2011)", "detail": "Khảo cứu lịch sử bản địa hóa bánh mì tại Sài Gòn thập niên 1950 và các biến thể 3 miền."}, {"sourceId": "tnt-1997", "chapter": "Triết lý hài hòa âm dương trong ẩm thực Việt", "detail": "Lý giải sự cân bằng béo – chua – cay – mát trong món ăn đường phố Việt."}], "tags": ["Toàn quốc", "Ẩm thực", "Nam Bộ"]}, {"id": "van-hoa-com-tam-sai-gon", "title": "Văn hóa Cơm tấm Sài Gòn", "subtitle": "Từ hạt gạo gãy mộc mạc đến món ăn biểu tượng của lòng hào sảng phương Nam", "category": "giao-tiep", "lunarTime": "Quanh năm · Sáng – Trưa – Đêm Sài Gòn", "icon": "utensils", "summary": "Món ăn bình dân mà tinh tế gắn liền với nhịp sống Sài Gòn – TP. Hồ Chí Minh: hạt gạo tấm dẻo tơi ăn cùng sườn nướng than hồng, bì thính, chả trứng hấp, mỡ hành và nước mắm chua ngọt.", "sections": [{"heading": "Nguồn gốc từ hạt gạo tấm đồng bằng sông Cửu Long", "paragraphs": [{"text": "Gạo tấm vốn là phần đầu hạt gạo bị vỡ vụn trong quá trình xay xát lúa tại vựa lúa Nam Bộ xưa, thường được nông dân giữ lại nấu ăn trong gia đình vì giá rẻ nhưng rất thơm ngon, giữ trọn phần phôi gạo giàu dinh dưỡng.", "cites": ["vhtt-amthuc-duongpho", "sn-1973"]}, {"text": "Khi theo chân người lao động lên đô thị Sài Gòn – Chợ Lớn nửa đầu thế kỷ XX, đĩa cơm tấm mộc mạc dần được nâng tầm với sườn heo ướp mật ong nướng than, bì trộn thính gạo rang, chả trứng chưng hấp và chén nước mắm kẹo, trở thành món ăn quốc dân từ quán vỉa hè đến nhà hàng sang trọng.", "cites": ["vhtt-amthuc-duongpho"]}]}, {"heading": "Bí quyết nước mắm kẹo và nếp ăn muỗng – nĩa đặc trưng", "paragraphs": [{"text": "Linh hồn của đĩa Cơm tấm Sài Gòn nằm ở chén nước mắm pha sánh nhẹ, hài hòa giữa vị mặn nước mắm ngon, ngọt thanh của đường và chua dịu của chanh tỏi ớt, chan trực tiếp lên hạt cơm tơi có rưới mỡ hành tóp mỡ thơm lừng.", "cites": ["vhtt-amthuc-duongpho"]}, {"text": "Một nét thú vị của văn hóa thưởng thức cơm tấm Sài Gòn là thực khách thường dùng muỗng và nĩa (thay vì đũa) để dễ xắn miếng sườn nướng nóng hổi và xúc trọn hạt tấm tơi, ăn kèm chén canh cải hay canh khổ qua nóng.", "cites": ["vhtt-amthuc-duongpho"]}]}], "ritualSteps": ["Nấu hoặc hấp cách thủy gạo tấm thơm sao cho hạt cơm chín tơi, không nát và dậy mùi gạo mới.", "Ướp sườn cốt-lết với tỏi, sả, mật ong, nước mắm rồi nướng trên bếp than hoa cho vàng thơm cháy cạnh.", "Bày cơm ra đĩa dẹt cùng sườn nướng, bì thính, lát chả trứng hấp, trứng ốp la, đồ chua, dưa leo và rưới mỡ hành.", "Chan đều nước mắm pha chua ngọt ớt tỏi và thưởng thức nóng cùng chén canh rau."], "regional": {"bac": "Du nhập mạnh vào Hà Nội và các tỉnh phía Bắc, thường điều chỉnh chén nước mắm bớt ngọt hơn một chút.", "trung": "Phổ biến tại các đô thị miền Trung, kết hợp thêm vị cay nồng đặc trưng của ớt tươi.", "nam": "Cái nôi tại TP. Hồ Chí Minh và đồng bằng sông Cửu Long (nổi bật có Cơm tấm Long Xuyên cắt nhỏ sườn trứng rất riêng), bán từ sáng sớm đến tận khuya."}, "pastVsPresent": {"past": "Là món ăn lót dạ bình dân của người lao động, phu xe và công nhân bến cảng Sài Gòn xưa.", "present": "Trở thành biểu tượng ẩm thực đặc sắc của TP. Hồ Chí Minh, xuất hiện trong danh sách Michelin Bib Gourmand và các tuyến phố ẩm thực đêm."}, "myth": {"claim": "Gạo tấm là gạo kém chất lượng nên cơm tấm mới rẻ.", "reality": "Gạo tấm thực chất là phần đầu hạt gạo vỡ chứa nhiều phôi mầm nhất, rất giàu vitamin và có độ tơi thơm đặc biệt mà hạt gạo nguyên khó thay thế được.", "cites": ["vhtt-amthuc-duongpho"]}, "references": [{"sourceId": "vhtt-amthuc-duongpho", "chapter": "Văn hóa Cơm tấm Sài Gòn", "detail": "Khảo cứu lịch sử hạt gạo tấm, kỹ thuật sườn bì chả và phong cách ăn muỗng – nĩa đất Sài Gòn."}, {"sourceId": "sn-1973", "chapter": "Nếp sống ẩm thực Gia Định xưa", "detail": "Ghi chép về đời sống sinh hoạt và văn hóa ăn uống bình dân vùng đất Nam Bộ."}], "tags": ["Nam Bộ", "Ẩm thực", "Đô thị"]}, {"id": "nghe-cham-bac-dong-xam", "title": "Nghề Chạm bạc Đồng Xâm", "subtitle": "Nghệ thuật thúc nổi tinh xảo hơn 500 năm trên kim loại quý vùng châu thổ", "category": "lang-nghe", "lunarTime": "Lễ hội Đền Đồng Xâm (1 – 3 tháng 4 Âm lịch)", "icon": "hammer", "summary": "Làng nghề kim hoàn nổi tiếng hàng đầu Bắc Bộ tại xã Hồng Thái (Thái Bình xưa), được ghi danh Di sản văn hóa phi vật thể quốc gia năm 2014 nhờ kỹ thuật chạm nổi thủ công đạt độ tinh xảo bậc thầy.", "sections": [{"heading": "Hơn nửa thiên niên kỷ tinh hoa kim hoàn đất lúa", "paragraphs": [{"text": "Theo ngọc phả tại Đền Đồng Xâm, nghề chạm bạc nơi đây hình thành từ thế kỷ XV do Tổ nghề Nguyễn Kim Lâu truyền dạy. Qua hơn 500 năm, nghệ nhân Đồng Xâm từng được triệu vào kinh đô chế tác đồ ngự dụng, trâm cài, hộp trầu, đỉnh thờ và tranh bạc mỹ nghệ.", "cites": ["bvhttdl-langnghe-v10", "ta-lang-nghe-1998"]}, {"text": "Năm 2014, Nghề chạm bạc Đồng Xâm chính thức được Bộ VHTTDL công nhận là Di sản văn hóa phi vật thể quốc gia, khẳng định tay nghề thủ công hiếm có của làng nghề Bắc Bộ.", "cites": ["bvhttdl-langnghe-v10"]}]}, {"heading": "Kỹ thuật chạm thúc trên bàn nhựa thông và bộ ve đục hàng trăm mũi", "paragraphs": [{"text": "Để tạo nên bức tranh tứ linh, hoa sen hay ấm chén bạc sống động như thật, nghệ nhân phải trải qua hàng chục công đoạn: cán bạc mỏng, gắn tấm bạc lên bàn nhựa thông trộn gạch non cho êm tay, vẽ mẫu rồi dùng hàng chục mũi ve đục thép nhỏ xíu kết hợp búa gõ nhẹ từng milimet để thúc nổi (chạm lộng, chạm trổ).", "cites": ["bvhttdl-langnghe-v10"]}, {"text": "Mỗi đường chạm đều đòi hỏi đôi mắt tinh tường và lực tay đều đặn để kim loại nổi khối mềm mại mà không rách thủng, sau đó mới đánh bóng và làm sáng hoàn thiện.", "cites": ["bvhttdl-langnghe-v10"]}]}], "ritualSteps": ["Nung chảy và cán bạc (hoặc đồng) thành tấm mỏng có độ dày chuẩn xác theo từng loại sản phẩm.", "Gắn cố định tấm kim loại lên mặt bàn nhựa thông để giữ phẳng và tạo độ đàn hồi khi gõ.", "Phác thảo họa tiết (rồng, phượng, tùng cúc trúc mai) rồi dùng búa nhỏ và bộ ve đục thúc nổi từng chi tiết.", "Hàn ghép, làm nguội, đánh bóng bằng bột mịn và kiểm tra độ sắc nét của hoa văn."], "regional": {"bac": "Nổi danh với Đồng Xâm (Thái Bình xưa), Châu Khê (Hải Dương xưa) và Định Công (Hà Nội) tạo thành bộ ba trung tâm kim hoàn cổ truyền Bắc Bộ.", "trung": "Nổi tiếng với nghề kim hoàn Kế Môn (Huế) tinh tế từng phục vụ hoàng cung triều Nguyễn.", "nam": "Phát triển mạnh kỹ nghệ kim hoàn Gia Định – Chợ Lớn giao thoa tinh hoa nhiều dòng thợ khắp cả nước."}, "pastVsPresent": {"past": "Chủ yếu chế tác đồ trang sức cưới hỏi (vòng kiềng, trâm, hộp trầu) và đồ thờ tự quý cho các gia đình phú quý.", "present": "Mở rộng sang tranh bạc phong thủy, bộ trà, quà tặng ngoại giao cao cấp xuất khẩu và du lịch trải nghiệm làng nghề."}, "myth": {"claim": "Tranh và đồ bạc Đồng Xâm ngày nay đều đổ khuôn máy công nghiệp cho nhanh.", "reality": "Các tác phẩm nghệ thuật cao cấp của Đồng Xâm vẫn được chạm thúc hoàn toàn thủ công bằng tay với hàng chục loại ve đục, tạo độ sâu khối và hồn cốt mà khuôn dập công nghiệp không thể sao chép.", "cites": ["bvhttdl-langnghe-v10"]}, "references": [{"sourceId": "bvhttdl-langnghe-v10", "chapter": "Hồ sơ Di sản Quốc gia Nghề chạm bạc Đồng Xâm (2014)", "detail": "Ghi nhận lịch sử Tổ nghề Nguyễn Kim Lâu và kỹ thuật chạm thúc trên bàn nhựa thông."}, {"sourceId": "ta-lang-nghe-1998", "chapter": "Làng nghề kim hoàn – chạm bạc Việt Nam", "detail": "Khảo tả các công đoạn chế tác bạc truyền thống vùng đồng bằng Bắc Bộ."}], "tags": ["Di sản Quốc gia", "Làng nghề", "Bắc Bộ"]}, {"id": "nghe-non-ngua-phu-gia", "title": "Nghề làm Nón ngựa Phú Gia", "subtitle": "Tuyệt tác 10 lớp đất võ Bình Định — Biểu tượng uy nghi một thuở", "category": "lang-nghe", "lunarTime": "Quanh năm · Làng nghề truyền thống miền Trung", "icon": "award", "summary": "Làng nghề hơn 300 năm tuổi tại Phú Gia (Phù Cát, Bình Định xưa), được ghi danh Di sản văn hóa phi vật thể quốc gia năm 2024 với kết cấu 10 lớp siêu bền và hoa văn thêu rồng phượng uy nghi.", "sections": [{"heading": "Từ chiếc nón của nghĩa quân Tây Sơn đến Di sản Quốc gia", "paragraphs": [{"text": "Gọi là \"Nón ngựa\" vì xưa kia chiếc nón kiên cố, sang trọng này thường được các bậc quan lại, hào phú và người cưỡi ngựa đội khi đi đường xa — đồng thời gắn liền với ký ức hào hùng của nghĩa quân Tây Sơn đất võ Bình Định.", "cites": ["bvhttdl-langnghe-v10", "ta-lang-nghe-1998"]}, {"text": "Năm 2024, Nghề làm Nón ngựa Phú Gia chính thức được Bộ VHTTDL đưa vào Danh mục Di sản văn hóa phi vật thể quốc gia, tôn vinh một trong những kỹ thuật đan chằm nón công phu nhất Việt Nam.", "cites": ["bvhttdl-langnghe-v10"]}]}, {"heading": "Kỳ công 10 lớp nan – lá và chóp bạc chạm khắc", "paragraphs": [{"text": "Khác với nón lá thông thường chỉ có 2–3 lớp lá, một chiếc Nón ngựa Phú Gia chuẩn mực hội tụ đủ 10 công đoạn và 10 lớp nguyên liệu (sườn nan tre giang vót mảnh, ống giang, lá kè phơi sương, sợi dứa rừng) kết hợp đường chỉ thêu tay hình lưỡng long tranh châu, hoa mai, tứ linh sắc sảo.", "cites": ["bvhttdl-langnghe-v10"]}, {"text": "Đỉnh nón được gắn chụp bạc (hoặc đồng chạm bạc) tinh xảo, khiến chiếc nón vừa bền chắc chịu được mưa nắng khắc nghiệt hàng chục năm, vừa mang dáng vẻ đài các hiếm có.", "cites": ["bvhttdl-langnghe-v10"]}]}], "ritualSteps": ["Chọn tre giang và ống giang già vót thành nan mảnh đều tăm tắp, đan khung mê nón chắc chắn.", "Xử lý lá kè (lá cọ non) phơi sương, sấy phẳng để giữ màu trắng ngà và độ dẻo dai.", "Lợp đủ các lớp lá và nan lên khuôn, thêu chỉ màu họa tiết rồng phượng, hoa lá thủ công lên mặt trong.", "Chằm chặt bằng sợi dứa rừng hoặc cước bền, đánh bóng dầu bảo vệ và gắn chụp bạc trên đỉnh nón."], "regional": {"bac": "Nổi tiếng với nón làng Chuông (Hà Nội) và nón quai thao Kinh Bắc mềm mại, duyên dáng.", "trung": "Độc nhất vô nhị với Nón ngựa Phú Gia (Bình Định xưa) bền chắc uy nghi bên cạnh Nón bài thơ xứ Huế thanh tao.", "nam": "Phổ biến các làng nón lá Gò Găng, Cần Thơ, Mỹ Tho thanh nhẹ che nắng mưa miệt vườn sông nước."}, "pastVsPresent": {"past": "Chiếc Nón ngựa từng là vật phẩm biểu trưng cho địa vị, làm sính lễ cưới hỏi sang trọng trong các gia đình miền Trung.", "present": "Được bảo tồn theo hồ sơ Di sản Quốc gia (2024), trở thành vật phẩm văn hóa trưng bày, quà tặng nghệ thuật và biểu tượng du lịch đất võ."}, "myth": {"claim": "Nón ngựa Phú Gia là loại nón làm để đội cho con ngựa.", "reality": "Tên gọi 'Nón ngựa' xuất phát từ việc chiếc nón dày chắc, uy nghi này xưa dùng cho người cưỡi ngựa (quan võ, hào phú) đội che mưa nắng đường dài và còn bền tới mức tương truyền bền ngang sức ngựa.", "cites": ["bvhttdl-langnghe-v10"]}, "references": [{"sourceId": "bvhttdl-langnghe-v10", "chapter": "Hồ sơ Di sản Quốc gia Nghề làm Nón ngựa Phú Gia (2024)", "detail": "Mô tả quy trình 10 công đoạn, hoa văn thêu rồng phượng và chụp bạc đỉnh nón."}, {"sourceId": "ta-lang-nghe-1998", "chapter": "Nghề làm nón truyền thống miền Trung", "detail": "So sánh kết cấu đặc biệt của Nón ngựa Phú Gia với các dòng nón lá khác."}], "tags": ["Di sản Quốc gia", "Làng nghề", "Trung Bộ"]}, {"id": "nghe-banh-tet-tra-cuon", "title": "Nghề gói Bánh tét Trà Cuôn", "subtitle": "Hương vị xanh mướt lá bồ ngót và tinh hoa giao thoa ẩm thực miền Tây", "category": "lang-nghe", "lunarTime": "Quanh năm · Cao điểm dịp Tết Nguyên Đán", "icon": "leaf", "summary": "Đặc sản trứ danh của làng nghề Trà Cuôn (Cầu Ngang, Trà Vinh xưa), nổi tiếng nhờ lớp nếp sáp nhuộm xanh hoàn toàn tự nhiên từ nước lá bồ ngót cùng nhân đậu xanh, thịt mỡ và trứng muối béo bùi.", "sections": [{"heading": "Bí quyết màu xanh ngọc bích từ lá bồ ngót tự nhiên", "paragraphs": [{"text": "Bánh tét Trà Cuôn là kết tinh giao thoa ẩm thực độc đáo của cộng đồng Việt – Khmer – Hoa vùng duyên hải Trà Vinh xưa. Điểm khiến thực khách nhớ mãi ngay từ cái nhìn đầu tiên là sắc xanh ngọc bích tươi mát, thơm dịu của lớp vỏ nếp sáp được trộn từ nước cốt lá bồ ngót (rau ngót) giã tươi, hoàn toàn không dùng phẩm màu.", "cites": ["bvhttdl-langnghe-v10"]}, {"text": "Bên cạnh dòng bánh xanh truyền thống, nghệ nhân Trà Cuôn còn sáng tạo bánh tét ngũ sắc từ lá cẩm tím, gấc đỏ, lá dứa xanh và đậu xanh vàng óng rất đẹp mắt trên mâm cúng gia tiên.", "cites": ["bvhttdl-langnghe-v10"]}]}, {"heading": "Nghệ thuật gói chắc tay và nồi luộc đỏ lửa thâu đêm", "paragraphs": [{"text": "Nguyên liệu được chọn lọc khắt khe: nếp sáp dẻo hạt mẩy, đậu xanh cà vỏ đồ chín mịn, thịt ba chỉ ướp tiêu hành đậm đà, lòng đỏ trứng vịt muối đỏ au và tôm khô (tùy loại). Người thợ trải 3–4 lớp lá chuối xiêm, dàn nếp, đặt nhân cân đối chính giữa rồi buộc dây lạt tre thật đều tay.", "cites": ["bvhttdl-langnghe-v10"]}, {"text": "Bánh được nấu liên tục trong nồi lớn từ 7 đến 8 tiếng bằng củi đượm lửa, nhờ vậy đòn bánh chín rền, để tự nhiên nhiều ngày vẫn dẻo thơm mà không bị lại gạo.", "cites": ["bvhttdl-langnghe-v10"]}]}], "ritualSteps": ["Vo sạch nếp sáp, ngâm và trộn đều với nước cốt lá bồ ngót giã nhuyễn để tạo màu xanh ngọc tự nhiên.", "Sơ chế nhân gồm đậu xanh hấp tán mịn, thịt ba chỉ ướp gia vị tiêu tỏi và lòng đỏ trứng vịt muối.", "Trải lá chuối tươi đã phơi héo, dàn nếp, xếp nhân vào giữa, cuộn tròn và cột chặt bằng dây lạt.", "Xếp bánh vào nồi luộc lửa đều suốt 7–8 tiếng, vớt ra xả nước lạnh và treo ráo cho bánh săn chắc."], "regional": {"bac": "Tương ứng với truyền thống gói bánh chưng vuông và bánh tày (bánh gù) của các tỉnh miền núi phía Bắc.", "trung": "Nổi danh với bánh tét làng Chuồn (Huế) và bánh tét tro mật mía miền Trung thanh đạm.", "nam": "Trà Cuôn (Trà Vinh xưa) và bánh tét lá cẩm Cần Thơ là hai đỉnh cao nghệ thuật gói bánh tét vùng đồng bằng sông Cửu Long."}, "pastVsPresent": {"past": "Chỉ gói vào dịp Tết Nguyên Đán, lễ cúng ông bà hoặc đám tiệc trong làng xã vùng Cầu Ngang.", "present": "Phát triển thành làng nghề sản xuất quanh năm, hút chân không gửi đi khắp cả nước và kiều bào mỗi độ xuân về."}, "myth": {"claim": "Bánh tét Trà Cuôn có màu xanh đậm là nhờ ngâm phẩm màu thực phẩm.", "reality": "Màu xanh ngọc đặc trưng của Bánh tét Trà Cuôn chuẩn gốc được tạo hoàn toàn từ nước cốt lá bồ ngót tươi giã lọc, vừa an toàn vừa mang hương thơm thảo mộc dịu nhẹ.", "cites": ["bvhttdl-langnghe-v10"]}, "references": [{"sourceId": "bvhttdl-langnghe-v10", "chapter": "Khảo cứu Nghề gói Bánh tét Trà Cuôn", "detail": "Ghi chép bí quyết chọn nếp sáp, nhuộm lá bồ ngót và kỹ thuật luộc bánh của nghệ nhân Trà Vinh."}], "tags": ["Làng nghề", "Nam Bộ", "Ẩm thực", "Mùa Xuân"]}, {"id": "mua-roi-can-dan-gian", "title": "Nghệ thuật Múa Rối Cạn dân gian", "subtitle": "Sân khấu rối que – rối dây mộc mạc và tài hoa trên sân đình Việt", "category": "nghe-thuat", "lunarTime": "Hội xuân · Tết Trung Thu · Lễ hội đình làng", "icon": "music", "summary": "Người anh em song hành hàng trăm năm cùng Múa Rối Nước: nghệ thuật điêu khắc và điều khiển quân rối gỗ trên sân khấu cạn bằng que, dây và tay, giàu tính trào phúng và gần gũi.", "sections": [{"heading": "Từ rối dây Tế Tiêu đến truyền thống rối cạn dân gian", "paragraphs": [{"text": "Bên cạnh Múa Rối Nước trứ danh, Việt Nam sở hữu một kho tàng Múa Rối Cạn dân gian phong phú đã tồn tại hàng trăm năm tại các phường rối Bắc Bộ, tiêu biểu nhất là phường rối cạn Tế Tiêu (Mỹ Đức, Hà Nội) với lối rối que – rối máy độc đáo cùng rối dây vùng cao Tày (Thẩm Rộc, Định Hóa).", "cites": ["bvhttdl-hokhoan-roican", "ta-1997"]}, {"text": "Quân rối cạn thường được đẽo gọt từ gỗ sung nhẹ, phủ sơn ta rực rỡ với khớp cổ, tay, miệng linh hoạt để nghệ nhân thổi hồn cảm xúc vào từng động tác múa quạt, đánh võ hay cười nói hóm hỉnh.", "cites": ["bvhttdl-hokhoan-roican"]}]}, {"heading": "Không gian diễn xướng linh hoạt và kho tích trò dân gian", "paragraphs": [{"text": "Ưu điểm lớn của Rối Cạn là có thể dựng phông màn ngay tại sân đình, hiên chùa hay sân nhà văn hóa mà không cần ao nước. Các tích trò quen thuộc như Tễu giáo trò, múa rồng phượng, Thạch Sanh, Tấm Cám kết hợp ăn ý với làn điệu Chèo, tiếng trống đế và kèn bầu rộn rã.", "cites": ["bvhttdl-hokhoan-roican"]}, {"text": "Ngày nay, Múa Rối Cạn vừa được gìn giữ tại các phường rối cổ truyền, vừa tỏa sáng trên sân khấu Nhà hát Múa rối Việt Nam với nhiều thử nghiệm sân khấu đương đại hấp dẫn khán giả nhỏ tuổi.", "cites": ["bvhttdl-hokhoan-roican"]}]}], "ritualSteps": ["Đẽo gỗ sung tạo hình nhân vật, lắp khớp tay – đầu linh hoạt và sơn phủ màu sắc dân gian.", "Dựng sân khấu phông màn gấm thêu và chuẩn bị dàn nhạc dân tộc (trống, thanh la, nhị, sáo).", "Nghệ nhân đứng sau màn điều khiển quân rối bằng que tre, dây kéo hoặc đeo tay kết hợp lồng tiếng hát Chèo.", "Giao lưu gần gũi với khán giả, đặc biệt là trẻ em trong các dịp hội làng và Tết Trung Thu."], "regional": {"bac": "Cái nôi đậm đặc nhất với phường rối cạn Tế Tiêu (Hà Nội) và rối cạn Thẩm Rộc của đồng bào Tày (Thái Nguyên).", "trung": "Giao lưu diễn xướng trong các dịp lễ hội sân khấu truyền thống và liên hoan múa rối toàn quốc.", "nam": "Phát triển mạnh tại TP. Hồ Chí Minh qua các sân khấu rối nghệ thuật thiếu nhi kết hợp câu chuyện cổ tích phương Nam."}, "pastVsPresent": {"past": "Các phường rối nông dân gánh hòm rối đi diễn khắp các hội đình, chợ quê mỗi mùa xuân và dịp Trung Thu.", "present": "Được ghi danh Di sản văn hóa phi vật thể quốc gia (như Rối cạn Tế Tiêu, Rối cạn Thẩm Rộc) và đưa vào giáo dục trải nghiệm học đường."}, "myth": {"claim": "Việt Nam chỉ có Múa Rối Nước truyền thống, còn Múa Rối Cạn là loại hình mới du nhập gần đây.", "reality": "Múa Rối Cạn dân gian (rối que, rối dây, rối máy) đã tồn tại song song nhiều thế kỷ tại các làng quê Việt Nam và cộng đồng người Tày với kỹ thuật chế tác bản địa vô cùng tinh xảo.", "cites": ["bvhttdl-hokhoan-roican"]}, "references": [{"sourceId": "bvhttdl-hokhoan-roican", "chapter": "Khảo cứu Múa Rối Cạn dân gian Việt Nam", "detail": "Tư liệu về phường rối cạn Tế Tiêu, rối cạn người Tày và kỹ thuật điêu khắc quân rối gỗ."}, {"sourceId": "ta-1997", "chapter": "Nếp cũ: Hội hè đình đám", "detail": "Ghi chép các trò diễn rối dân gian trong lễ hội cổ truyền Bắc Bộ."}], "tags": ["Di sản Quốc gia", "Bắc Bộ", "Sân khấu cổ"]}, {"id": "ho-khoan-le-thuy", "title": "Hò khoan Lệ Thủy — Sông Kiến Giang", "subtitle": "Chín mái hò lao động rộn ràng trên dòng sông quê hương miền Trung", "category": "nghe-thuat", "lunarTime": "Lễ hội Đua thuyền 2/9 · Quanh năm", "icon": "music-2", "summary": "Di sản văn hóa phi vật thể quốc gia (2017) của cư dân vùng chiêm trũng Lệ Thủy (Quảng Bình xưa), gắn liền với nhịp chày giã gạo, mái chèo sông Kiến Giang và 9 mái hò đối đáp đầy sức sống.", "sections": [{"heading": "Chín mái hò sinh ra từ nhịp lao động sông nước", "paragraphs": [{"text": "Hò khoan Lệ Thủy ra đời ngay trong đời sống lao động hằng ngày của người dân đôi bờ sông Kiến Giang — khi chèo đò, giã gạo, cấy lúa, kéo gỗ. Cấu trúc âm nhạc đặc sắc gồm phần \"kể\" (lĩnh xướng) ứng tác linh hoạt và phần \"xô\" (đồng thanh hưởng ứng) tạo nhịp điệu khỏe khoắn, gắn kết cộng đồng.", "cites": ["bvhttdl-hokhoan-roican"]}, {"text": "Hệ thống Hò khoan Lệ Thủy có đủ 9 mái (làn điệu) phong phú: Mái Chè, Mái Nện, Mái Ba, Mái Xắp, Mái Ruỗi, Mái Nhì, Mái Khơi, Mái Nậu và Hò Nậu Xăm — mỗi mái mang một sắc thái từ rộn ràng vui tươi đến sâu lắng trữ tình.", "cites": ["bvhttdl-hokhoan-roican"]}]}, {"heading": "Nhạc cụ mộc mạc và sức sống trên bến sông quê", "paragraphs": [{"text": "Điểm độc đáo của Hò khoan Lệ Thủy là dàn nhạc đệm vô cùng gần gũi với đời sống nông thôn: cặp sênh tre, trống cơm, đàn nhị, thậm chí cả tiếng chày giã gạo hay mái chèo khua nước đều hòa thành nhạc cụ giữ nhịp.", "cites": ["bvhttdl-hokhoan-roican"]}, {"text": "Năm 2017, Hò khoan Lệ Thủy được Bộ VHTTDL công nhận là Di sản văn hóa phi vật thể quốc gia và nay vẫn ngân vang rộn rã mỗi dịp lễ hội Đua thuyền truyền thống trên sông Kiến Giang và trong các câu lạc bộ học đường.", "cites": ["bvhttdl-hokhoan-roican"]}]}], "ritualSteps": ["Tập hợp đội hò (người lĩnh xướng 'kể' và nhóm đồng thanh 'xô') cùng nhạc cụ sênh, trống, nhị.", "Mở đầu bằng Mái Chè hoặc Mái Nện với tiết tấu rộn ràng để khuấy động không khí cộng đồng.", "Chuyển sang các mái hò đối đáp giao duyên, đố chữ hoặc ca ngợi quê hương sông Kiến Giang.", "Kết thúc bằng câu hò chúc tụng đoàn kết, mùa màng tốt tươi trong tiếng vỗ tay hòa nhịp."], "regional": {"bac": "Tương đồng tinh thần hát đối đáp lao động với Hò sông Mã (Thanh Hóa) và Hát Ghẹo, Hát Dô Bắc Bộ.", "trung": "Tâm điểm tại huyện Lệ Thủy (Quảng Bình xưa — nay thuộc Quảng Trị), cùng tạo nên dải dân ca miền Trung rực rỡ bên cạnh Ví Giặm Nghệ Tĩnh và Hò mái nhì xứ Huế.", "nam": "Gợi sự gần gũi với nhịp điệu Hò Đồng Tháp, Hò Cần Thơ của cư dân sông nước phương Nam."}, "pastVsPresent": {"past": "Cất lên tự nhiên trong những đêm trăng giã gạo, chèo đò hay dựng nhà của bà con vùng chiêm trũng Lệ Thủy.", "present": "Được đưa vào giảng dạy ngoại khóa tại trường học địa phương và biểu diễn sôi nổi trong lễ hội sông nước Kiến Giang hằng năm."}, "myth": {"claim": "Hò khoan Lệ Thủy chỉ có một làn điệu duy nhất dùng để cổ vũ đua thuyền.", "reality": "Hò khoan Lệ Thủy là một hệ thống dân ca hoàn chỉnh gồm tới 9 mái hò khác nhau, phản ánh đủ mọi cung bậc lao động, giao duyên, răn dạy đạo lý và tình yêu quê hương.", "cites": ["bvhttdl-hokhoan-roican"]}, "references": [{"sourceId": "bvhttdl-hokhoan-roican", "chapter": "Hồ sơ Di sản Quốc gia Hò khoan Lệ Thủy (2017)", "detail": "Hệ thống hóa 9 mái hò, cấu trúc kể – xô và sinh hoạt câu lạc bộ bên sông Kiến Giang."}], "tags": ["Di sản Quốc gia", "Trung Bộ", "Âm nhạc dân gian"]}], "photos": {"le-cung-giao-thua": {"src": "./photos/le-cung-giao-thua.webp", "caption": "Mâm lễ cúng Giao thừa ngoài trời đêm Trừ tịch với gà trống ngậm hoa hồng, xôi gấc và bánh chưng dưới ánh đèn lồng", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "tuc-cung-ram-mung-mot": {"src": "./photos/tuc-cung-ram-mung-mot.webp", "caption": "Bàn thờ gia tiên thanh tịnh ngày Rằm – Mùng Một với hoa cúc vàng, trái cây mùa vụ và ấm trà sen", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "le-hoi-phu-day-nam-dinh": {"src": "./photos/le-hoi-phu-day-nam-dinh.webp", "caption": "Đám rước kiệu Mẫu, lọng vàng và cờ ngũ sắc rực rỡ tại quần thể di tích Phủ Dầy", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "tuc-hai-loc-dau-xuan": {"src": "./photos/tuc-hai-loc-dau-xuan.webp", "caption": "Gia đình mặc áo dài truyền thống đi lễ chùa cầu an và hái lộc đầu xuân bên hoa đào nở", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "tuc-lai-mat-sau-cuoi": {"src": "./photos/tuc-lai-mat-sau-cuoi.webp", "caption": "Đôi vợ chồng trẻ dâng mâm lễ Lại mặt (Nhị hỷ) thăm cha mẹ nhà gái trong nếp nhà gỗ cổ truyền", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "tuc-nhap-hoc-le-khai-tam": {"src": "./photos/tuc-nhap-hoc-le-khai-tam.webp", "caption": "Thầy đồ xưa cầm tay trò nhỏ viết nét chữ đầu tiên trên giấy dó trong lễ Khai tâm nhập học", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "tuc-thuong-luong-mung-nha-moi": {"src": "./photos/tuc-thuong-luong-mung-nha-moi.webp", "caption": "Nghi lễ Thượng lương gác đòn dông buộc vải đỏ và cành tre xanh trên khung nhà gỗ ba gian", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "le-hoi-yen-tu-quang-ninh": {"src": "./photos/le-hoi-yen-tu-quang-ninh.webp", "caption": "Du khách hành hương men theo bậc đá rừng trúc cổ lên Chùa Đồng trên đỉnh non thiêng Yên Tử", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "le-hoi-nghinh-ong-can-gio": {"src": "./photos/le-hoi-nghinh-ong-can-gio.webp", "caption": "Đoàn tàu ngư dân kết cờ hoa rước kiệu Nam Hải Tướng quân trên cửa biển trong Lễ hội Nghinh Ông Cần Giờ", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "van-hoa-banh-mi-viet-nam": {"src": "./photos/van-hoa-banh-mi-viet-nam.webp", "caption": "Ổ Bánh mì Việt Nam vỏ giòn rụm nhân thịt nguội, pa-tê, đồ chua và rau mùi bên ly cà phê sữa đá", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "van-hoa-com-tam-sai-gon": {"src": "./photos/van-hoa-com-tam-sai-gon.webp", "caption": "Đĩa Cơm tấm sườn bì chả trứng ốp la mỡ hành nóng hổi cùng chén nước mắm ớt đặc trưng Sài Gòn", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "nghe-cham-bac-dong-xam": {"src": "./photos/nghe-cham-bac-dong-xam.webp", "caption": "Đôi tay nghệ nhân làng Đồng Xâm dùng ve đục chạm nổi hoa văn rồng sen tinh xảo trên khay bạc", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "nghe-non-ngua-phu-gia": {"src": "./photos/nghe-non-ngua-phu-gia.webp", "caption": "Nghệ nhân làng Phú Gia (Bình Định xưa) thêu hoa văn lưỡng long và chằm chụp bạc trên chiếc Nón ngựa 10 lớp", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "nghe-banh-tet-tra-cuon": {"src": "./photos/nghe-banh-tet-tra-cuon.webp", "caption": "Đòn Bánh tét Trà Cuôn cắt khoanh xanh mướt màu lá bồ ngót với nhân đậu xanh, trứng muối và thịt ba chỉ", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "mua-roi-can-dan-gian": {"src": "./photos/mua-roi-can-dan-gian.webp", "caption": "Nghệ nhân trình diễn Múa Rối Cạn với các quân rối gỗ sơn son thếp vàng sinh động trước sân đình làng", "credit": "Ảnh minh họa biên tập Nếp Việt"}, "ho-khoan-le-thuy": {"src": "./photos/ho-khoan-le-thuy.webp", "caption": "Đội Hò khoan Lệ Thủy hát đối đáp nhịp nhàng trên thuyền gỗ xuôi dòng sông Kiến Giang lúc chiều tà", "credit": "Ảnh minh họa biên tập Nếp Việt"}}, "proverbs": [{"customId": "le-cung-giao-thua", "verse": "Đêm ba mươi thắp nén hương trầm,\nTiễn năm cũ đi, đón phúc xuân về.", "meaning": "Ghi dấu thời khắc Trừ tịch thiêng liêng chuyển giao giữa năm cũ và năm mới."}, {"customId": "le-cung-giao-thua", "verse": "Giao thừa đèn sáng sân nhà,\nTrong êm ấm đạo, ngoài hòa khí xuân.", "meaning": "Nhắc nếp cúng Giao thừa cả ngoài trời lẫn trong nhà cầu gia đạo thuận hòa."}, {"customId": "tuc-cung-ram-mung-mot", "verse": "Mùng Một hương hoa dâng tổ tiên,\nNgày Rằm thanh tịnh giữ lòng hiền.", "meaning": "Đề cao sự giản dị, thanh tịnh của tục cúng Sóc – Vọng mỗi tháng."}, {"customId": "tuc-cung-ram-mung-mot", "verse": "Lễ quanh năm không bằng Rằm tháng Giêng.", "meaning": "Tục ngữ khẳng định vị trí đặc biệt của ngày Rằm đầu tiên trong chu kỳ cúng Sóc – Vọng."}, {"customId": "le-hoi-phu-day-nam-dinh", "verse": "Tháng Tám giỗ Cha, tháng Ba giỗ Mẹ.", "meaning": "Câu ca cửa miệng nhắc mùa hội Đức Thánh Trần tháng Tám và đại lễ Phủ Dầy thờ Thánh Mẫu tháng Ba."}, {"customId": "le-hoi-phu-day-nam-dinh", "verse": "Dù ai đi ngược về xuôi,\nNhớ về Phủ Dầy mùng ba tháng Ba.", "meaning": "Gợi nhớ ngày chính kỵ Thánh Mẫu Liễu Hạnh tại quần thể di tích Phủ Dầy."}, {"customId": "tuc-hai-loc-dau-xuan", "verse": "Đầu năm mua muối, cuối năm mua vôi.", "meaning": "Tục ngữ gắn với nếp đi lễ đầu xuân mua chút muối cầu tình cảm gia đình đậm đà."}, {"customId": "tuc-hai-loc-dau-xuan", "verse": "Lên chùa thỉnh một lộc xanh,\nCầu cho gia đạo an lành quanh năm.", "meaning": "Khuyến khích nếp đi lễ chùa cầu an và thỉnh lộc đầu xuân văn minh."}, {"customId": "tuc-lai-mat-sau-cuoi", "verse": "Con gái đi lấy chồng xa,\nLại mặt mang lễ về nhà thăm cha.", "meaning": "Ca ngợi đạo hiếu và tình cảm ấm áp của đôi vợ chồng trẻ trong lễ Lại mặt."}, {"customId": "tuc-lai-mat-sau-cuoi", "verse": "Dâu hiền rể thảo đôi bên,\nTình thông gia giữ vững bền trăm năm.", "meaning": "Nhấn mạnh ý nghĩa gắn kết hai họ nội ngoại của nghi thức Nhị hỷ sau cưới."}, {"customId": "tuc-nhap-hoc-le-khai-tam", "verse": "Tiên học lễ, hậu học văn.", "meaning": "Triết lý giáo dục cốt lõi gửi gắm ngay trong buổi lễ Khai tâm nhập học xưa."}, {"customId": "tuc-nhap-hoc-le-khai-tam", "verse": "Muốn sang thì bắc cầu Kiều,\nMuốn con hay chữ thì yêu lấy thầy.", "meaning": "Câu ca dao kinh điển tôn vinh truyền thống tôn sư trọng đạo của người Việt."}, {"customId": "tuc-thuong-luong-mung-nha-moi", "verse": "An cư rồi mới lạc nghiệp.", "meaning": "Đúc kết vai trò nền tảng của ngôi nhà và niềm vui trong ngày cất nóc, tân gia."}, {"customId": "tuc-thuong-luong-mung-nha-moi", "verse": "Bán anh em xa, mua láng giềng gần.", "meaning": "Giải thích ý nghĩa gắn kết tình xóm giềng của bữa cơm Mừng nhà mới."}, {"customId": "le-hoi-yen-tu-quang-ninh", "verse": "Trăm năm tích đức tu hành,\nChưa đi Yên Tử chưa đành lòng tu.", "meaning": "Khẳng định vị thế đất tổ linh thiêng của non thiêng Yên Tử trong lòng Phật tử Việt."}, {"customId": "le-hoi-yen-tu-quang-ninh", "verse": "Cư trần lạc đạo thả tùy duyên.", "meaning": "Câu kệ nổi tiếng của Phật hoàng Trần Nhân Tông đề cao tinh thần sống vui thiện lành giữa đời."}, {"customId": "le-hoi-nghinh-ong-can-gio", "verse": "Rằm tháng Tám biển Cần Giờ,\nĐoàn tàu cờ phướn rước thờ Nam Hải.", "meaning": "Khắc họa cảnh đoàn tàu ngư dân rước kiệu Cá Ông hùng tráng trên cửa biển Cần Giờ."}, {"customId": "le-hoi-nghinh-ong-can-gio", "verse": "Sóng yên biển lặng thuyền đầy cá,\nNhớ ơn Ông độ khắp muôn nơi.", "meaning": "Thể hiện lòng tri ân sâu sắc của ngư dân Nam Bộ đối với Đức Ngài Nam Hải."}, {"customId": "van-hoa-banh-mi-viet-nam", "verse": "Ổ bánh mì giòn nóng sớm mai,\nĐủ chua cay mặn ngọt đường dài.", "meaning": "Ca ngợi sự hài hòa ngũ vị và tiện lợi của Bánh mì Việt Nam."}, {"customId": "van-hoa-banh-mi-viet-nam", "verse": "Bánh mì Sài Gòn đặc ruột thơm bơ,\nTheo chân người Việt đi khắp năm châu.", "meaning": "Ghi nhận hành trình vươn ra thế giới của món bánh mì đường phố Việt Nam."}, {"customId": "van-hoa-com-tam-sai-gon", "verse": "Sườn nướng thơm lừng góc phố quen,\nĐĩa cơm tấm nóng đậm tình miền Nam.", "meaning": "Gợi hương vị khó quên của đĩa cơm tấm sườn bì chả giữa lòng Sài Gòn."}, {"customId": "van-hoa-com-tam-sai-gon", "verse": "Hạt tấm mộc mạc đồng quê,\nLên thành phố hóa món nghề trứ danh.", "meaning": "Nhắc nguồn gốc bình dị từ hạt gạo tấm Nam Bộ của món ăn biểu tượng đô thị."}, {"customId": "nghe-cham-bac-dong-xam", "verse": "Khéo tay chạm bạc Đồng Xâm,\nRồng bay phượng múa nét trầm tinh hoa.", "meaning": "Ca ngợi kỹ thuật thúc nổi tinh xảo trên kim loại quý của nghệ nhân Đồng Xâm."}, {"customId": "nghe-cham-bac-dong-xam", "verse": "Một mũi ve gõ trăm nhịp nhỏ,\nGiữ hồn làng nghề suốt năm trăm năm.", "meaning": "Tôn vinh sự kiên nhẫn và tâm huyết truyền đời của người thợ kim hoàn cổ truyền."}, {"customId": "nghe-non-ngua-phu-gia", "verse": "Ai về Bình Định mà coi,\nNón ngựa Phú Gia đội nắng đội mưa.", "meaning": "Ca ngợi độ bền chắc và vẻ đẹp uy nghi của chiếc Nón ngựa 10 lớp đất võ."}, {"customId": "nghe-non-ngua-phu-gia", "verse": "Mười lớp nan lá thêu rồng phượng,\nChụp bạc sáng ngời nón Phú Gia.", "meaning": "Mô tả kết cấu 10 lớp đặc trưng và đỉnh chụp bạc của Nón ngựa Phú Gia."}, {"customId": "nghe-banh-tet-tra-cuon", "verse": "Bánh tét Trà Cuôn xanh màu lá,\nNhân đậu trứng muối đậm tình quê.", "meaning": "Tôn vinh sắc xanh tự nhiên từ lá bồ ngót và hương vị béo bùi của Bánh tét Trà Cuôn."}, {"customId": "nghe-banh-tet-tra-cuon", "verse": "Đỏ lửa nồi bánh suốt đêm thâu,\nGói tròn xuân ấm đất phương Nam.", "meaning": "Gợi không khí quây quần bên nồi bánh tét ngày giáp Tết miền Tây."}, {"customId": "mua-roi-can-dan-gian", "verse": "Gỗ sung đẽo mặt cười tươi,\nSau màn gấm đỏ rối người múa ca.", "meaning": "Khắc họa nét tài hoa của nghệ nhân thổi hồn cho quân rối gỗ sân đình."}, {"customId": "mua-roi-can-dan-gian", "verse": "Trống chèo giục nhịp sân đình,\nRối cạn kể chuyện nhân tình thế gian.", "meaning": "Nhắc sự hòa quyện giữa diễn xướng rối cạn và âm nhạc dân gian Bắc Bộ."}, {"customId": "ho-khoan-le-thuy", "verse": "Hò khoan Lệ Thủy ngân vang,\nSông Kiến Giang chở nặng tình quê hương.", "meaning": "Ca ngợi âm hưởng rộn ràng của 9 mái Hò khoan trên dòng sông Kiến Giang."}, {"customId": "ho-khoan-le-thuy", "verse": "Người kể trước, bạn xô sau,\nNhịp chày mái đẩy quên sầu gian lao.", "meaning": "Mô tả cấu trúc kể – xô gắn kết cộng đồng trong lao động của người Lệ Thủy."}], "quizzes": [{"q": "Theo phong tục cổ truyền, lễ cúng Giao thừa ngoài trời đêm 30 Tết mang ý nghĩa chính là gì?", "options": ["Cúng tiễn vị Quan Hành khiển năm cũ và đón vị mới", "Cúng mừng sinh nhật gia chủ", "Cúng lễ cầu mưa mùa hạ", "Cúng lễ cưới hỏi"], "answer": 0, "explain": "Lễ cúng Giao thừa ngoài trời (Trừ tịch) nhằm tiễn vị Quan Hành khiển năm cũ bàn giao công việc và nghênh đón vị năm mới.", "customId": "le-cung-giao-thua"}, {"q": "Trong lịch pháp cổ truyền Việt Nam, ngày Mùng Một và ngày Rằm (15 Âm lịch) lần lượt được gọi là gì?", "options": ["Tiết – Khí", "Sóc – Vọng", "Xuân – Thu", "Tiên – Hậu"], "answer": 1, "explain": "Mùng Một Âm lịch gọi là ngày Sóc (khởi đầu tuần trăng mới), còn ngày Rằm 15 gọi là ngày Vọng (trăng tròn đầy).", "customId": "tuc-cung-ram-mung-mot"}, {"q": "Lễ hội Phủ Dầy (tháng Ba Âm lịch) tôn vinh vị Thánh Mẫu nào trong Tứ Bất Tử của người Việt?", "options": ["Mẫu Âu Cơ", "Thánh Mẫu Liễu Hạnh", "Bà Chúa Kho", "Bà Đen"], "answer": 1, "explain": "Quần thể Phủ Dầy là trung tâm hành hương lớn nhất thờ Thánh Mẫu Liễu Hạnh — một trong Tứ Bất Tử của tâm thức Việt.", "customId": "le-hoi-phu-day-nam-dinh"}, {"q": "Nghi thức xếp người thành các chữ Hán lớn cầu thái bình đặc trưng của Lễ hội Phủ Dầy có tên là gì?", "options": ["Hoa trượng hội (Kéo chữ)", "Hát cửa đình", "Đua ghe Ngo", "Lễ Xây chầu"], "answer": 0, "explain": "Hoa trượng hội (Kéo chữ) quy tụ hàng trăm người cầm gậy hoa xếp thành các chữ lớn như 'Mẫu Nghi Thiên Hạ', 'Thiên Hạ Thái Bình'.", "customId": "le-hoi-phu-day-nam-dinh"}, {"q": "Câu tục ngữ 'Đầu năm mua muối, cuối năm mua vôi' gắn với ước vọng nào khi đi lễ đầu xuân?", "options": ["Cầu mưa thuận gió hòa", "Cầu tình cảm gia đình đậm đà, mặn nồng và xua đi điều không may", "Cầu thi cử đỗ đạt", "Cầu xây nhà lớn"], "answer": 1, "explain": "Mua chút muối đầu năm tượng trưng cho sự đậm đà, gắn kết tình cảm gia đình suốt năm mới.", "customId": "tuc-hai-loc-dau-xuan"}, {"q": "Lễ Lại mặt (xưa gọi là Lễ Nhị hỷ) diễn ra khi nào trong chu trình hôn nhân truyền thống?", "options": ["Trước lễ dạm ngõ", "Từ 1 đến 3 ngày sau lễ thành hôn, đôi trẻ về thăm nhà gái", "Sau khi sinh con đầu lòng", "Vào dịp Tết Đoan Ngọ"], "answer": 1, "explain": "Sau lễ rước dâu 1–3 ngày, đôi vợ chồng trẻ mang lễ vật về thăm cha mẹ nhà gái gọi là lễ Lại mặt (Nhị hỷ).", "customId": "tuc-lai-mat-sau-cuoi"}, {"q": "Trong lễ Khai tâm nhập học xưa, thầy đồ thường cầm tay trò nhỏ viết chữ đầu tiên nào để nhắc 'Tiên học lễ, hậu học văn'?", "options": ["Chữ Phú, Quý", "Chữ Nhân, Lễ, Hiếu", "Chữ Long, Phượng", "Chữ Tài, Lộc"], "answer": 1, "explain": "Thầy đồ xưa thường cho trò nhỏ khai bút bằng chữ Nhân (làm người), Lễ, Hiếu để lấy đạo đức làm gốc trước khi học chữ.", "customId": "tuc-nhap-hoc-le-khai-tam"}, {"q": "Trong kiến trúc nhà gỗ cổ truyền, Lễ Thượng lương là nghi thức gắn với công đoạn nào?", "options": ["Đào móng nhà", "Gác thanh đòn dông (cất nóc) lên vị trí cao nhất của mái nhà", "Sơn cửa gỗ", "Đào giếng nước"], "answer": 1, "explain": "Lễ Thượng lương là nghi thức gác thanh đòn dông (cất nóc), thường buộc dải lụa đỏ và cành tre xanh cầu bình an vững bền.", "customId": "tuc-thuong-luong-mung-nha-moi"}, {"q": "Vị vua nào đã lên núi Yên Tử xuất gia năm 1299 và sáng lập Thiền phái Trúc Lâm Yên Tử?", "options": ["Vua Lý Thái Tổ", "Phật hoàng Trần Nhân Tông", "Vua Lê Thánh Tông", "Vua Gia Long"], "answer": 1, "explain": "Sau khi lãnh đạo đại thắng quân Nguyên Mông, Thượng hoàng Trần Nhân Tông xuất gia tại Yên Tử năm 1299, sáng lập Thiền phái Trúc Lâm.", "customId": "le-hoi-yen-tu-quang-ninh"}, {"q": "Lễ hội Xuân Yên Tử hằng năm chính thức khai hội vào ngày nào?", "options": ["Mùng 1 tháng Giêng", "Mùng 6 tháng Giêng", "Mùng 10 tháng Giêng Âm lịch", "Mùng 10 tháng Ba Âm lịch"], "answer": 2, "explain": "Lễ hội Xuân Yên Tử khai hội vào ngày mùng 10 tháng Giêng và kéo dài suốt ba tháng xuân.", "customId": "le-hoi-yen-tu-quang-ninh"}, {"q": "Lễ hội Nghinh Ông Cần Giờ (TP. Hồ Chí Minh) diễn ra vào thời điểm nào trong năm?", "options": ["Rằm tháng Giêng", "Mùng 5 tháng Năm", "Ngày 15 – 17 tháng 8 Âm lịch (dịp Trung Thu)", "23 tháng Chạp"], "answer": 2, "explain": "Khác với nhiều lễ hội Cầu Ngư mùa xuân, Lễ hội Nghinh Ông Cần Giờ tổ chức trọng thể vào dịp Rằm tháng Tám Âm lịch.", "customId": "le-hoi-nghinh-ong-can-gio"}, {"q": "Năm nào danh từ 'banh mi' chính thức được đưa vào Từ điển tiếng Anh Oxford (OED)?", "options": ["2001", "2011", "2018", "2022"], "answer": 1, "explain": "Ngày 24/03/2011, mục từ 'banh mi' chính thức xuất hiện trong Từ điển tiếng Anh Oxford mà không cần dịch sang tiếng Anh.", "customId": "van-hoa-banh-mi-viet-nam"}, {"q": "Gạo tấm — nguyên liệu tạo nên món Cơm tấm Sài Gòn — thực chất là phần nào của hạt gạo?", "options": ["Hạt gạo nếp trộn đậu", "Phần đầu hạt gạo bị vỡ vụn khi xay xát nhưng giữ trọn phôi gạo giàu dinh dưỡng", "Gạo lứt nguyên vỏ", "Hạt gạo phơi nhiều năm"], "answer": 1, "explain": "Gạo tấm là phần đầu hạt gạo vỡ chứa nhiều phôi mầm nhất nên rất thơm, tơi và giàu dinh dưỡng.", "customId": "van-hoa-com-tam-sai-gon"}, {"q": "Trong kỹ thuật chạm bạc Đồng Xâm, nghệ nhân đặt tấm bạc lên chất liệu gì để tạo độ êm và đàn hồi khi gõ mũi ve?", "options": ["Bàn đá hoa cương", "Bàn nhựa thông trộn gạch non", "Bàn sắt đúc", "Khung tre đan"], "answer": 1, "explain": "Tấm bạc được gắn lên mặt bàn nhựa thông để giữ cố định và tạo độ đàn hồi vừa đủ giúp thúc nổi hoa văn sắc nét mà không rách thủng.", "customId": "nghe-cham-bac-dong-xam"}, {"q": "Nghề làm Nón ngựa Phú Gia (Bình Định xưa) nổi tiếng nhờ kết cấu đặc biệt nào?", "options": ["Chỉ có 1 lớp lá mỏng trong suốt", "Kết cấu 10 lớp nan – lá bền chắc, thêu rồng phượng và gắn chụp bạc trên đỉnh", "Đan hoàn toàn bằng sợi cói", "Làm từ vỏ cây dó"], "answer": 1, "explain": "Nón ngựa Phú Gia hội tụ 10 công đoạn và 10 lớp nan – lá bền chắc, thêu họa tiết rồng phượng sắc sảo và gắn chụp bạc trên đỉnh.", "customId": "nghe-non-ngua-phu-gia"}, {"q": "Màu xanh ngọc bích tự nhiên của lớp nếp Bánh tét Trà Cuôn chuẩn gốc được tạo từ loại lá nào?", "options": ["Lá chuối khô", "Nước cốt lá bồ ngót (rau ngót) giã tươi", "Lá trà xanh", "Lá sen non"], "answer": 1, "explain": "Nghệ nhân Trà Cuôn giã lọc nước cốt lá bồ ngót tươi trộn vào nếp sáp tạo sắc xanh ngọc tự nhiên và hương thơm dịu nhẹ.", "customId": "nghe-banh-tet-tra-cuon"}, {"q": "Loại gỗ nào thường được các nghệ nhân Múa Rối Cạn dân gian ưa chuộng để đẽo quân rối vì nhẹ và dễ chạm khắc?", "options": ["Gỗ lim", "Gỗ sung", "Gỗ cẩm lai", "Gỗ nghiến"], "answer": 1, "explain": "Gỗ sung nhẹ, mềm vừa phải, ít nứt và bám sơn ta tốt nên là vật liệu truyền thống để điêu khắc quân rối dân gian.", "customId": "mua-roi-can-dan-gian"}, {"q": "Hệ thống di sản Hò khoan Lệ Thủy (Quảng Bình xưa) có bao nhiêu 'mái' (làn điệu) cơ bản?", "options": ["3 mái", "5 mái", "9 mái", "12 mái"], "answer": 2, "explain": "Hò khoan Lệ Thủy có 9 mái hò phong phú (Mái Chè, Mái Nện, Mái Ba, Mái Xắp, Mái Ruỗi, Mái Nhì, Mái Khơi, Mái Nậu và Hò Nậu Xăm).", "customId": "ho-khoan-le-thuy"}, {"q": "Dòng sông nào gắn liền với không gian diễn xướng và lễ hội đua thuyền của di sản Hò khoan Lệ Thủy?", "options": ["Sông Hương", "Sông Kiến Giang", "Sông Thu Bồn", "Sông Lam"], "answer": 1, "explain": "Hò khoan Lệ Thủy gắn bó máu thịt với đời sống lao động và lễ hội đua thuyền hằng năm trên dòng sông Kiến Giang.", "customId": "ho-khoan-le-thuy"}, {"q": "Bộ đôi đặc trưng trong cấu trúc diễn xướng của Hò khoan Lệ Thủy được gọi là gì?", "options": ["Kể (lĩnh xướng) và Xô (đồng thanh hưởng ứng)", "Đào và Kép", "Xây chầu và Đại bội", "Trống đế và Phách"], "answer": 0, "explain": "Hò khoan Lệ Thủy kết hợp giữa một người lĩnh xướng ứng tác ('kể') và tập thể đồng thanh hòa nhịp ('xô').", "customId": "ho-khoan-le-thuy"}], "provinceLinks": {"ninh-binh": ["le-hoi-phu-day-nam-dinh"], "quang-ninh": ["le-hoi-yen-tu-quang-ninh"], "tp-hcm": ["le-hoi-nghinh-ong-can-gio", "van-hoa-banh-mi-viet-nam", "van-hoa-com-tam-sai-gon"], "hung-yen": ["nghe-cham-bac-dong-xam"], "gia-lai": ["nghe-non-ngua-phu-gia"], "vinh-long": ["nghe-banh-tet-tra-cuon"], "ha-noi": ["mua-roi-can-dan-gian", "tuc-nhap-hoc-le-khai-tam"], "quang-tri": ["ho-khoan-le-thuy"]}};
+  Object.assign(d.SOURCES, p.sources);
+  d.CUSTOMS.push(...p.customs);
+  Object.assign(d.CUSTOM_PHOTOS, p.photos);
+  d.FOLK_PROVERBS.push(...p.proverbs);
+  d.QUIZ_QUESTIONS.push(...p.quizzes);
+  for (const [pid, cids] of Object.entries(p.provinceLinks)) {
+    const entry = d.PROVINCE_CUSTOMS_MAP && d.PROVINCE_CUSTOMS_MAP[pid];
+    if (entry && Array.isArray(entry.customIds)) {
+      for (const cid of cids) {
+        if (!entry.customIds.includes(cid)) entry.customIds.push(cid);
+      }
+    }
+  }
+})();
+
+
+/* === ĐỢT V (v10.1.0): TRỢ LÝ VĂN KHẤN 2.0 (45 BÀI KHẤN & DANH MỤC MÂM LỄ) === */
+(function () {
+  const d = window.NEPVIET_DATA;
+  const p = {"newPrayers": {"le-cung-giao-thua": {"title": "Văn khấn Giao thừa (Trừ tịch — Ngoài trời & Trong nhà)", "structure": "Kính cáo giờ Tý giao hòa năm cũ – năm mới → Tiễn vị Hành khiển năm cũ, nghênh đón vị Hành khiển năm mới → Kính mời Gia tiên chứng giám, cầu tân niên bình an.", "text": "Nam mô A Di Đà Phật! (3 lần)\nKính lạy Đức Đương Lai Hạ Sinh Di Lặc Tôn Phật, kính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần, kính lạy ngài Cựu niên Đương cai Hành khiển cùng ngài Tân niên Đương cai Hành khiển và các vị Thổ công Táo quân bản gia.\nNay phút giao thừa vừa điểm, năm cũ qua đi, năm mới đón về, vạn vật khai xuân, nhân tâm hân hoan. Tín chủ chúng con thành tâm sắm sửa hương đăng, hoa quả, trà tửu, lễ bạc lòng thành kính dâng trước án.\nCúi xin chư vị Tôn thần cùng liệt vị Gia tiên nội ngoại chứng giám tâm thành, tiễn trừ điều cũ chưa trọn, ban cho toàn gia năm mới thân tâm an lạc, gia đạo hòa thuận, bách sự hanh thông, vạn sự cát tường.", "hanVietNotes": [{"term": "Trừ tịch", "meaning": "Thời khắc trừ bỏ điều cũ của đêm cuối năm, đón chào ánh sáng năm mới lúc giờ Tý (23h–01h)."}, {"term": "Hành khiển", "meaning": "Vị thần trông coi việc nhân gian theo chu kỳ từng năm trong tín ngưỡng dân gian xưa."}, {"term": "Tân niên cát tường", "meaning": "Năm mới lành tốt, mọi việc hanh thông, thuận hòa."}], "sourceId": "tvh-giale-cotruyen"}, "tuc-cung-ram-mung-mot": {"title": "Văn khấn Rằm & Mùng Một (Sóc – Vọng hằng tháng)", "structure": "Kính cáo ngày Sóc (Mùng 1) hoặc ngày Vọng (Rằm) → Kính trình Thổ công và Gia tiên → Cầu tháng mới bình an, tinh tấn.", "text": "Nam mô A Di Đà Phật! (3 lần)\nKính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần, kính lạy ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ địa, ngài Bản gia Táo quân cùng chư vị Thần linh cai quản trong xứ này.\nKính lạy Cao Tằng Tổ Khảo, Cao Tằng Tổ Tỷ, Bá Thúc Huynh Đệ, Cô Di Tỷ Muội nội ngoại gia tiên.\nHôm nay là ngày Sóc / Vọng trong tháng, tín chủ chúng con thành tâm sửa biện hương hoa, trà quả, nước sạch thắp nén tâm hương kính dâng trước án.\nCúi xin chư vị Tôn thần và Gia tiên giáng lâm trước án, chứng giám lòng thành, phù hộ độ trì cho toàn gia tháng mới bình an, sức khỏe dồi dào, công việc hanh thông, con cháu hiếu thuận.", "hanVietNotes": [{"term": "Sóc – Vọng", "meaning": "Sóc là ngày Mùng 1 (trăng bắt đầu ló), Vọng là ngày Rằm 15 (trăng tròn đầy)."}, {"term": "Cao Tằng Tổ Khảo", "meaning": "Bậc tiên tổ nhiều đời (ông sơ, ông cố) bên nội ngoại trong gia tộc."}], "sourceId": "tvh-giale-cotruyen"}, "le-hoi-phu-day-nam-dinh": {"title": "Văn khấn Mẫu Liễu Hạnh (Lễ hội Phủ Dầy)", "structure": "Kính lễ Tam Tòa Thánh Mẫu & Đức Thánh Mẫu Liễu Hạnh → Bày tỏ lòng thành hướng về cội nguồn Đạo Mẫu → Cầu quốc thái dân an, gia đạo an khang.", "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy Tam Tòa Thánh Mẫu, kính lạy Đức Thánh Mẫu Liễu Hạnh — Chế Thắng Hòa Diệu Đại Vương, cùng Hội đồng Tứ Phủ Công đồng, Ngũ Vị Tôn Ông, Chầu Bà, Ông Hoàng, Cô, Cậu tại chốn linh từ.\nHôm nay nhân tiết tháng Ba hội Phủ, tín chủ chúng con một lòng thành kính sửa biện hương hoa, oản quả, trà thanh kính dâng trước điện Mẫu.\nCúi xin Thánh Mẫu từ bi chứng giám tâm thành, che chở cho đất nước thái bình, mưa thuận gió hòa, phù hộ cho gia đình chúng con tai qua nạn khỏi, tâm sáng chí bền, gia đạo thuận hòa, mọi sự cát lành.", "hanVietNotes": [{"term": "Tam Tòa Thánh Mẫu", "meaning": "Ba vị Thánh Mẫu cai quản Thiên phủ (Mẫu Thượng Thiên), Nhạc phủ (Mẫu Thượng Ngàn) và Thoải phủ (Mẫu Thoải)."}, {"term": "Linh từ", "meaning": "Ngôi đền, phủ linh thiêng thờ bậc thánh nhân, thần linh."}], "sourceId": "bvhttdl-phuday-yentu"}, "tuc-hai-loc-dau-xuan": {"title": "Văn khấn Đi lễ Chùa & Cầu an đầu xuân", "structure": "Đảnh lễ Tam Bảo chư Phật → Khởi niệm tri ân và phát nguyện sống thiện lành → Cầu bình an cho gia đình và muôn loài.", "text": "Nam mô Bổn Sư Thích Ca Mâu Ni Phật! (3 lần)\nĐệ tử chúng con thành tâm kính lạy mười phương chư Phật, chư vị Bồ Tát, chư Hiền Thánh Tăng và Hộ Pháp Thiện Thần tại bổn tự.\nNhân tiết đầu xuân năm mới, chúng con đến cửa thiền dâng nén tâm hương, hoa tươi quả sạch, lòng thành hướng về Tam Bảo.\nNguyện xin chư Phật gia hộ cho cha mẹ hiện tiền tăng long phúc thọ, cửu huyền thất tổ siêu sinh tịnh độ, gia quyến bình an, trí tuệ sáng suốt. Chúng con xin giữ gìn cây xanh cửa Phật, chỉ xin đón chút lộc tinh thần để năm mới sống hiền hòa và gieo nhiều nhân lành.", "hanVietNotes": [{"term": "Tam Bảo", "meaning": "Ba ngôi báu của đạo Phật gồm Phật, Pháp và Tăng."}, {"term": "Cửu huyền thất tổ", "meaning": "Chín đời con cháu và bảy đời tổ tiên trong dòng họ."}], "sourceId": "tvh-giale-cotruyen"}, "tuc-lai-mat-sau-cuoi": {"title": "Văn khấn Lễ Lại mặt (Nhị hỷ) tại nhà gái", "structure": "Kính cáo Gia tiên nhà gái việc đôi tân hôn trở về thăm nhà → Tri ân công dưỡng dục của song thân → Cầu chúc vợ chồng thuận hòa, hai họ bền chặt.", "text": "Kính lạy Cao Tằng Tổ Khảo, Cao Tằng Tổ Tỷ cùng liệt vị Gia tiên nội ngoại nhà gái.\nHôm nay là ngày lành tháng tốt, sau lễ thành hôn viên mãn, đôi vợ chồng trẻ chúng con sửa biện lễ vật gồm trầu cau, trà bánh, hoa quả trở về làm lễ Lại mặt (Nhị hỷ), kính dâng lên bàn thờ tổ tiên và vấn an cha mẹ.\nChúng con xin tri ân công đức sinh thành dưỡng dục của ông bà cha mẹ hai bên. Cúi xin chư vị Gia tiên chứng giám lòng hiếu thảo, phù hộ cho đôi vợ chồng trẻ đồng tâm hiệp lực, thủy chung son sắt, xây dựng tổ ấm thuận hòa, hiếu kính hai bên nội ngoại.", "hanVietNotes": [{"term": "Nhị hỷ / Lại mặt", "meaning": "Lễ cô dâu chú rể trở về nhà gái sau ngày cưới (thường sau 1–3 ngày) để lễ gia tiên và thăm hỏi cha mẹ."}, {"term": "Vấn an", "meaning": "Thăm hỏi sức khỏe, bày tỏ sự kính trọng đối với bậc sinh thành."}], "sourceId": "tvh-giale-cotruyen"}, "tuc-nhap-hoc-le-khai-tam": {"title": "Văn khấn Lễ Khai tâm & Nhập học đầu năm", "structure": "Kính lễ Đức Khổng Tử, bậc Tiên hiền & Gia tiên → Khai báo con cháu bước vào chặng đường học tập mới → Cầu trí tuệ khai mở, hiếu học thành tài.", "text": "Kính lạy Đức Chí Thánh Tiên Sư, các bậc Tiên hiền khoa bảng nước Việt cùng liệt vị Gia tiên nội ngoại.\nHôm nay là ngày lành tháng tốt, con cháu trong nhà bước vào lễ Khai tâm / năm học mới. Gia đình chúng con thành tâm sắm sửa hương hoa, trầu cau, trà quả cùng nghiên bút sách vở kính dâng trước án.\nCúi xin các bậc Tiên hiền và Gia tiên chứng giám, khai tâm mở trí cho con trẻ sáng dạ, chăm ngoan, kính thầy mến bạn, giữ trọn đạo hiếu và lễ nghĩa, học hành tấn tới để mai sau giúp ích cho gia đình và quê hương.", "hanVietNotes": [{"term": "Khai tâm", "meaning": "Mở mang trí tuệ và đạo lý làm người cho trẻ khi bắt đầu học chữ."}, {"term": "Tiên hiền", "meaning": "Các bậc hiền tài, nhà giáo, danh nhân khoa bảng đời trước."}], "sourceId": "tvh-giale-cotruyen"}, "tuc-thuong-luong-mung-nha-moi": {"title": "Văn khấn Lễ Thượng lương (Cất nóc) & Mừng nhà mới", "structure": "Kính cáo Hoàng Thiên Hậu Thổ & Thần linh bản xứ → Báo lễ đặt đòn dông / hoàn thiện mái ấm → Cầu công trình vững bền, gia đạo hưng thịnh.", "text": "Nam mô A Di Đà Phật! (3 lần)\nKính lạy Hoàng Thiên Hậu Thổ chư vị Tôn thần, kính lạy ngài Đương niên Thái Tuế, ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ địa, Thần tài cùng chư vị Tôn thần cai quản trong khu vực này.\nHôm nay là ngày lành tháng tốt, tín chủ chúng con khởi làm lễ Thượng lương (cất nóc) / mừng hoàn thiện ngôi nhà mới. Chúng con thành tâm sửa biện hương hoa, lễ vật, trầu cau, trà quả kính dâng trước án.\nCúi xin chư vị Tôn thần chứng giám, phù hộ cho đội ngũ thợ thuyền thi công bình an vô sự, ngôi nhà bền vững ấm cúng, từ nay về sau gia đạo yên vui, hòa thuận, tài lộc hanh thông.", "hanVietNotes": [{"term": "Thượng lương", "meaning": "Nghi lễ gác thanh đòn dông (xà nóc) lên đỉnh mái nhà, đánh dấu phần khung mái hoàn thành."}, {"term": "Bản xứ Thổ địa", "meaning": "Vị thần đất cai quản trực tiếp khu vực ngôi nhà tọa lạc."}], "sourceId": "tvh-giale-cotruyen"}, "le-hoi-yen-tu-quang-ninh": {"title": "Văn khấn Hành hương Yên Tử — Thiền phái Trúc Lâm", "structure": "Đảnh lễ Đức Phật Hoàng Trần Nhân Tông & Trúc Lâm Tam Tổ → Tưởng niệm tinh thần nhập thế giữ nước → Cầu tâm an trí sáng, quốc thái dân an.", "text": "Nam mô Bổn Sư Thích Ca Mâu Ni Phật! (3 lần)\nChúng con thành tâm kính lạy Đức Điều Ngự Giác Hoàng Trần Nhân Tông — Sơ Tổ Thiền phái Trúc Lâm Yên Tử, kính lạy Nhị Tổ Pháp Loa, Tam Tổ Huyền Quang cùng chư vị Lịch đại Tổ sư.\nHôm nay chúng con có duyên lành hành hương về non thiêng Yên Tử, dâng nén tâm hương thanh tịnh tưởng nhớ công đức hộ quốc an dân và tinh thần Cư trần lạc đạo của các bậc tiền nhân.\nNguyện xin Tam Bảo và chư vị Tổ sư gia hộ cho đất nước phồn vinh, gia đình chúng con thân tâm an lạc, biết sống tỉnh thức, giữ gìn nếp nhà nhân hậu và lan tỏa điều thiện lành giữa đời thường.", "hanVietNotes": [{"term": "Điều Ngự Giác Hoàng", "meaning": "Tôn hiệu của Phật Hoàng Trần Nhân Tông sau khi xuất gia tu hành tại Yên Tử."}, {"term": "Cư trần lạc đạo", "meaning": "Sống giữa đời thường mà vẫn giữ tâm an vui theo đạo lý — tư tưởng cốt lõi của Thiền phái Trúc Lâm."}], "sourceId": "bvhttdl-phuday-yentu"}, "le-hoi-nghinh-ong-can-gio": {"title": "Văn khấn Lễ Nghinh Ông (Cầu ngư Nam Bộ)", "structure": "Kính lễ Đức Nam Hải Đại Tướng Quân (Cá Ông) & Thần Biển → Tri ân công đức cứu độ ngư dân → Cầu sóng yên biển lặng, mùa cá bội thu.", "text": "Kính lạy Đức Nam Hải Cự Tộc Ngọc Lân Tôn Thần (Đức Cá Ông), kính lạy Thủy Long Thần Nữ, Tiền hiền khai khẩn, Hậu hiền khai cơ cùng chư vị Thần linh bảo hộ vùng biển.\nHôm nay nhân tiết Lễ hội Nghinh Ông, bà con ngư dân và tín chủ chúng con thành tâm sắm sửa hương đăng, hoa quả, trà tửu, lễ vật kính dâng tại Lăng Ông.\nChúng con khắc ghi ân đức độ trì của Đức Ông mỗi khi thuyền bè gặp phong ba ngoài khơi xa. Cúi xin Tôn thần chứng giám lòng thành, phù hộ cho trời yên biển lặng, tàu thuyền ra khơi về bến an toàn, đánh bắt thuận mùa, xóm làng biển bình an no ấm.", "hanVietNotes": [{"term": "Nam Hải Cự Tộc Ngọc Lân", "meaning": "Tôn hiệu trang trọng triều Nguyễn sắc phong cho Cá Ông (cá voi) cứu giúp người đi biển."}, {"term": "Tiền hiền – Hậu hiền", "meaning": "Những bậc tiền nhân đi trước mở đất, lập làng và những người kế tục giữ gìn cộng đồng."}], "sourceId": "bvhttdl-nghinhong-cangio"}, "le-hoi-den-tran-khai-an": {"title": "Văn khấn Đền Trần & Tưởng niệm Triều Trần", "structure": "Kính lễ 14 vị Hoàng đế nhà Trần & Đức Thánh Trần Hưng Đạo → Bày tỏ lòng tri ân hào khí Đông A → Cầu quốc thái dân an, giữ trọn đức liêm chính.", "text": "Kính lạy 14 vị Hoàng đế Triều Trần, kính lạy Đức Thánh Trần — Hưng Đạo Đại Vương Trần Quốc Tuấn cùng các bậc Vương công, Danh tướng, Văn võ bá quan nhà Trần.\nHôm nay nhân tiết đầu xuân tại chốn linh từ Đền Trần, chúng con thành tâm dâng nén hương thơm, hoa tươi quả sạch tưởng niệm công đức hiển hách ba lần phá giặc giữ yên bờ cõi Đại Việt.\nCúi xin anh linh các bậc tiên đế và Đức Thánh Trần chứng giám lòng thành, phù hộ cho non sông vững bền, gia đình chúng con luôn ghi nhớ lời răn Tích phúc vô cương, sống ngay thẳng, làm việc tận tâm và gặp nhiều điều cát lành.", "hanVietNotes": [{"term": "Tích phúc vô cương", "meaning": "Bốn chữ khắc trên ấn Đền Trần, nhắc nhở con cháu tích tụ phúc đức lâu bền thì mới hưởng lộc bền vững."}, {"term": "Hào khí Đông A", "meaning": "Khí phách đoàn kết, quật cường của quân dân thời Trần (chữ Trần 陳 chiết tự gồm chữ Đông 東 và chữ A 阿)."}], "sourceId": "bvhttdl-dentran-chuahuong"}, "le-hoi-chua-huong": {"title": "Văn khấn Trẩy hội Chùa Hương (Động Hương Tích)", "structure": "Đảnh lễ Đức Quán Thế Âm Bồ Tát tại Nam Thiên Đệ Nhất Động → Phát tâm hướng thiện → Cầu bình an, gia đạo thuận hòa.", "text": "Nam mô Đại Từ Đại Bi Quán Thế Âm Bồ Tát! (3 lần)\nĐệ tử chúng con thành tâm kính lạy mười phương chư Phật, kính lạy Đức Quán Thế Âm Bồ Tát tại chùa Thiên Trù và động Hương Tích — Nam Thiên Đệ Nhất Động.\nNhân mùa lễ hội xuân Hương Sơn, chúng con nương dòng suối Yến về cửa Phật, thành tâm dâng hương hoa, quả ngọt thanh tịnh.\nCúi xin Đức Bồ Tát từ bi soi sáng, hộ trì cho gia đình chúng con thân tâm khang thái, tai qua nạn khỏi, nuôi dưỡng lòng nhân ái, biết lắng nghe và sẻ chia để mỗi ngày đều an vui.", "hanVietNotes": [{"term": "Nam Thiên Đệ Nhất Động", "meaning": "Năm chữ chúa Trịnh Sâm đề khắc trên vách đá động Hương Tích năm 1770, ca ngợi động đẹp bậc nhất trời Nam."}, {"term": "Quán Thế Âm", "meaning": "Vị Bồ Tát lắng nghe tiếng kêu khổ của thế gian để cứu độ bằng lòng từ bi."}], "sourceId": "bvhttdl-dentran-chuahuong"}, "le-khao-le-the-linh-hoang-sa": {"title": "Văn khấn Lễ Khao lề thế lính Hoàng Sa (Tri ân Hải đội)", "structure": "Kính cáo chư vị Tiền hiền khai khẩn đảo Lý Sơn & anh linh Hải đội Hoàng Sa → Tưởng niệm công ơn giữ biển → Cầu bình an cho quê hương biển đảo.", "text": "Kính lạy chư vị Tiền hiền các tộc họ trên đảo Lý Sơn, kính lạy anh linh các hùng binh Hải đội Hoàng Sa — Trường Sa qua các thời kỳ đã vượt sóng dữ vâng mệnh triều đình đi đo đạc thủy trình, cắm mốc chủ quyền nơi biển Đông.\nHôm nay trong không khí trang nghiêm tưởng niệm, chúng con thành tâm dâng nén hương trầm, lễ vật thanh khiết tri ân công đức hy sinh cao cả của các bậc tiền nhân.\nCúi xin anh linh các bậc hùng binh an nghỉ nơi cõi vĩnh hằng, tiếp tục phù hộ cho vùng biển đảo quê hương mãi bình yên, ngư dân ra khơi thuận buồm xuôi gió, thế hệ mai sau luôn ghi khắc đạo lý uống nước nhớ nguồn.", "hanVietNotes": [{"term": "Khao lề thế lính", "meaning": "Nghi lễ tri ân và cầu an (dùng hình nhân thế mạng thả thuyền giấy) tiễn các hùng binh Hoàng Sa xưa ra khơi."}, {"term": "Thủy trình", "meaning": "Tuyến đường biển, hải đồ được ghi chép khi đi biển xa."}], "sourceId": "bvhttdl-hoangsa-cahue"}, "le-hoi-giong-phu-dong": {"title": "Văn khấn Đức Thánh Gióng — Phù Đổng Thiên Vương", "structure": "Kính lễ Đức Phù Đổng Thiên Vương (một trong Tứ Bất Tử) → Tưởng niệm tinh thần yêu nước tuổi trẻ → Cầu sức khỏe, ý chí kiên cường.", "text": "Kính lạy Đức Phù Đổng Thiên Vương — Xung Thiên Thần Vương, bậc anh hùng kiệt xuất trong Tứ Bất Tử của dân tộc Việt Nam.\nHôm nay tại chốn linh từ đền Phù Đổng / đền Sóc, tín chủ chúng con thành tâm dâng hương hoa, lễ vật đạm bạc gồm cà pháo, cơm nắm và quả sạch tưởng nhớ công ơn đánh giặc Ân giữ yên bờ cõi Văn Lang.\nCúi xin Đức Thánh chứng giám lòng thành, phù hộ cho quốc thái dân an, con cháu chúng con mạnh khỏe cường tráng, nuôi dưỡng chí lớn, dám gánh vác việc nghĩa và bảo vệ điều tốt đẹp.", "hanVietNotes": [{"term": "Tứ Bất Tử", "meaning": "Bốn vị thánh bất tử trong tín ngưỡng Việt: Tản Viên Sơn Thánh, Phù Đổng Thiên Vương, Chử Đồng Tử và Thánh Mẫu Liễu Hạnh."}, {"term": "Xung Thiên Thần Vương", "meaning": "Tôn hiệu của Thánh Gióng sau khi đánh tan giặc và cưỡi ngựa sắt bay về trời tại núi Sóc."}], "sourceId": "unesco-hoigiong-2010"}, "tuc-dat-ten-tranh-huy": {"title": "Văn khấn Lễ Đặt tên & Khai báo Gia tiên", "structure": "Kính cáo Gia tiên nội ngoại về thành viên mới → Xướng tên húy / tên chính thức của bé → Cầu bé hay ăn chóng lớn, rạng danh dòng họ.", "text": "Kính lạy Cao Tằng Tổ Khảo, Cao Tằng Tổ Tỷ cùng liệt vị Gia tiên nội ngoại dòng họ.\nHôm nay là ngày lành tháng tốt, gia đình chúng con vui mừng đón chào thành viên mới, thành tâm sắm sửa hương hoa, trầu cau, xôi chè kính cáo trước bàn thờ tổ tiên.\nTheo gia phong kính trên nhường dưới và phép tránh húy của ông bà, gia đình xin đặt tên cho cháu là ... (xướng họ tên bé), gửi gắm ước mong cháu lớn lên nhân hậu, sáng trí, vững vàng.\nCúi xin chư vị Gia tiên chứng giám, ghi nhận cháu vào sổ gia tộc, phù hộ cho cháu bình an khỏe mạnh, ngoan hiền hiếu thảo, tiếp nối nếp nhà tốt đẹp.", "hanVietNotes": [{"term": "Tránh húy / Kiêng húy", "meaning": "Tục không đặt tên con cháu trùng với tên thật của bậc ông bà, tổ tiên để tỏ lòng tôn kính."}, {"term": "Gia phong", "meaning": "Nếp sống, lễ nghi và truyền thống đạo đức tốt đẹp lưu truyền trong gia đình."}], "sourceId": "nvh-le-tuc-vong-doi"}, "banh-chung-banh-day-truyen-thuyet": {"title": "Văn khấn Dâng Bánh chưng – Bánh giầy Tiên tổ", "structure": "Kính lễ Vua Hùng, Hoàng tử Lang Liêu & Gia tiên → Dâng cặp bánh vuông tròn tượng trưng Trời – Đất → Tri ân hạt ngọc quê hương, cầu năm mới no ấm.", "text": "Kính lạy các Vua Hùng dựng nước, kính lạy bậc tiền nhân Lang Liêu cùng liệt vị Gia tiên nội ngoại.\nHôm nay nhân dịp Tết cổ truyền / Giỗ Tổ, con cháu chúng con thành tâm gói dâng cặp bánh chưng xanh vuông vức tượng Đất, bánh giầy trắng tròn đầy tượng Trời, kết tinh từ hạt nếp thơm, đỗ xanh và lá dong quê nhà.\nChúng con xin tri ân công đức mở mang bờ cõi của tiên tổ và hạt gạo nuôi sống bao đời con Lạc cháu Hồng. Cúi xin tổ tiên chứng giám lòng thành, phù hộ cho gia đình quanh năm no đủ, đoàn viên ấm áp và giữ mãi hương vị quê hương.", "hanVietNotes": [{"term": "Trời tròn Đất vuông", "meaning": "Triết lý vũ trụ cổ phương Đông gửi gắm trong hình dáng bánh giầy tròn và bánh chưng vuông."}, {"term": "Hạt ngọc quê hương", "meaning": "Cách gọi trân quý đối với hạt lúa nếp — cội nguồn của nền văn minh lúa nước."}], "sourceId": "pkb-1915"}}, "prayerMeta": {"le-cung-giao-thua": {"group": "tet-thoi-tiet", "offerings": ["Hương thơm & cặp đèn/nến", "Gà trống luộc ngậm hoa hồng (hoặc mâm chay)", "Bánh chưng / xôi gấc", "Trầu cau & hoa tươi", "Ngũ quả & trà, rượu trắng", "Nước sạch & muối gạo"], "etiquette": "Cúng ngoài trời trước (chính giờ Tý 23h–01h) để tiễn – đón Hành khiển, sau đó cúng Gia tiên trong nhà. Khấn chậm rãi, giữ lòng thanh thản đón năm mới."}, "tet-nguyen-dan": {"group": "tet-thoi-tiet", "offerings": ["Mâm ngũ quả theo vùng miền", "Bánh chưng (Bắc) hoặc bánh tét (Trung – Nam)", "Mâm cỗ mặn hoặc cỗ chay ngày Mùng 1", "Hoa đào / hoa mai & trầu cau", "Trà nóng, rượu trắng & nước sạch"], "etiquette": "Cúng sáng Mùng 1 (khởi đầu năm mới) trước khi chúc Tết và xuất hành. Ăn mặc chỉnh tề, cả gia đình cùng đứng trang nghiêm trước bàn thờ."}, "ong-cong-ong-tao": {"group": "tet-thoi-tiet", "offerings": ["3 bộ mũ áo Táo quân (hoặc lễ đơn giản không đốt nhiều vàng mã)", "3 con cá chép sống thả sông/hồ sạch", "Hương, hoa cúc, trầu cau", "Xôi gấc, gà luộc hoặc mâm cơm chay", "Trà, rượu & đĩa trái cây"], "etiquette": "Thường cúng trước 12 giờ trưa ngày 23 tháng Chạp. Khi phóng sinh cá chép, thả nhẹ nhàng ở nơi nước sạch và không vứt túi nilon xuống sông hồ."}, "tuc-cung-ram-mung-mot": {"group": "tet-thoi-tiet", "offerings": ["Hương thơm & nước lọc sạch", "Hoa tươi (hoa cúc, hoa huệ hoặc hoa sen)", "Đĩa trái cây tươi theo mùa", "Trầu cau & trà nóng", "Xôi chè hoặc mâm cơm chay thanh đạm (tùy gia đình)"], "etiquette": "Lau dọn bàn thờ sạch sẽ bằng khăn riêng trước khi thắp hương. Nên cúng vào buổi sáng hoặc chiều tối ngày Mùng 1 và Rằm hằng tháng."}, "tuc-xong-dat-mung-tuoi": {"group": "tet-thoi-tiet", "offerings": ["Trà sen / trà mạn tiếp khách", "Khay mứt Tết & hạt dưa", "Phong bao lì xì đỏ mới", "Hương hoa trên bàn thờ Gia tiên"], "etiquette": "Sau khi thắp hương Gia tiên, gia chủ đón người xông đất hợp vía, nói lời chúc tốt lành và tránh nhắc chuyện buồn đầu năm."}, "tet-nguyen-tieu": {"group": "tet-thoi-tiet", "offerings": ["Chè trôi nước (bánh trôi)", "Hoa tươi & mâm ngũ quả", "Hương, đèn, trà, nước sạch", "Mâm cỗ chay cúng Phật & cỗ mặn/chay cúng Gia tiên"], "etiquette": "Rằm tháng Giêng ('Cúng cả năm không bằng Rằm tháng Giêng') thường cúng vào giờ Ngọ (11h–13h) hoặc buổi sáng ngày 15 tháng Giêng."}, "tet-han-thuc": {"group": "tet-thoi-tiet", "offerings": ["Bánh trôi (3 hoặc 5 bát nhỏ)", "Bánh chay (3 hoặc 5 bát nhỏ)", "Hương, hoa tươi & trầu cau", "Trà nóng & ly nước sạch"], "etiquette": "Cúng vào ngày mùng 3 tháng 3 Âm lịch để tưởng nhớ cội nguồn. Nên dùng đĩa bánh làm mới trong ngày, dâng hương giản dị ấm cúng."}, "tet-thanh-minh": {"group": "tet-thoi-tiet", "offerings": ["Hương, nến, hoa tươi & trầu cau", "Đĩa trái cây & trà rượu", "Xôi, gà luộc hoặc bánh trái nguội", "Dụng cụ phát quang, sửa sang phần mộ"], "etiquette": "Khi tảo mộ cần xin phép Thổ thần bản xứ trước rồi mới dọn cỏ, đắp đất và thắp hương phần mộ tổ tiên; chú ý dập tàn hương an toàn cháy nổ."}, "tet-doan-ngo": {"group": "tet-thoi-tiet", "offerings": ["Cơm rượu nếp cái hoa vàng (hoặc rượu nếp cẩm)", "Trái cây mùa hè (mận, vải, xoài, dưa hấu)", "Bánh ú tro (bánh gio)", "Hương, hoa tươi & nước sạch"], "etiquette": "Cúng vào chính Ngọ (11h–13h) ngày mùng 5 tháng 5 Âm lịch — thời điểm dương khí thịnh nhất trong năm."}, "le-vu-lan-ram-thang-bay": {"group": "tet-thoi-tiet", "offerings": ["Mâm cỗ chay thanh tịnh cúng Phật", "Mâm cơm gia đình cúng Gia tiên", "Cháo loãng, bỏng gạo, khoai luộc (nếu cúng thí thực ngoài sân)", "Hoa sen / hoa cúc, trái cây & trà"], "etiquette": "Cúng Phật và Gia tiên trong nhà trước vào ban ngày; nếu cúng thí thực (cô hồn) thì đặt mâm ngoài sân vào chiều tối, hạn chế đốt nhiều vàng mã."}, "tet-trung-thu": {"group": "tet-thoi-tiet", "offerings": ["Bánh nướng & bánh dẻo", "Mâm ngũ quả mùa thu (bưởi, hồng, na, chuối, cốm)", "Trà sen nóng", "Hương, hoa tươi & đèn lồng cho trẻ nhỏ"], "etiquette": "Cúng Gia tiên vào chiều tối ngày 15 tháng 8 Âm lịch trước khi cả nhà cùng phá cỗ trông trăng."}, "tet-ha-nguyen-com-moi": {"group": "tet-thoi-tiet", "offerings": ["Cơm nấu từ gạo nếp/tẻ vụ mùa mới", "Cốm mới hoặc xôi mới", "Canh mặn hoặc món quê dân dã", "Hương, hoa tươi, trầu cau & trà"], "etiquette": "Cúng vào ngày mùng 10 tháng 10 Âm lịch (Tết Cơm mới) để tạ ơn Trời Đất, Tổ tiên đã cho một vụ mùa no ấm."}, "banh-chung-banh-day-truyen-thuyet": {"group": "tet-thoi-tiet", "offerings": ["1 cặp bánh chưng xanh (vuông)", "1 cặp bánh giầy trắng (tròn)", "Hương thơm, hoa tươi & trà nóng", "Trầu cau & đĩa trái cây"], "etiquette": "Bày cặp bánh ngay ngắn chính giữa bàn thờ, dâng lễ với lòng biết ơn hạt gạo và công đức dựng nước của các Vua Hùng."}, "tho-cung-to-tien": {"group": "gia-tien", "offerings": ["Hương thơm & cặp đèn/nến", "Hoa tươi & đĩa ngũ quả", "Trầu cau, trà nóng & nước sạch", "Mâm cơm gia đình (món cụ lúc sinh thời yêu thích)"], "etiquette": "Ngày giỗ gồm lễ Tiên thường (chiều hôm trước để mời) và Chính kỵ (đúng ngày mất). Cốt ở lòng thành kính và sự sum họp con cháu."}, "le-cung-ong-ba-nam-bo": {"group": "gia-tien", "offerings": ["Thịt kho tàu (kho hột vịt)", "Canh khổ qua dồn thịt", "Bánh tét & củ kiệu tôm khô", "Mâm ngũ quả Cầu – Dừa – Đủ – Xoài", "Trà, rượu, nhang đèn & hoa vạn thọ"], "etiquette": "Theo nếp Nam Bộ, mâm cúng rước Ông Bà trưa 30 Tết và tiễn Ông Bà mùng 3 Tết luôn ấm cúng, đủ đầy món mặn truyền thống."}, "mam-co-truyen-thong": {"group": "gia-tien", "offerings": ["4 bát (măng, bóng, miến, mọc) hoặc mâm cơm ấm cúng", "4 đĩa (gà luộc, giò chả, nem rán, xào)", "Xôi gấc / xôi đỗ xanh", "Hương, hoa, trầu cau & trà rượu"], "etiquette": "Bày biện gọn gàng, sạch sẽ, không nếm trước khi dâng cúng. Khi tàn một tuần hương mới hạ lễ để con cháu thụ lộc."}, "nghi-le-tang-ma": {"group": "gia-tien", "offerings": ["Hương trầm, đèn nến trắng", "Hoa cúc trắng / huệ trắng", "Cơm trắng, trứng luộc & đũa bông (theo tục)", "Trà, nước sạch & trầu cau"], "etiquette": "Giữ không khí trang nghiêm, thành kính, ăn mặc giản dị màu trầm; tuân thủ quy ước văn minh của gia tộc và địa phương."}, "tuc-cai-tang-sang-cat": {"group": "gia-tien", "offerings": ["Lễ cúng Thổ thần tại nghĩa trang (xôi, gà, trầu cau, rượu)", "Hương, đèn, hoa tươi", "Tiểu quách sạch sẽ & vải đỏ", "Lễ cáo Gia tiên tại nhà trước khi đi"], "etiquette": "Thường tiến hành vào tiết cuối thu – đông (tháng 9–12 Âm lịch), thực hiện vào ban đêm hoặc rạng sáng để tránh ánh nắng chiếu trực tiếp."}, "dong-tho-nhap-trach": {"group": "nha-cua", "offerings": ["Bộ tam sên hoặc xôi gà, hoa quả ngũ sắc", "Gạo, muối, nước sạch & trà rượu", "Bếp lửa / ấm đun nước sôi (khi nhập trạch)", "Hương, nến, trầu cau & hoa tươi"], "etiquette": "Khi nhập trạch, gia chủ tự tay mang bài vị/bát hương và bếp lửa vào nhà trước, đun ấm nước sôi khai hỏa rồi mới đọc văn khấn."}, "tuc-thuong-luong-mung-nha-moi": {"group": "nha-cua", "offerings": ["Xôi gấc, gà trống luộc (hoặc mâm chay)", "Đĩa ngũ quả & hoa cúc vàng", "Trầu cau, trà, rượu trắng & nước sạch", "Hương, đèn & dải vải đỏ buộc đòn dông"], "etiquette": "Chọn giờ hoàng đạo khô ráo để làm lễ gác xà nóc; gia chủ và thợ cả cùng kiểm tra an toàn trước khi tiến hành."}, "tho-thanh-hoang-ong-dia-than-tai": {"group": "nha-cua", "offerings": ["Hoa đồng tiền / hoa cúc tươi", "Đĩa trái cây tươi & 5 chén nước sạch", "Cà phê / trà nóng (theo nếp Nam Bộ)", "Bộ tam sên hoặc cá lóc nướng (ngày Vía Thần Tài 10/1)"], "etiquette": "Giữ ban thờ Thổ Địa – Thần Tài luôn sạch sẽ, thoáng đãng; thay nước và thắp hương vào buổi sáng sớm."}, "tuc-khai-truong-mo-hang": {"group": "nha-cua", "offerings": ["Lọ hoa đồng tiền / hoa cúc tươi", "Mâm ngũ quả & bánh kẹo", "Xôi gấc, gà luộc hoặc heo quay (tùy quy mô)", "Trầu cau, trà, rượu, muối gạo & hương đèn"], "etiquette": "Bày mâm cúng hướng ra cửa chính, chọn giờ đẹp đầu ngày; sau khi hóa lễ mời khách mở hàng hợp vía và vui vẻ."}, "le-ta-dat-cuoi-nam": {"group": "nha-cua", "offerings": ["Xôi gấc, gà luộc (hoặc mâm chay)", "Hoa tươi, ngũ quả & trầu cau", "Trà, rượu trắng, nước sạch", "Hương thơm & cặp nến"], "etiquette": "Thường làm vào trung tuần tháng Chạp (trước 23 tháng Chạp) để tạ ơn Thổ công, Long mạch đã che chở gia đình suốt một năm."}, "gio-to-nghe-truyen-thong": {"group": "nha-cua", "offerings": ["Sản phẩm tinh túy nhất do chính tay người thợ làm ra", "Hương, hoa tươi, trầu cau & ngũ quả", "Xôi gà hoặc mâm lễ truyền thống của phường nghề", "Trà ngon & rượu trắng"], "etiquette": "Tổ chức trang trọng tại nhà thờ Tổ nghề hoặc xưởng sản xuất; nhắc nhở thế hệ thợ trẻ giữ chữ tín và tâm huyết với nghề."}, "nghe-gom-bat-trang": {"group": "nha-cua", "offerings": ["Bộ đồ thờ gốm men lam / men rạn mới ra lò", "Hương, hoa tươi, trầu cau", "Mâm ngũ quả, trà nóng & rượu trắng", "Xôi gà hoặc lễ chay tạ Tổ nghề gốm"], "etiquette": "Thường dâng lễ vào dịp hội làng Bát Tràng (Rằm tháng Hai) hoặc trước mẻ lò quan trọng để cầu lửa thuận, men trong."}, "sinh-con-day-thang-thoi-noi": {"group": "doi-nguoi", "offerings": ["12 chén chè nhỏ + 1 tô chè lớn (bé gái chè trôi nước, bé trai chè đậu trắng)", "12 đĩa xôi nhỏ + 1 đĩa xôi lớn", "Gà luộc chéo cánh hoặc vịt luộc", "Trầu têm cánh phượng, hoa tươi & ngũ quả", "Mâm đồ vật bốc thử nghề (khi Thôi nôi)"], "etiquette": "Tính theo tục 'gái lùi hai, trai lùi một' (ngày Âm lịch) cho lễ Đầy tháng; lễ Thôi nôi làm đúng 1 tuổi Âm lịch và kết hợp nghi thức bé chọn đồ vật."}, "tuc-dat-ten-tranh-huy": {"group": "doi-nguoi", "offerings": ["Hương thơm & cặp nến", "Hoa tươi & đĩa trái cây", "Trầu cau, xôi chè", "Trà nóng & nước sạch"], "etiquette": "Thường kết hợp trong lễ Đầy tháng hoặc chọn ngày lành đầu tháng; cha mẹ xướng rõ họ tên bé trước bàn thờ Gia tiên."}, "tuc-nhap-hoc-le-khai-tam": {"group": "doi-nguoi", "offerings": ["Hương hoa, trầu cau & đĩa trái cây", "Bút mới, vở sạch đặt trang trọng cạnh mâm lễ", "Trà nóng & xôi đỗ xanh (cầu đỗ đạt)"], "etiquette": "Làm vào sáng ngày khai giảng hoặc đầu xuân (khai bút); cha mẹ cùng con thắp hương và dặn dò lời hay ý đẹp."}, "cuoi-hoi-truyen-thong": {"group": "doi-nguoi", "offerings": ["Trầu cau tươi nguyên buồng / têm cánh phượng", "Cặp trà rượu buộc chỉ đỏ", "Bánh phu thê (bánh xu xê) & bánh cốm", "Hoa tươi, ngũ quả & cặp đèn long phụng"], "etiquette": "Cô dâu chú rể cùng làm lễ Gia tiên tại hai bên họ nhà gái và nhà trai để xin phép tổ tiên chứng giám mối lương duyên."}, "tuc-lai-mat-sau-cuoi": {"group": "doi-nguoi", "offerings": ["Trầu cau & cặp trà rượu", "Bánh phu thê hoặc đặc sản quê nhà trai", "Giỏ trái cây tươi", "Hương hoa dâng bàn thờ nhà gái"], "etiquette": "Diễn ra sau ngày cưới 1–3 ngày; đôi vợ chồng trẻ về thắp hương gia tiên nhà gái và ăn bữa cơm đoàn viên ấm cúng cùng bố mẹ vợ."}, "tuc-mung-tho": {"group": "doi-nguoi", "offerings": ["Bánh đào tiên / bánh thọ & mâm ngũ quả", "Hoa tươi (hoa cúc, hoa lan)", "Trà ngon, rượu mừng thọ & trầu cau", "Bức trướng hoặc câu đối chúc thọ"], "etiquette": "Thường tổ chức vào đầu xuân (Mùng 4 – Mùng 6 Tết) cho các cụ từ 70, 80, 90 tuổi trở lên; thắp hương Gia tiên trước rồi con cháu dâng trà chúc thọ."}, "tin-nguong-hung-vuong": {"group": "le-hoi", "offerings": ["Bánh chưng & bánh giầy", "Hoa tươi, ngũ quả & trầu cau", "Hương trầm, trà nóng & nước sạch"], "etiquette": "Dâng hương vào sáng mùng 10 tháng 3 Âm lịch tại Đền Hùng hoặc ngay tại bàn thờ gia đình để hướng về cội nguồn dân tộc."}, "tin-nguong-tho-mau": {"group": "le-hoi", "offerings": ["Hoa tươi (hoa hồng, hoa cúc, hoa huệ)", "Trầu cau, oản phẩm & ngũ quả", "Trà, nước sạch & hương thơm"], "etiquette": "Đặt lễ chay thanh tịnh ở ban Tam Tòa Thánh Mẫu; giữ trang phục kín đáo, thái độ cung kính và không chen lấn nơi cửa điện."}, "le-hoi-phu-day-nam-dinh": {"group": "le-hoi", "offerings": ["Hoa tươi & đĩa trái cây sạch", "Oản đỏ, bánh kẹo & trầu cau", "Trà, nước suối & 1–3 nén hương thơm"], "etiquette": "Chính hội từ mùng 1 đến mùng 10 tháng 3 Âm lịch (chính kỵ mùng 3/3). Lễ vật cốt thanh tịnh, thành tâm, hạn chế đốt vàng mã."}, "tuc-hai-loc-dau-xuan": {"group": "le-hoi", "offerings": ["Hoa tươi, trái cây sạch (lễ chay)", "Hương thơm (chỉ thắp 1 nén tại lư hương chung)", "Bánh oản hoặc trà thanh"], "etiquette": "Tuyệt đối không bẻ cành, ngắt hoa cây cổ thụ trong khuôn viên chùa; nhận lộc tinh thần, bao lì xì hoặc chữ thư pháp đầu xuân."}, "tuc-giai-han-cau-an-dau-nam": {"group": "le-hoi", "offerings": ["Hoa tươi, ngũ quả thanh tịnh", "Hương, đèn nến & trà nước", "Lễ chay giản dị (không sát sinh)"], "etiquette": "Cầu an cốt ở việc tự soi lại mình, tu dưỡng tâm tính và làm việc thiện lành suốt năm; không tin theo hủ tục tốn kém."}, "le-hoi-dinh-lang": {"group": "le-hoi", "offerings": ["Hương thơm, hoa tươi & trầu cau", "Xôi, oản hoặc mâm ngũ quả", "Trà ngon & nước sạch"], "etiquette": "Mặc trang phục lịch sự khi vào đình làng lễ Đức Thành Hoàng; đi cửa tả – hữu, tránh đi thẳng cửa chính giữa nếu có quy định cổ."}, "le-hoi-ba-chua-xu-nui-sam": {"group": "le-hoi", "offerings": ["Hoa tươi, trái cây tươi & trầu cau", "Trà, rượu, bánh pía hoặc lễ chay", "1–3 nén hương thơm"], "etiquette": "Chính hội 22–27 tháng 4 Âm lịch tại Châu Đốc (An Giang). Giữ trật tự, thành tâm khấn nguyện bình an và gia đạo thuận hòa."}, "le-hoi-cau-ngu-ca-ong": {"group": "le-hoi", "offerings": ["Hương đăng, hoa tươi & ngũ quả", "Trầu cau, trà rượu & bánh ít", "Lễ vật truyền thống của vạn chài (không dùng đồ biển tươi sống tùy tục địa phương)"], "etiquette": "Tham gia nghi thức rước sắc, lễ tế trang nghiêm cùng bà con vạn chài, cầu một năm đánh bắt an toàn, thuận mùa."}, "le-hoi-nghinh-ong-can-gio": {"group": "le-hoi", "offerings": ["Hương, nến, hoa tươi & mâm ngũ quả", "Trầu cau, trà, rượu trắng", "Xôi chè hoặc bánh tét truyền thống"], "etiquette": "Diễn ra ngày 15–17 tháng 8 Âm lịch tại Cần Giờ (TP.HCM). Khi dự lễ rước trên biển cần mặc áo phao và tuân thủ hướng dẫn an toàn."}, "le-hoi-yen-tu-quang-ninh": {"group": "le-hoi", "offerings": ["Hoa tươi, trái cây sạch & lễ chay", "Trà thơm, bánh oản", "Hương trầm (thắp tại lư hương ngoài sân)"], "etiquette": "Hành hương từ mùng 10 tháng Giêng đến hết tháng 3 Âm lịch; đi giày êm, giữ vệ sinh rừng quốc gia và không đặt tiền lẻ lên tượng Phật."}, "le-hoi-den-tran-khai-an": {"group": "le-hoi", "offerings": ["Hoa tươi, ngũ quả & trầu cau", "Hương thơm, trà ngon", "Bánh trái chay thanh tịnh"], "etiquette": "Dâng hương tưởng nhớ công đức Triều Trần với tâm thế bình an; phát ấn diễn ra từ sáng 15 tháng Giêng trở đi, không cần chen lấn đêm 14."}, "le-hoi-chua-huong": {"group": "le-hoi", "offerings": ["Hoa tươi, trái cây sạch (lễ chay 100% ở ban Phật)", "Oản quả, trà thanh", "Hương thơm"], "etiquette": "Lễ Phật tại chùa Thiên Trù và động Hương Tích chỉ dùng đồ chay; giữ gìn dòng suối Yến trong xanh, không xả rác."}, "le-khao-le-the-linh-hoang-sa": {"group": "le-hoi", "offerings": ["Hương trầm, hoa tươi & trầu cau", "Trà, rượu & đặc sản tỏi, bánh ít Lý Sơn", "Lễ phẩm tưởng niệm tại Âm Linh Tự"], "etiquette": "Diễn ra vào tháng 2 – tháng 3 Âm lịch tại đảo Lý Sơn; giữ thái độ trang nghiêm, thành kính tri ân các hùng binh giữ biển."}, "le-hoi-giong-phu-dong": {"group": "le-hoi", "offerings": ["Hương, hoa tươi & trầu cau", "Cơm nắm, cà pháo (lễ vật đặc trưng gắn với truyền thuyết)", "Đĩa trái cây tươi & trà nóng"], "etiquette": "Hội Đền Sóc diễn ra mùng 6–8 tháng Giêng, Hội Đền Phù Đổng ngày 7–9 tháng 4 Âm lịch; tham dự lễ rước văn minh, tôn trọng không gian di sản UNESCO."}}};
+  Object.assign(d.CUSTOM_PRAYERS, p.newPrayers);
+  d.PRAYER_META = p.prayerMeta;
+})();
+
+
+/* === ĐỢT W (v10.2.0): XƯNG HÔ 3 MIỀN (42 VAI) & ĐỐI CHIẾU 2.0 (14 CHỦ ĐỀ) === */
+(function () {
+  const d = window.NEPVIET_DATA;
+  const p = {"kinship": [{"id": "kin-anh-em-ong-noi", "group": "noi", "relation": "Anh hoặc Em trai của Ông nội", "bac": "Ông Bác (anh) – Ông Chú (em)", "trung": "Ông Bác (anh) – Ông Chú (em)", "nam": "Ông Bác (anh) – Ông Chú (em) kèm thứ (Ông Hai, Ông Tư...)", "selfCall": "Cháu / Con", "note": "Cùng thế hệ với ông nội nên thêm chữ “Ông” phía trước. Miền Nam thường gọi kèm thứ bậc (Ông Bác Hai, Ông Chú Năm) thay vì gọi tên."}, {"id": "kin-chi-em-ong-noi", "group": "noi", "relation": "Chị hoặc Em gái của Ông nội", "bac": "Bà Cô (hoặc Bà Bác nếu là chị lớn)", "trung": "Bà Cô (Huế: Mệ Cô / Bà Cô)", "nam": "Bà Cô kèm thứ (Bà Cô Ba, Bà Cô Tư)", "selfCall": "Cháu / Con", "note": "Bà Cô là bậc trưởng bối rất được kính trọng trong dòng họ nội; nhiều nơi miền Bắc gọi là Bà Cô hoặc Bà Bác khi là chị cả của ông nội."}, {"id": "kin-con-chu-bac", "group": "noi", "relation": "Con của anh/em trai bố (anh chị em con chú con bác)", "bac": "Con nhà Bác luôn là Anh/Chị (kể cả nhỏ tuổi hơn mình)", "trung": "Phần lớn theo vai vế (con nhà bác làm anh/chị), một số nơi linh hoạt theo tuổi", "nam": "Thường gọi Anh/Chị/Em theo tuổi tác thực tế", "selfCall": "Em / Anh / Chị", "note": "Đây là khác biệt nổi tiếng nhất giữa Bắc và Nam: miền Bắc giữ nghiêm thứ bậc “vai trên hơn tuổi”, còn miền Nam ưu tiên tuổi lớn làm anh/chị."}, {"id": "kin-anh-em-ong-ngoai", "group": "ngoai", "relation": "Anh hoặc Em trai của Bà ngoại / Ông ngoại", "bac": "Ông Bác ngoại / Ông Cậu (em trai bà ngoại)", "trung": "Ông Bác / Ông Cậu ngoại", "nam": "Ông Ngoại Hai / Ông Cậu kèm thứ", "selfCall": "Cháu / Con", "note": "Em trai của bà ngoại thường được gọi là Ông Cậu để phân biệt với Ông Bác bên nội."}, {"id": "kin-chi-em-ba-ngoai", "group": "ngoai", "relation": "Chị hoặc Em gái của Bà ngoại", "bac": "Bà Bác ngoại (chị) – Bà Dì (em)", "trung": "Bà Già / Bà Dì ngoại", "nam": "Bà Ngoại Hai / Bà Dì kèm thứ", "selfCall": "Cháu / Con", "note": "Ở miền Bắc và Bắc Trung Bộ, chị của bà ngoại thường gọi là Bà Bác hoặc Bà Già, em gái bà ngoại gọi là Bà Dì."}, {"id": "kin-con-co-cau-di", "group": "ngoai", "relation": "Con của Cô, Cậu, Dì (anh chị em con cô con cậu / con dì con già)", "bac": "Anh / Chị / Em họ (xét theo vai của cha mẹ hoặc tuổi)", "trung": "Anh / Chị / Em họ (thường theo tuổi ở thế hệ trẻ)", "nam": "Anh / Chị / Em họ theo tuổi (gọi kèm thứ: Anh Hai, Chị Ba)", "selfCall": "Em / Anh / Chị", "note": "Khi giao tiếp thân mật, thế hệ trẻ ba miền ngày nay thường xưng anh/chị/em theo tuổi nếu vai vế cha mẹ không chênh lệch quá lớn."}, {"id": "kin-em-dau-em-re", "group": "hon-nhan", "relation": "Vợ của em trai / Chồng của em gái", "bac": "Em (hoặc Thím/Mợ khi nói thay cho con nhỏ)", "trung": "Em / Chú – Thím (gọi theo con)", "nam": "Em dâu / Em rể (gọi tên hoặc thứ)", "selfCall": "Anh / Chị", "note": "Trong gia đình có trẻ nhỏ, anh chị thường gọi em dâu/em rể theo vai của con (cô/chú/cậu/mợ) để dạy trẻ cách xưng hô đúng lễ phép."}, {"id": "kin-chi-em-dau", "group": "hon-nhan", "relation": "Vợ của các anh em trai trong cùng nhà (Chị em dâu)", "bac": "Gọi Chị / Em theo thứ bậc của chồng (dù vợ lớn hay nhỏ tuổi hơn)", "trung": "Gọi Chị / Em theo vai của chồng", "nam": "Chị dâu – Em dâu (thường theo vai của chồng, đôi khi linh hoạt theo tuổi)", "selfCall": "Em / Chị", "note": "Theo lệ truyền thống, vợ của anh trai luôn là chị dâu của vợ em trai bất kể tuổi tác hai người phụ nữ."}, {"id": "kin-cha-me-nuoi", "group": "hon-nhan", "relation": "Cha mẹ nuôi / Bố mẹ đỡ đầu", "bac": "Bố nuôi – Mẹ nuôi (hoặc Bố – Mẹ)", "trung": "Ba nuôi – Mạ nuôi / Cha mẹ đỡ đầu", "nam": "Ba nuôi / Tía nuôi – Má nuôi", "selfCall": "Con", "note": "Tục nhận cha mẹ nuôi (hoặc bán khoán cho gia đình mát tay) là nét đẹp nhân văn, coi nhau thân thiết như ruột thịt."}, {"id": "kin-co-chu-ben-vo-chong", "group": "hon-nhan", "relation": "Cô, Chú, Bác, Cậu, Dì bên nhà vợ hoặc nhà chồng", "bac": "Gọi hoàn toàn theo cách gọi của chồng / vợ", "trung": "Gọi theo vai vế của chồng / vợ", "nam": "Gọi theo chồng / vợ (kèm thứ bậc miền Nam)", "selfCall": "Cháu / Con", "note": "Nguyên tắc vàng sau khi kết hôn là “chồng/vợ gọi sao, mình gọi vậy” để giữ trọn sự hòa hợp giữa hai họ nội ngoại."}, {"id": "kin-ong-ba-sui-gia-ho", "group": "bac-tren", "relation": "Anh chị em của bố mẹ thông gia (hàng sui gia mở rộng)", "bac": "Ông / Bà thông gia hoặc Bác / Chú / Cô (tùy tuổi tác)", "trung": "Ông / Bà sui hoặc Anh / Chị thông gia", "nam": "Anh / Chị / Ông / Bà sui kèm thứ", "selfCall": "Tôi / Em / Nhà tôi", "note": "Giữa hai họ thông gia luôn ưu tiên cách xưng hô tôn trọng, nhã nhặn; miền Nam dùng từ “sui” rất gần gũi (chị sui, anh sui, bà sui)."}, {"id": "kin-chat-chut-chit", "group": "bac-tren", "relation": "Con của cháu nội/ngoại (đời thứ 3, 4, 5 sau mình)", "bac": "Chắt (đời 3) → Chút (đời 4) → Chít (đời 5)", "trung": "Chắt (đời 3) → Chít / Chút (đời 4)", "nam": "Cố gọi là Chắt (đời 3) → Chít (đời 4)", "selfCall": "Cụ / Ông Cố / Bà Cố", "note": "Bốn thế hệ sống chung một mái nhà gọi là “Tứ đại đồng đường”, năm thế hệ là “Ngũ đại đồng đường” — phúc lớn của gia tộc."}, {"id": "kin-truong-toc", "group": "bac-tren", "relation": "Trưởng tộc / Trưởng họ trong ngày giỗ tổ dòng họ", "bac": "Bác / Ông Trưởng họ (gọi theo vai chi trưởng)", "trung": "Bác / Ông Tộc trưởng", "nam": "Bác / Ông Trưởng tộc (hoặc Chú/Anh Trưởng tộc)", "selfCall": "Cháu / Con / Em", "note": "Trong lễ giỗ tổ dòng họ, người đại diện chi trưởng (Trưởng tộc) đứng chủ lễ bất kể tuổi đời trẻ hơn một số người thuộc chi thứ."}, {"id": "kin-thay-co-giao", "group": "giao-tiep", "relation": "Thầy cô giáo (kể cả khi học trò đã trưởng thành)", "bac": "Thầy – Cô", "trung": "Thầy – Cô", "nam": "Thầy – Cô", "selfCall": "Em / Con", "note": "Truyền thống “Tôn sư trọng đạo” giữ cách gọi Thầy – Cô suốt đời; miền Nam học trò thường xưng “con” rất ấm áp, miền Bắc phổ biến xưng “em”."}, {"id": "kin-nguoi-lon-tuoi-la", "group": "giao-tiep", "relation": "Người lớn tuổi mới gặp lần đầu ngoài xã hội", "bac": "Bác / Cô / Chú (trung niên) · Ông / Bà (cao tuổi)", "trung": "Chú / Cô / Bác · Ông / Bà (Huế: Mệ / Ôn)", "nam": "Chú / Cô (trung niên) · Bác / Ông / Bà (cao tuổi)", "selfCall": "Cháu (Bắc) · Con (Trung – Nam)", "note": "Miền Bắc thường gọi người hơn tuổi bố mẹ là “Bác” và xưng “cháu”; miền Nam thường gọi “Cô/Chú” thân mật hơn và xưng “con”."}, {"id": "kin-ban-be-bo-me", "group": "giao-tiep", "relation": "Bạn bè thân thiết của bố mẹ", "bac": "Bác (nếu lớn hơn bố mẹ hoặc gọi chung trang trọng) · Cô / Chú", "trung": "Chú / Cô / Bác", "nam": "Chú / Cô (bằng hoặc nhỏ hơn bố mẹ) · Bác (lớn hơn hẳn)", "selfCall": "Cháu (Bắc) · Con (Nam)", "note": "Ở miền Bắc, gọi bạn của bố mẹ là “Bác” mang sắc thái lịch sự kể cả khi họ bằng tuổi bố mẹ; ở miền Nam, gọi “Chú/Cô” lại tự nhiên và gần gũi hơn."}, {"id": "kin-hang-xom-dong-nghiep", "group": "giao-tiep", "relation": "Hàng xóm & Đồng nghiệp mới quen chênh vài tuổi", "bac": "Anh / Chị – Em (bằng tuổi: Bạn / Mình hoặc Cậu / Tớ)", "trung": "Anh / Chị – Em (thân mật: Bạn / Mình)", "nam": "Anh / Chị – Em (hay nâng một bậc xã giao để lịch sự)", "selfCall": "Em / Mình", "note": "Trong giao tiếp Việt Nam, khi chưa rõ tuổi chính xác giữa hai người trạc tuổi, gọi đối phương là “Anh/Chị” và tự xưng “Em” luôn là lựa chọn lịch sự nhất."}, {"id": "kin-nha-su-chuc-sac", "group": "giao-tiep", "relation": "Chư Tăng, Ni khi đi lễ chùa", "bac": "Thầy / Sư Thầy (Tăng) · Sư Cô / Ni Sư (Ni)", "trung": "Quý Thầy / Sư Ông · Sư Cô / Ni Sư", "nam": "Thầy / Sư Phụ · Sư Cô / Ni Cô", "selfCall": "Con / Đệ tử", "note": "Khi thưa chuyện với chư Tăng Ni, Phật tử và khách viếng chùa đều chắp tay nhẹ, gọi Thầy/Sư cô và tự xưng “con” để bày tỏ lòng cung kính."}], "comparisons": [{"id": "cmp-giao-thua", "title": "Lễ Cúng Giao thừa & Đêm 30 Tết", "subtitle": "Thời khắc Trừ tịch tiễn năm cũ, đón năm mới từ miền Bắc se lạnh đến phương Nam nắng ấm.", "customId": "le-cung-giao-thua", "commonCore": "Cả ba miền đều cử hành lễ Giao thừa đúng giờ Tý (23h–01h) với hai mâm cúng: ngoài trời tiễn – đón Hành khiển và trong nhà mời Gia tiên về đón xuân.", "regions": {"bac": {"label": "Bắc Bộ", "accent": "Gà trống ngậm hoa hồng · Xôi gấc · Bát canh măng", "points": ["Mâm cúng ngoài trời thường có gà trống luộc cánh tiên ngậm hoa hồng đỏ, xôi gấc, bánh chưng, trầu cau và rượu trắng.", "Sau phút giao thừa, nhiều gia đình đi lễ chùa cầu an, xin chữ đầu xuân hoặc hái lộc tinh thần.", "Không khí se lạnh, thơm mùi nước mùi già tắm tất niên và hương trầm ấm áp."]}, "trung": {"label": "Trung Bộ", "accent": "Chè kê / Xôi đậu · Bánh tét · Lễ kính trang nghiêm", "points": ["Mâm cúng Trừ tịch bày biện chỉn chu, kết hợp gà luộc, bánh tét hoặc bánh chưng, chè ngọt và trầu cau.", "Tại Huế và các tỉnh Trung Bộ, nhiều gia đình giữ nếp cúng chay thanh tịnh hoặc bày cỗ nhỏ gọn nhưng rất cẩn trọng nghi thức.", "Sáng sớm mùng Một cả nhà thức dậy đón năm mới, chúc Tết ông bà và đi chùa lễ Phật."]}, "nam": {"label": "Nam Bộ", "accent": "Thịt kho tàu · Bánh tét · Dưa hấu đỏ & Mứt dừa", "points": ["Ngoài gà luộc hoặc vịt luộc, mâm cúng thường có cặp dưa hấu đỏ, bánh tét, dừa tươi và mâm ngũ quả Cầu – Dừa – Đủ – Xoài.", "Đêm 30 đường hoa rực rỡ, bà con đi dạo chợ hoa đến sát giờ Giao thừa rồi về nhà thắp hương đoàn tụ.", "Không khí cởi mở, nồng ấm với tiếng chúc năm mới phát tài, vạn sự như ý."]}}}, {"id": "cmp-am-thuc-sang", "title": "Văn hóa Ăn sáng & Ẩm thực Đường phố", "subtitle": "Hương vị buổi sớm phản ánh nhịp sống, thổ nhưỡng và khẩu vị tinh tế của từng miền.", "customId": "van-hoa-banh-mi-viet-nam", "commonCore": "Bữa sáng Việt Nam phong phú, tươi nóng, gắn với không gian vỉa hè gần gũi, nước dùng hầm xương kỳ công và rau thơm ăn kèm theo mùa.", "regions": {"bac": {"label": "Bắc Bộ", "accent": "Phở bò thanh trong · Bún thang · Xôi xéo", "points": ["Phở bò Hà Nội nước dùng trong, ngọt xương, thoảng mùi quế hồi – gừng nướng, ít rau sống và hiếm khi cho tương đen.", "Ưa vị thanh tao, vừa miệng, điểm nhấn bằng giấm tỏi ớt chưng và chanh tươi.", "Xôi xéo hành phi, bánh cuốn nóng và trà đá vỉa hè là nét quen thuộc mỗi sáng."]}, "trung": {"label": "Trung Bộ", "accent": "Bún bò Huế · Mì Quảng · Bánh mì Hội An", "points": ["Bún bò Huế đậm đà mắm ruốc, sả cây và vị cay nồng đặc trưng, ăn kèm bắp chuối bào và rau sống.", "Mì Quảng ít nước nhưng đậm vị nghệ, đậu phộng rang, bánh tráng nướng giòn rụm.", "Bánh mì Hội An nổi tiếng với nước xốt thịt nướng, pa-tê và rau thơm Trà Quế."]}, "nam": {"label": "Nam Bộ", "accent": "Cơm tấm sườn bì chả · Hủ tiếu · Bánh mì Sài Gòn", "points": ["Cơm tấm Sài Gòn sườn nướng than hoa, bì thính, chả trứng, mỡ hành và nước mắm chua ngọt hài hòa.", "Phở và hủ tiếu Nam Bộ ăn kèm rổ rau sống phong phú (giá, húng quế, ngò gai), tương đen và tương ớt.", "Cà phê sữa đá pha phin vỉa hè và ổ bánh mì giòn rụm là nhịp điệu buổi sáng đặc trưng."]}}}, {"id": "cmp-nha-o", "title": "Kiến trúc Nhà cổ & Nếp ở Ba miền", "subtitle": "Nghệ thuật thích ứng khí hậu, phong thủy và cấu trúc không gian sinh hoạt gia đình Việt.", "customId": "nha-go-ba-gian-nha-ruong", "commonCore": "Đều ưu tiên hướng Nam đón gió mát, lấy gian giữa đặt bàn thờ Gia tiên làm trung tâm tinh thần và gắn bó hài hòa với vườn cây, ao nước.", "regions": {"bac": {"label": "Bắc Bộ", "accent": "Nhà gỗ 3 gian 2 chái · Sân gạch bát tràng · Tường xây kín gió", "points": ["Hệ vì kèo gỗ xoan/lim vững chãi, mái ngói mũi hài dốc thoai thoải chống bão và giữ ấm mùa đông.", "Phía trước có sân gạch rộng phơi thóc, hàng cau, bể nước mưa và bình phong chắn gió bấc.", "Gian giữa trang nghiêm đặt bàn thờ tổ tiên và sập gụ tủ chè tiếp khách."]}, "trung": {"label": "Trung Bộ", "accent": "Nhà Rường Huế · Vườn chè tàu · Bình phong & Bể cạn", "points": ["Nhà rường kết cấu mộng gỗ không đinh, mái thấp dày nhiều lớp ngói liệt chịu nắng gió khắc nghiệt.", "Nhà vườn Huế kết hợp hài hòa giữa bình phong, hòn non bộ, bể cạn và lối đi hàng chè tàu xanh mướt.", "Chạm khắc tinh xảo hình tứ linh, tứ quý thể hiện cốt cách thanh nhã cố đô."]}, "nam": {"label": "Nam Bộ", "accent": "Nhà ba gian Nam Bộ · Mái lá/ngói thoáng · Mặt tiền hướng sông rạch", "points": ["Không gian mở rộng thoáng gió, hiên rộng che nắng mưa nhiệt đới, cửa lá sách đón gió mát.", "Nhiều ngôi nhà cổ miền Tây quay mặt ra kênh rạch thuận tiện giao thương bằng xuồng ghe.", "Vườn cây ăn trái bao quanh nhà, tạo cảm giác phóng khoáng, hiếu khách."]}}}, {"id": "cmp-am-nhac", "title": "Diễn xướng Dân gian Ba miền", "subtitle": "Tiếng hát giao duyên, điệu hò sông nước và âm nhạc tài tử làm nên hồn cốt văn hóa Việt.", "customId": "ho-khoan-le-thuy", "commonCore": "Đều bắt nguồn từ lao động và tình cảm cộng đồng, truyền khẩu qua nhiều thế hệ và nhiều loại hình đã được UNESCO vinh danh di sản nhân loại.", "regions": {"bac": {"label": "Bắc Bộ", "accent": "Dân ca Quan họ · Hát Xoan · Chèo & Ca trù", "points": ["Quan họ Bắc Ninh nổi tiếng lối hát đối đáp “vang, rền, nền, nảy” giữa liền anh liền chị cùng nếp chơi thanh lịch.", "Hát Xoan Phú Thọ gắn với tín ngưỡng thờ Vua Hùng; Chèo sân đình giàu tính trào phúng, nhân văn.", "Ca trù tinh tế với phách tre, đàn đáy và trống chầu."]}, "trung": {"label": "Trung Bộ", "accent": "Ví Giặm · Hò khoan Lệ Thủy · Ca Huế & Bài Chòi", "points": ["Dân ca Ví Giặm Nghệ Tĩnh mộc mạc, sâu lắng chất trữ tình và triết lý sống xứ Nghệ.", "Hò khoan Lệ Thủy rộn ràng nhịp mái chèo sông Kiến Giang; Ca Huế thính phòng tao nhã trên sông Hương.", "Nghệ thuật Bài Chòi Trung Bộ kết hợp độc đáo giữa hát dân gian và trò chơi hội xuân."]}, "nam": {"label": "Nam Bộ", "accent": "Đờn ca Tài tử · Vọng cổ · Hò sông nước Cửu Long", "points": ["Đờn ca Tài tử Nam Bộ ứng tấu tài hoa với đàn kìm, đàn cò, đàn tranh và song lang.", "Khúc Dạ cổ hoài lang mở đường cho bài Vọng cổ và sân khấu Cải lương giàu cảm xúc.", "Điệu hò Đồng Tháp, hò Bến Tre ngân vang khoáng đạt trên miền sông nước."]}}}, {"id": "cmp-trang-phuc", "title": "Trang phục Truyền thống Ba miền", "subtitle": "Tà áo dịu dàng gắn liền với lao động, lễ hội và vẻ đẹp kín đáo của người Việt qua các thời kỳ.", "customId": "ao-dai-ngu-than-trang-phuc", "commonCore": "Đều tôn vinh vẻ đẹp kín đáo, mềm mại, thích nghi với khí hậu nhiệt đới và cùng hội tụ ở chiếc Áo dài Việt Nam hiện đại.", "regions": {"bac": {"label": "Bắc Bộ", "accent": "Áo tứ thân · Yếm đào · Khăn mỏ quạ & Nón quai thao", "points": ["Áo tứ thân màu nâu non hoặc mớ ba mớ bảy rực rỡ trong hội xuân, thắt lưng lụa đào duyên dáng.", "Khăn mỏ quạ và nón quai thao (nón ba tầm) là biểu tượng quen thuộc của phụ nữ Kinh Bắc.", "Nam giới xưa mặc áo ngũ thân, đội khăn xếp trang trọng dịp lễ Tết."]}, "trung": {"label": "Trung Bộ", "accent": "Áo dài tím Huế · Áo ngũ thân cố đô · Nón bài thơ", "points": ["Cố đô Huế là cái nôi định hình chiếc Áo dài ngũ thân từ thời chúa Nguyễn Phúc Khoát.", "Sắc tím Huế mộng mơ kết hợp nón lá bài thơ soi nắng hiện dòng thơ lãng mạn.", "Đề cao vẻ đẹp đoan trang, kín đáo, cổ áo cao và đường may tinh tế."]}, "nam": {"label": "Nam Bộ", "accent": "Áo bà ba · Khăn rằn · Quần lãnh Mỹ A", "points": ["Áo bà ba gọn nhẹ, xẻ tà hai bên, hai túi trước tiện dụng cho sinh hoạt và lao động vùng sông nước.", "Khăn rằn kẻ sọc đen trắng quàng cổ hoặc vắt vai trở thành biểu tượng nghĩa tình Nam Bộ.", "Quần lụa đen lãnh Mỹ A óng ả tôn lên dáng vẻ khỏe khoắn, duyên dáng."]}}}, {"id": "cmp-trung-thu", "title": "Tết Trung Thu & Đêm Rằm Tháng Tám", "subtitle": "Mùa trăng đoàn viên với mâm cỗ trông trăng, đèn ông sao, múa lân và bánh cổ truyền.", "customId": "tet-trung-thu", "commonCore": "Cả ba miền đều đón Rằm tháng 8 với mâm cúng gia tiên, phá cỗ trông trăng, rước đèn cho thiếu nhi và tặng bánh Trung Thu gắn kết tình thân.", "regions": {"bac": {"label": "Bắc Bộ", "accent": "Cốm làng Vòng · Chó bưởi · Đèn kéo quân & Phố Hàng Mã", "points": ["Mâm cỗ trông trăng đậm sắc thu Hà Nội: cốm xanh, hồng đỏ, na dai, chuối tiêu và chú chó làm bằng tép bưởi.", "Trẻ em rước đèn ông sao, đèn kéo quân, chơi trống ếch và mặt nạ giấy bồi truyền thống.", "Bánh nướng – bánh dẻo nhân thập cẩm lá chanh hoặc đậu xanh trứng muối."]}, "trung": {"label": "Trung Bộ", "accent": "Múa Lân đường phố · Đèn lồng Hội An · Bánh in & Bánh nướng", "points": ["Phố cổ Hội An rực rỡ hàng nghìn đèn lồng vải lụa và thả hoa đăng trên sông Hoài đêm Rằm.", "Các đoàn lân sư rồng diễu hành sôi nổi khắp ngõ xóm kèm tiếng trống chiêng vang dội.", "Ngoài bánh nướng dẻo còn có bánh in bột nếp, trái thanh trà Huế ngọt thanh."]}, "nam": {"label": "Nam Bộ", "accent": "Phố lồng đèn Chợ Lớn · Bánh pía / Bánh nướng nhân mặn · Múa Lân Mai Hoa Thung", "points": ["Phố lồng đèn Lương Nhữ Học (TP.HCM) nhộn nhịp đèn giấy kiếng hình cá chép, bướm, thỏ ngọc.", "Múa Lân – Sư – Rồng biểu diễn trên giàn Mai Hoa Thung điêu luyện, thu hút đông đảo gia đình.", "Bánh Trung Thu nhân thập cẩm gà quay, vi cá, đậu xanh sầu riêng hoặc bánh pía Sóc Trăng."]}}}]};
+  d.KINSHIP_GUIDE.push(...p.kinship);
+  d.REGIONAL_COMPARISONS.push(...p.comparisons);
+})();
+
+
+/* === ĐỢT Y (v10.4.0): 8 ẢNH CẬN CẢNH DI SẢN (14 BỘ CẬN CẢNH · 134 ẢNH WEBP) === */
+(function () {
+  const d = window.NEPVIET_DATA;
+  d.CUSTOM_EXTRA_PHOTOS = d.CUSTOM_EXTRA_PHOTOS || {};
+  const add = {"nghe-gom-bat-trang": [{"src": "./photos/gom-bat-trang-men-lam-can-canh.webp", "caption": "Cận cảnh đôi tay nghệ nhân Bát Tràng dùng bút lông tre vẽ họa tiết hoa sen men lam cổ trên phôi gốm mộc trước khi tráng men nung lò", "credit": "Ảnh cận cảnh biên tập Nếp Việt", "regionTag": "Bắc Bộ", "isDetail": true}], "nghe-cham-bac-dong-xam": [{"src": "./photos/cham-bac-dong-xam-can-canh.webp", "caption": "Chi tiết mũi đục thép và búa gỗ chạm nổi hoa văn rồng mây tinh xảo trên đĩa bạc nguyên khối làng nghề Đồng Xâm (Thái Bình)", "credit": "Ảnh cận cảnh biên tập Nếp Việt", "regionTag": "Bắc Bộ", "isDetail": true}], "nghe-det-lua-van-phuc": [{"src": "./photos/lua-van-phuc-hoa-van-can-canh.webp", "caption": "Cận cảnh khung cửi gỗ dệt gấm lụa Vạn Phúc với sợi tơ tằm son đỏ và chỉ vàng tạo họa tiết mây thọ truyền thống", "credit": "Ảnh cận cảnh biên tập Nếp Việt", "regionTag": "Bắc Bộ", "isDetail": true}], "ao-dai-ngu-than-trang-phuc": [{"src": "./photos/ao-dai-ngu-than-khuy-nut-can-canh.webp", "caption": "Chi tiết cổ đứng và hàng khuy nút vải thắt tay truyền thống trên tà Áo dài ngũ thân gấm chàm cổ điển", "credit": "Ảnh cận cảnh biên tập Nếp Việt", "regionTag": "Trung Bộ", "isDetail": true}], "nghe-thuat-uong-tra-viet": [{"src": "./photos/tra-sen-tay-ho-am-tu-sa-can-canh.webp", "caption": "Cận cảnh dòng trà sen Tây Hồ vàng óng rót từ ấm đất nung vào chén sứ men lam bên cánh sen hồng và gạo sen thơm", "credit": "Ảnh cận cảnh biên tập Nếp Việt", "regionTag": "Bắc Bộ", "isDetail": true}], "tranh-dan-gian-dong-ho": [{"src": "./photos/tranh-dong-ho-ban-khac-go-can-canh.webp", "caption": "Bản khắc gỗ thị tranh gà Đông Hồ đặt cạnh tờ giấy điệp lấp lánh vỏ sò và các bát màu khoáng thiên nhiên", "credit": "Ảnh cận cảnh biên tập Nếp Việt", "regionTag": "Bắc Bộ", "isDetail": true}], "van-hoa-banh-mi-viet-nam": [{"src": "./photos/banh-mi-viet-nam-nhan-can-canh.webp", "caption": "Cận cảnh ổ bánh mì Việt Nam vỏ giòn rụm hòa quyện pa-tê béo bùi, thịt quay, đồ chua củ cải cà rốt, rau mùi và ớt tươi", "credit": "Ảnh cận cảnh biên tập Nếp Việt", "regionTag": "Nam Bộ", "isDetail": true}], "le-cung-giao-thua": [{"src": "./photos/mam-cung-giao-thua-can-canh.webp", "caption": "Cận cảnh mâm cúng Giao thừa ngoài trời trang nghiêm với gà trống luộc ngậm hoa hồng, xôi gấc đỏ, bánh chưng xanh và làn khói hương trầm", "credit": "Ảnh cận cảnh biên tập Nếp Việt", "regionTag": "Toàn quốc", "isDetail": true}]};
+  for (const [cid, arr] of Object.entries(add)) {
+    if (!Array.isArray(d.CUSTOM_EXTRA_PHOTOS[cid])) d.CUSTOM_EXTRA_PHOTOS[cid] = [];
+    d.CUSTOM_EXTRA_PHOTOS[cid].push(...arr);
+  }
+})();
+
+
+/* === ĐỢT Z (v10.5.0): CHUẨN HÓA TOÀN VẸN DỮ LIỆU (240/240 PROVERB IDs) === */
+(function () {
+  const d = window.NEPVIET_DATA;
+  if (Array.isArray(d.FOLK_PROVERBS)) {
+    const used = new Set(d.FOLK_PROVERBS.map(p => p && p.id).filter(Boolean));
+    let seq = 1;
+    for (const p of d.FOLK_PROVERBS) {
+      if (!p.id) {
+        let cand = 'pv-' + String(seq).padStart(3, '0');
+        while (used.has(cand)) {
+          seq += 1;
+          cand = 'pv-' + String(seq).padStart(3, '0');
+        }
+        p.id = cand;
+        used.add(cand);
+        seq += 1;
+      }
+    }
+  }
+})();
+
+
+/* === ĐỢT AA (v11.0.0): ĐỒNG ĐỀU 120/120 XƯA & NAY + 140 THUẬT NGỮ HÁN–VIỆT === */
+(function () {
+  const d = window.NEPVIET_DATA;
+  const p = {"pastVsPresent": {"le-khao-le-the-linh-hoang-sa": {"past": "Xưa lễ được các tộc họ trên đảo Lý Sơn tổ chức trang nghiêm trước mỗi đợt tuyển tráng đinh đi Hoàng Sa, làm lễ thế mạng cầu bình an cho người ra đi khó hẹn ngày về.", "present": "Nay trở thành Di sản văn hóa phi vật thể quốc gia tổ chức định kỳ tháng 2–3 Âm lịch, tri ân anh linh Hải đội Hoàng Sa và giáo dục chủ quyền biển đảo cho thế hệ trẻ."}, "hoi-bai-choi-trung-bo": {"past": "Xưa người dân dựng 9–11 chòi tre trên bãi đất làng dịp Tết, anh Hiệu hô thai ứng tác bằng thơ lục bát giữa tiếng trống phách rộn rã.", "present": "Sau khi được UNESCO vinh danh năm 2017, Bài Chòi duy trì thường xuyên tại phố cổ Hội An, Quy Nhơn, Đà Nẵng và nhiều trường học miền Trung."}, "ca-hue-song-huong": {"past": "Xưa là sinh hoạt âm nhạc thính phòng tao nhã trong phủ đệ hoàng thân, quan lại và giới tao nhân mặc khách đất Thần Kinh.", "present": "Nay trở thành trải nghiệm di sản đặc trưng trên thuyền rồng sông Hương, kết hợp bảo tồn chuẩn mực làn điệu Bắc – Nam với du lịch văn hóa."}, "le-hoi-ba-chua-xu-nui-sam": {"past": "Xưa bà con vùng Thất Sơn – Châu Đốc tụ hội thắp hương tạ ơn Bà Chúa Xứ đã che chở cuộc sống khẩn hoang, dâng lễ mộc mạc bằng nông sản địa phương.", "present": "Được UNESCO ghi danh năm 2024, lễ hội thu hút hàng triệu lượt khách hành hương với nghi thức phục hiện rước tượng Bà, lễ Mộc dục và chương trình văn nghệ văn minh."}, "le-cung-ong-ba-nam-bo": {"past": "Xưa đám giỗ Nam Bộ kéo dài từ chiều Tiên thường đến Chính kỵ, cả xóm cùng sang phụ gói bánh, nấu nồi thịt kho lớn trong tình làng nghĩa xóm khăng khít.", "present": "Nay mâm cúng vẫn giữ hương vị thịt kho tàu, canh khổ qua, bánh tét nhưng tổ chức gọn gàng hơn, nhấn mạnh sự sum họp ấm cúng của đại gia đình."}, "tet-khu-cu-te-ha-nhi": {"past": "Xưa bản làng Hà Nhì dừng mọi việc nương rẫy trong 4 ngày tháng Sáu Âm lịch để cúng thần nông, đánh đu dây và hát giao duyên cầu mùa màng bội thu.", "present": "Nay lễ hội tiếp tục được cộng đồng Hà Nhì ở Lai Châu, Lào Cai gìn giữ nguyên vẹn nghi thức truyền thống, đồng thời đón khách phương xa tìm hiểu văn hóa vùng cao."}, "le-mung-lua-moi-xo-dang": {"past": "Xưa khi thu hoạch xong vụ lúa rẫy, cả buôn Xơ Đăng tụ tập quanh nhà rông làm lễ rước Hồn Lúa, đánh cồng chiêng và uống rượu cần thâu đêm.", "present": "Nay lễ Káp Ka vẫn là dịp tạ ơn đất trời và gắn kết cộng đồng buôn làng, kết hợp trình diễn cồng chiêng và trao truyền tri thức nông nghiệp bản địa."}, "tranh-dan-gian-dong-ho": {"past": "Xưa gần như cả làng Đông Hồ khắc ván gỗ thị, quét điệp vẽ tranh Tết bán khắp các chợ phiên đồng bằng Bắc Bộ mỗi độ tháng Chạp.", "present": "Nay số nghệ nhân giữ nghề còn ít nhưng tranh Đông Hồ được tôn vinh trong bảo tàng, triển lãm nghệ thuật, sách giáo khoa và quà tặng ngoại giao văn hóa."}, "nghe-gom-bat-trang": {"past": "Xưa gốm Bát Tràng nung bằng lò bầu, lò hộp đốt củi, men tro trấu và chủ yếu cung cấp đồ thờ, bát đĩa cho kinh thành Thăng Long và xuất khẩu đường biển.", "present": "Nay làng gốm ứng dụng lò gas sạch giảm khói bụi, sáng tạo nhiều dòng gốm nghệ thuật đương đại song vẫn gìn giữ men rạn, men lam cổ và lễ cúng Tổ lò."}, "mua-roi-nuoc-bac-bo": {"past": "Xưa các phường rối nước làng quê diễn trong thủy đình giữa ao đình dịp hội làng, nghệ nhân ngâm mình dưới nước điều khiển quân rối bằng sào dây bí truyền.", "present": "Nay rối nước có nhà hát chuyên nghiệp tại Hà Nội, TP.HCM cùng nhiều phường rối cổ phục hồi, trở thành đại sứ nghệ thuật Việt Nam nổi tiếng toàn cầu."}, "nha-nhac-cung-dinh-hue": {"past": "Xưa Nhã nhạc chỉ cử tấu trong các đại lễ triều Nguyễn như tế Nam Giao, lễ Đăng quang, lễ Vạn Thọ với quy chế biên chế dàn nhạc cực kỳ nghiêm ngặt.", "present": "Sau khi được UNESCO công nhận năm 2003, Nhã nhạc được phục dựng nguyên bản tại Duyệt Thị Đường (Đại Nội Huế) và đào tạo bài bản cho thế hệ nghệ sĩ trẻ."}, "ca-tru-hat-a-dao": {"past": "Xưa Ca trù vang lên ở cửa đình dịp lễ hội, trong phủ đệ hoặc ca quán tao nhã nơi đào nương gõ phách, kép gảy đàn đáy và quan viên điểm trống chầu.", "present": "Được UNESCO ghi danh cần bảo vệ khẩn cấp năm 2009, nhiều giáo phường và câu lạc bộ Ca trù tại Hà Nội, Bắc Ninh, Nghệ An đã hồi sinh lớp học cho nghệ sĩ trẻ."}, "le-hoi-giong-phu-dong": {"past": "Xưa hội Gióng là nghi lễ cộng đồng quy mô lớn tái hiện trận chiến chống giặc Ân bằng hệ thống tượng trưng phức tạp gồm ông Hiệu, phù giá, cờ lệnh và hoa tre.", "present": "Sau khi trở thành Di sản UNESCO năm 2010, hội Gióng được tổ chức quy củ hơn, hạn chế cảnh tranh cướp lộc hoa tre để giữ trọn vẻ đẹp sử thi dân gian."}, "tuc-nhuom-rang-den": {"past": "Xưa hàm răng đen bóng như hạt na là chuẩn mực vẻ đẹp, sự chín chắn và dấu hiệu nhận diện bản sắc người Việt từ tuổi trưởng thành.", "present": "Từ giữa thế kỷ XX tục dần lùi vào ký ức, chỉ còn thấy ở một số cụ bà vùng quê Bắc Bộ và được bảo lưu như tư liệu nhân học quý trong bảo tàng, sân khấu cổ."}, "tuc-xong-dat-mung-tuoi": {"past": "Xưa gia chủ rất kỹ lưỡng chọn người hợp tuổi, đức độ đến xông nhà sáng Mùng 1 và tặng tiền xu bọc giấy đỏ chúc trẻ nhỏ hay ăn chóng lớn.", "present": "Nay tục xông đất cởi mở hơn — nhiều gia đình tự xuất hành về xông nhà mình, còn lì xì vẫn giữ nguyên ý nghĩa chúc phúc đầu năm bên cạnh hình thức lì xì số."}, "le-ta-dat-cuoi-nam": {"past": "Xưa lễ Tạ đất (Tạ Thổ Công) diễn ra trang trọng dịp tháng Chạp với mâm lễ mặn, xôi gà và sớ văn cảm tạ thần linh bản xứ đã phù hộ cả năm.", "present": "Nay nhiều gia đình đô thị kết hợp cúng Tạ đất gọn nhẹ cùng lễ ông Công ông Táo hoặc lễ Tất niên, giảm đốt vàng mã và giữ trọng tâm ở lòng tri ân."}, "nghe-gom-bau-truc-cham": {"past": "Xưa phụ nữ Chăm làng Bàu Trúc hoàn toàn đi giật lùi quanh khối đất sét để nặn gốm không bàn xoay, rồi nung lộ thiên bằng rơm củi ngay bãi đất làng.", "present": "Được UNESCO ghi danh năm 2022, nghệ nhân Bàu Trúc vẫn giữ kỹ thuật nặn tay – nung lộ thiên độc đáo, đồng thời phát triển dòng gốm mỹ nghệ trang trí nội thất."}, "le-hoi-dua-voi-buon-don": {"past": "Xưa lễ cúng sức khỏe voi và hội đua voi gắn liền với nghề săn bắt, thuần dưỡng voi rừng lừng danh của người M'nông, Ê Đê bên dòng Sêrêpôk.", "present": "Nay hội chuyển hướng mạnh sang mô hình thân thiện với voi (tổ chức lễ cúng sức khỏe, tiệc buffet hoa quả cho voi, thi trang điểm voi) nhằm bảo tồn đàn voi nhà."}, "le-hoi-cho-tinh-khau-vai": {"past": "Xưa phiên chợ đêm 26–27 tháng 3 Âm lịch ở Khâu Vai là chốn hẹn ước mộc mạc, thầm lặng để những đôi lứa yêu nhau nhưng không thành duyên gặp lại hàn huyên.", "present": "Nay lễ hội Chợ Phong lưu Khâu Vai trở thành sự kiện văn hóa – du lịch nổi tiếng của cao nguyên đá Đồng Văn với lễ dâng hương miếu Ông – miếu Bà và giao lưu khèn Mông."}, "nghe-det-lua-van-phuc": {"past": "Xưa lụa vân Vạn Phúc dệt trên khung cửi gỗ thủ công với hoa văn tứ quý, song hạc nổi tiếng mềm mịn, từng được chọn may phẩm phục triều đình.", "present": "Nay làng lụa Hà Đông kết hợp khung dệt cơ khí tinh xảo với nghệ nhân dệt tay truyền thống, mở rộng phố lụa du lịch và mẫu mã thời trang ứng dụng."}, "nghe-non-la-bai-tho-hue": {"past": "Xưa các mẹ, các chị làng Tây Hồ, Phủ Cam chằm từng chiếc nón lá hai lớp, ép khéo bài thơ chữ Nôm và hình cầu Trường Tiền chỉ hiện lên khi soi ánh nắng.", "present": "Nay nón bài thơ vẫn là biểu tượng thanh lịch của cố đô Huế đi cùng tà áo dài tím, đồng thời xuất hiện trong các bộ sưu tập thời trang và quà lưu niệm thủ công."}, "nghe-duc-dong-dai-bai": {"past": "Xưa thợ Đại Bái (Bắc Ninh) và Ngũ Xã (Hà Nội) nổi tiếng đúc chuông chùa, đỉnh đồng, tượng Phật và khảm tam khí hoàn toàn bằng kỹ thuật khuôn đất sét truyền thống.", "present": "Nay làng nghề vừa gìn giữ kỹ nghệ đúc thủ công những đại hồng chung hàng tấn, vừa phát triển dòng đồ thờ mỹ nghệ tinh xảo xuất khẩu ra nước ngoài."}, "nghe-nuoc-mam-phu-quoc": {"past": "Xưa nhà thùng ủ chượp cá cơm tươi với muối biển trong thùng gỗ bời lời suốt 12 tháng, kéo rút từng giọt nước mắm nhĩ cánh gián thơm lừng theo kinh nghiệm cha truyền con nối.", "present": "Nay nước mắm Phú Quốc được bảo hộ Chỉ dẫn địa lý châu Âu (PDO), kết hợp quy trình kiểm định an toàn hiện đại với phương pháp ủ chượp tự nhiên trăm năm."}, "nghe-giay-do-buoi": {"past": "Xưa vùng Bưởi (Hà Nội) và Dương Ổ (Bắc Ninh) rộn tiếng chày giã vỏ cây dó, xeo giấy thủ công bền hàng trăm năm để in sắc phong, gia phả và tranh dân gian.", "present": "Nay giấy dó trở thành chất liệu nghệ thuật cao cấp được họa sĩ đương đại, nhà thư pháp và thợ đóng sách thủ công ưa chuộng nhờ độ bền và thớ giấy tự nhiên."}, "nghe-son-mai-ha-thai": {"past": "Xưa nghệ nhân dùng nhựa cây sơn Phú Thọ bó hom vóc gỗ, mài nhiều lớp dưới nước để tạo đồ thờ sơn son thếp vàng bền đẹp qua hàng thế kỷ.", "present": "Nay sơn mài Hạ Thái phát triển mạnh cả tranh nghệ thuật lẫn đồ nội thất, quà tặng cao cấp kết hợp vỏ trứng, vỏ trai và vàng bạc lá."}, "nghe-det-chieu-coi-dinh-yen": {"past": "Xưa làng chiếu Định Yên nổi tiếng với phiên “chợ ma” họp lúc nửa đêm bên sông Hậu, người dân thắp đèn dầu mua bán những đôi chiếu bông dệt tay rực rỡ.", "present": "Nay nghề dệt chiếu cói đã được ghi danh Di sản quốc gia, nhiều hộ ứng dụng máy dệt tăng năng suất đồng thời phục dựng không gian chợ chiếu đêm phục vụ du lịch."}, "tuc-khai-truong-mo-hang": {"past": "Xưa các phường buôn chọn ngày lành đầu năm làm lễ cúng Thần Tài – Thổ Địa và nhờ người tính tình xởi lởi, buôn bán phát đạt đến mở hàng đầu tiên.", "present": "Nay doanh nghiệp và cửa hàng vẫn giữ tục cúng khai trương gọn gàng, kết hợp lì xì đầu xuân cho nhân viên và chương trình ưu đãi mở bán trực tuyến."}, "tuc-cai-tang-sang-cat": {"past": "Xưa ở Bắc Bộ và Bắc Trung Bộ, sau 3 năm mãn tang gia đình tổ chức cải táng vào đêm mùa đông để chuyển hài cốt vào tiểu sành đặt nơi đất cao ráo.", "present": "Nay nhiều gia đình chuyển sang hỏa táng một lần văn minh, sạch sẽ, bảo vệ môi trường mà vẫn giữ trọn lễ cúng tổ tiên và đạo hiếu."}, "tuc-le-truong-thanh-nhap-lang": {"past": "Xưa con trai đến tuổi 18 làm lễ vào giáp (nhập làng) tại đình, đóng góp phần lễ khao vọng để chính thức trở thành thành viên có quyền lợi và nghĩa vụ trong hương ước.", "present": "Nghi lễ vào giáp xưa không còn tồn tại về mặt hành chính nhưng tinh thần trưởng thành và trách nhiệm cộng đồng vẫn hiện diện trong lễ mừng tuổi 18 và sinh hoạt dòng họ."}, "tuc-dat-ten-tranh-huy": {"past": "Xưa gia tộc giữ lệ kiêng húy rất nghiêm, con cháu tuyệt đối không đặt trùng tên thật của ông bà, tiên tổ, thậm chí phải đọc chệch âm khi gặp chữ húy trong sách.", "present": "Nay nhiều gia đình vẫn tôn trọng nếp không đặt tên con trùng tên ông bà nội ngoại như một biểu hiện kính trọng, đồng thời tự do chọn tên mang ý nghĩa đẹp."}, "tuc-giai-han-cau-an-dau-nam": {"past": "Xưa đầu năm nhiều người đến chùa hoặc lập đàn dâng sao giải hạn theo lịch cửu diệu, cầu một năm bình an vô sự.", "present": "Nay Giáo hội Phật giáo và giới văn hóa khuyến khích chuyển sang lễ cầu an thanh tịnh, hướng thiện, làm việc công ích và tránh đốt vàng mã hay mê tín tốn kém."}}, "glossary": {"Hành khiển": {"tag": "Lễ Tết · Giao thừa", "def": "Vị thần trông coi việc nhân gian theo chu kỳ từng năm trong tín ngưỡng dân gian xưa, được tiễn – đón vào đúng giờ Tý đêm Giao thừa.", "sourceId": "tvh-giale-cotruyen"}, "Sóc – Vọng": {"tag": "Tín ngưỡng · Âm lịch", "def": "Ngày Mùng 1 (Sóc — trăng bắt đầu ló) và ngày Rằm 15 (Vọng — trăng tròn đầy) hằng tháng, dịp các gia đình Việt thắp hương Gia tiên.", "sourceId": "tvh-giale-cotruyen"}, "Nhị hỷ (Lại mặt)": {"tag": "Vòng đời · Cưới hỏi", "def": "Nghi lễ cô dâu chú rể mang lễ vật trở về nhà gái từ 1–3 ngày sau lễ thành hôn để lễ gia tiên và vấn an cha mẹ vợ.", "sourceId": "tvh-giale-cotruyen"}, "Khai tâm": {"tag": "Vòng đời · Học hành", "def": "Nghi lễ truyền thống mở mang trí tuệ và đạo lý làm người cho trẻ nhỏ khi bắt đầu cắp sách đi học chữ.", "sourceId": "tvh-giale-cotruyen"}, "Tam Tòa Thánh Mẫu": {"tag": "Tín ngưỡng · Đạo Mẫu", "def": "Ba vị Thánh Mẫu tối cao trong tín ngưỡng Tứ Phủ Việt Nam: Mẫu Thượng Thiên (trời), Mẫu Thượng Ngàn (rừng núi) và Mẫu Thoải (sông nước).", "sourceId": "bvhttdl-phuday-yentu"}, "Cư trần lạc đạo": {"tag": "Lịch sử · Thiền phái", "def": "Tư tưởng cốt lõi của Phật Hoàng Trần Nhân Tông (Thiền phái Trúc Lâm Yên Tử): sống giữa đời thường vẫn giữ tâm an vui, hành thiện và phụng sự đất nước.", "sourceId": "bvhttdl-phuday-yentu"}, "Tích phúc vô cương": {"tag": "Lễ hội · Đền Trần", "def": "Bốn chữ khắc trên ấn Đền Trần (Nam Định), khuyên răn con cháu tích lũy phúc đức lâu bền thì mới hưởng lộc bền vững.", "sourceId": "bvhttdl-dentran-chuahuong"}, "Hào khí Đông A": {"tag": "Lịch sử · Thời Trần", "def": "Khí phách đoàn kết, quật cường ba lần thắng giặc Nguyên Mông của quân dân nhà Trần (chữ Trần 陳 chiết tự gồm chữ Đông 東 và chữ A 阿).", "sourceId": "bvhttdl-dentran-chuahuong"}, "Tứ Bất Tử": {"tag": "Tín ngưỡng · Dân gian", "def": "Bốn vị thánh bất tử tiêu biểu của tâm thức Việt: Tản Viên Sơn Thánh, Phù Đổng Thiên Vương (Thánh Gióng), Chử Đồng Tử và Thánh Mẫu Liễu Hạnh.", "sourceId": "unesco-hoigiong-2010"}, "Trời tròn Đất vuông": {"tag": "Lễ Tết · Triết lý", "def": "Quan niệm vũ trụ cổ phương Đông gửi gắm trong cặp bánh giầy trắng hình tròn và bánh chưng xanh hình vuông dâng Tiên tổ.", "sourceId": "pkb-1915"}, "Chạm thúc nổi": {"tag": "Làng nghề · Chạm bạc", "def": "Kỹ thuật gõ đục từ mặt sau và tỉa gọt mặt trước trên tấm bạc nguyên khối (làng Đồng Xâm) để tạo hoa văn nổi sống động.", "sourceId": "bvhttdl-langnghe-v10"}, "Nón ngựa Phú Gia": {"tag": "Làng nghề · Bình Định", "def": "Dòng nón lá đặc biệt gồm 10 lớp lá kè, sườn tre và chóp bạc thêu chỉ ngũ sắc từng gắn liền với tầng lớp võ quan đất võ Bình Định.", "sourceId": "bvhttdl-langnghe-v10"}, "Lá bồ ngót nhuộm nếp": {"tag": "Ẩm thực · Trà Vinh", "def": "Bí quyết tạo màu xanh ngọc tự nhiên và hương thơm thanh mát cho đòn bánh tét Trà Cuôn nổi tiếng của người Khmer và người Việt vùng Trà Vinh.", "sourceId": "bvhttdl-langnghe-v10"}, "Rối cạn (Rối que / Rối dây)": {"tag": "Nghệ thuật · Dân gian", "def": "Loại hình múa rối biểu diễn trên sân khấu khô (như rối cạn Tế Tiêu, rối Thẩm Rộc) dùng que, dây hoặc găng tay điều khiển quân rối gỗ.", "sourceId": "bvhttdl-hokhoan-roican"}, "Hò khoan Lệ Thủy": {"tag": "Nghệ thuật · Quảng Bình", "def": "Di sản dân ca gắn liền với nhịp mái chèo trên sông Kiến Giang gồm 9 mái hò (mái chè, mái nện, mái ba...) với lối xướng – xô sôi nổi.", "sourceId": "bvhttdl-hokhoan-roican"}, "Áo dài ngũ thân": {"tag": "Trang phục · Di sản", "def": "Chiếc áo dài truyền thống may từ 5 thân vải (4 thân ngoài tượng tứ thân phụ mẫu, 1 thân con bên trong tượng bản thân người mặc) và 5 nút tượng ngũ thường.", "sourceId": "nvh-trang-phuc-viet"}, "Khăn mỏ quạ": {"tag": "Trang phục · Bắc Bộ", "def": "Chiếc khăn vuông vải đen gấp chéo chít gọn trên đầu phụ nữ đồng bằng Bắc Bộ xưa, tạo hình chóp nhọn phía trước trán thanh tú.", "sourceId": "nvh-trang-phuc-viet"}, "Khăn rằn Nam Bộ": {"tag": "Trang phục · Nam Bộ", "def": "Chiếc khăn dệt sọc ca-rô đen trắng hoặc nâu trắng gắn bó với đời sống lao động sông nước và tinh thần hào sảng của người dân Nam Bộ.", "sourceId": "nvh-trang-phuc-viet"}, "Nhà rường Huế": {"tag": "Kiến trúc · Trung Bộ", "def": "Kiểu nhà gỗ cổ truyền xứ Huế lắp ghép hoàn toàn bằng hệ thống mộng chốt gỗ không dùng đinh sắt, nổi bật với hàng cột rường và vườn chè tàu.", "sourceId": "nvh-kien-truc-co-truyen"}, "Bình phong": {"tag": "Kiến trúc · Phong thủy", "def": "Bức tường chắn trang trí đặt trước sân nhà cổ hoặc đình chùa nhằm ngăn gió độc, tạo khoảng đệm kín đáo và tụ khí tốt lành.", "sourceId": "nvh-kien-truc-co-truyen"}, "Kéo co ngồi": {"tag": "Lễ hội · UNESCO", "def": "Nghi lễ kéo co độc đáo tại đền Trấn Vũ (Long Biên, Hà Nội), nơi người chơi ngồi bệt trên nền đất kéo dây song xuyên qua cột gỗ lim cầu mưa thuận gió hòa.", "sourceId": "unesco-keo-co-2015"}, "Lục bát": {"tag": "Văn học · Dân gian", "def": "Thể thơ truyền thống thuần Việt gồm các cặp câu 6 chữ – 8 chữ gieo vần lưng nhịp nhàng, là linh hồn của kho tàng ca dao và Truyện Kiều.", "sourceId": "nt-1970"}, "Tứ đại đồng đường": {"tag": "Gia đạo · Xưng hô", "def": "Cảnh bốn thế hệ (Cụ – Ông bà – Cha mẹ – Con cháu) cùng chung sống hòa thuận dưới một mái nhà, được xem là phúc lớn của gia tộc.", "sourceId": "pkb-1915"}, "Thông gia (Sui gia)": {"tag": "Gia đạo · Hôn nhân", "def": "Mối quan hệ gắn kết giữa cha mẹ và họ hàng hai bên nhà trai – nhà gái sau khi con cái kết hôn (miền Nam gọi thân mật là sui gia).", "sourceId": "pkb-1915"}, "Cỗ 4 bát 4 đĩa": {"tag": "Ẩm thực · Gia lễ", "def": "Quy chuẩn mâm cỗ Tết và giỗ chạp cổ truyền Hà Nội (4 bát: măng, bóng, miến, mọc; 4 đĩa: gà luộc, giò chả, nem rán, nộm/xào), tượng trưng bốn mùa – bốn phương.", "sourceId": "tvh-giale-cotruyen"}, "Tam sên (Tam sinh)": {"tag": "Tín ngưỡng · Lễ vật", "def": "Bộ ba lễ vật tượng trưng Thổ – Thủy – Thiên (thịt heo luộc, tôm/cua luộc, trứng vịt luộc) phổ biến trong lễ cúng động thổ, nhập trạch và Thần Tài ở Nam Bộ.", "sourceId": "tvh-giale-cotruyen"}, "Ngũ quả": {"tag": "Lễ Tết · Bàn thờ", "def": "Mâm năm loại trái cây dâng lên bàn thờ tổ tiên ngày Tết, thể hiện ước vọng Ngũ phúc lâm môn (Phú – Quý – Thọ – Khang – Ninh).", "sourceId": "pkb-1915"}, "Nước mùi già": {"tag": "Lễ Tết · Bắc Bộ", "def": "Nồi nước nấu từ cây rau mùi già trổ hoa dùng tắm chiều 30 Tết để gột rửa bụi trần năm cũ và đón hương thơm thanh khiết ngày xuân.", "sourceId": "ta-1997"}, "Khai bút đầu xuân": {"tag": "Giáo dục · Tết", "def": "Tục viết những dòng chữ tốt đẹp đầu tiên trong năm mới (thường sau Giao thừa hoặc sáng Mùng 1) để cầu học hành tấn tới và tinh thần minh mẫn.", "sourceId": "ta-1997"}, "Ông Đồ": {"tag": "Văn hóa · Thư pháp", "def": "Bậc nho học viết chữ thư pháp (chữ Hán – Nôm hoặc chữ Quốc ngữ) trên giấy đỏ dịp Tết, tặng câu đối và chữ Phúc – Lộc – Thọ – Tâm – An.", "sourceId": "ta-1997"}, "Đàn bầu (Độc huyền cầm)": {"tag": "Âm nhạc · Nhạc cụ", "def": "Nhạc cụ dây gảy độc đáo thuần Việt chỉ có một dây duy nhất nhưng tạo ra âm sắc ngân vang, sâu lắng nhờ kỹ thuật bồi âm và cần nhún.", "sourceId": "nvh-am-nhac-dan-toc"}, "Ví – Giặm Nghệ Tĩnh": {"tag": "Nghệ thuật · UNESCO", "def": "Hai lối hát dân ca không nhạc đệm gắn với lao động (hát ví phường vải, hát giặm kể chuyện) mang đậm chất trữ tình và triết lý sống xứ Nghệ.", "sourceId": "unesco-vigiam-2014"}, "Chèo sân đình": {"tag": "Nghệ thuật · Sân khấu", "def": "Nghệ thuật sân khấu dân gian đồng bằng Bắc Bộ biểu diễn ngay trên chiếu chèo trước sân đình, nổi tiếng với nhân vật Hề chèo sắc sảo và tiếng trống đế.", "sourceId": "nvh-cheo-thocam"}, "Tuồng (Hát Bội)": {"tag": "Nghệ thuật · Sân khấu", "def": "Nghệ thuật sân khấu cổ điển mang tính ước lệ và bi tráng cao, đặc trưng bởi nghệ thuật vẽ mặt nạ màu sắc biểu trưng trung – nịnh và vũ đạo mạnh mẽ.", "sourceId": "bvhttdl-tuong-xam-cailuong"}, "Hát Xẩm": {"tag": "Nghệ thuật · Dân gian", "def": "Loại hình diễn xướng dân gian mộc mạc với đàn nhị, sênh tiền và trống mảnh, kể chuyện đời thường và răn dạy đạo lý nhân nghĩa.", "sourceId": "bvhttdl-tuong-xam-cailuong"}, "Tương Bần": {"tag": "Làng nghề · Ẩm thực", "def": "Đặc sản tương nếp lên men tự nhiên của vùng Bần Yên Nhân (Hưng Yên) từ gạo nếp cái hoa vàng, đỗ tương rang và nước mưa ủ chum sành phơi nắng.", "sourceId": "bvhttdl-tuongban-bunbohue"}, "Cơm tấm Sài Gòn": {"tag": "Ẩm thực · Nam Bộ", "def": "Món ăn biểu tượng của Sài Gòn nấu từ hạt gạo tấm vỡ, ăn kèm sườn nướng than hoa, bì thính, chả trứng hấp, mỡ hành và nước mắm chua ngọt.", "sourceId": "vhtt-amthuc-duongpho"}, "Bánh mì Việt Nam": {"tag": "Ẩm thực · Đường phố", "def": "Ổ bánh mì vỏ mỏng giòn xốp kẹp pa-tê, thịt nguội/thịt nướng, đồ chua củ cải cà rốt, rau mùi và ớt tươi — di sản ẩm thực giao thoa vươn tầm thế giới.", "sourceId": "vhtt-amthuc-duongpho"}, "Giờ Hoàng đạo": {"tag": "Lịch pháp · Âm lịch", "def": "Sáu khung giờ tốt trong một ngày theo lịch cổ truyền (như Thanh Long, Minh Đường, Kim Quỹ...) thường được tham khảo khi xuất hành hoặc cử hành gia lễ.", "sourceId": "tvh-giale-cotruyen"}, "Tiết khí": {"tag": "Lịch pháp · Nông lịch", "def": "24 mốc thời tiết trong năm tính theo vị trí Mặt Trời trên hoàng đạo (như Lập Xuân, Thanh Minh, Hạ Chí, Đông Chí), giúp nhà nông xưa định mùa gieo trồng.", "sourceId": "pkb-1915"}}};
+  for (const c of d.CUSTOMS) {
+    if (!c.pastVsPresent && p.pastVsPresent[c.id]) {
+      c.pastVsPresent = p.pastVsPresent[c.id];
+    }
+  }
+  Object.assign(d.GLOSSARY, p.glossary);
+})();
+
+
+/* === ĐỢT AN (v13.0.0): MỞ RỘNG TRỢ LÝ VĂN KHẤN (45 -> 65 BÀI CHUẨN MỰC & MÂM LỄ) === */
+(function () {
+  if (!window.NEPVIET_DATA) return;
+  var cp = window.NEPVIET_DATA.CUSTOM_PRAYERS || (window.NEPVIET_DATA.CUSTOM_PRAYERS = {});
+  var pm = window.NEPVIET_DATA.PRAYER_META || (window.NEPVIET_DATA.PRAYER_META = {});
+  var extraPrayers = {
+  "cung-tat-nien-chieu-30": {
+    "customId": "tet-nguyen-dan",
+    "title": "Văn khấn Tất niên chiều 30 Tết (Rước ông bà về ăn Tết)",
+    "structure": "Kính cáo ngày cuối năm & địa chỉ → Trần tình gia chủ sửa lễ tất niên → Kính mời Thổ Công, Chư vị Tôn thần và Gia tiên về sum họp đón xuân mới.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương. Con kính lạy Hoàng Thiên Hậu Thổ, Chư vị Tôn thần, Ngài Bản gia Đông Trù Tư Mệnh Táo Phủ Thần Quân, Ngài Bản gia Thổ Địa Long Mạch Tôn thần.\nCon kính lạy Các cụ Tổ khảo, Tổ tỷ, bá thúc huynh đệ, cô di tỷ muội nội ngoại họ ...\nHôm nay là ngày ... tháng Chạp năm ... âm lịch, tiết cuối năm đã mãn, xuân mới sắp về. Tín chủ con là ..., ngụ tại ..., thành tâm sửa biện hương hoa, trà quả, mâm cơm tất niên kính dâng trước án.\nCúi xin Chư vị Tôn thần và Gia tiên chứng giám lòng thành, thụ hưởng lễ vật, phù hộ cho toàn gia năm cũ bình an khép lại, năm mới vạn sự hanh thông, trên thuận dưới hòa, phúc lộc vẹn toàn. Con xin kính lễ!",
+    "hanVietNotes": [
+      {
+        "term": "Tất niên (畢年)",
+        "meaning": "Hoàn tất một năm cũ; bữa cơm chiều 30 (hoặc 29 tháng thiếu) khép lại năm cũ và rước tổ tiên về ăn Tết."
+      },
+      {
+        "term": "Cửu huyền Thất tổ",
+        "meaning": "Chín đời và bảy thế hệ tổ tiên dòng tộc được con cháu tưởng nhớ dịp đoàn viên."
+      }
+    ],
+    "sourceId": "pkb-1915"
+  },
+  "cung-giao-thua-ngoai-troi": {
+    "customId": "le-cung-giao-thua",
+    "title": "Văn khấn Giao thừa ngoài trời (Tiễn Cựu niên – Nghinh Tân niên)",
+    "structure": "Kính cáo thời khắc Trừ tịch → Tiễn Quan Hành khiển năm cũ → Nghinh đón Quan Hành khiển & Phán quan năm mới ban bình an.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nKính lạy Đức Đương lai hạ sinh Di Lặc Tôn Phật. Kính lạy Hoàng Thiên Hậu Thổ, Chư vị Tôn thần. Kính lạy Ngài Cựu niên Đương cai Hành khiển, Ngài Tân niên Đương cai Hành khiển cùng chư vị Phán quan, Ngài Bản cảnh Thành hoàng chư vị Đại Vương.\nNay là phút Giao thừa thiêng liêng ngày ... tháng ... năm ... âm lịch, tiết Trừ tịch tống cựu nghinh tân. Tín chủ con là ..., cư ngụ tại ..., thành tâm bày biện hương đăng, hoa quả, trầu rượu, xôi gà dâng cúng ngoài trời.\nKính tiễn Tôn thần năm cũ công viên quả mãn, kính rước Tôn thần năm mới giáng lâm hộ trì. Cúi xin các Ngài chứng giám lễ bạc lòng thành, ban cho bản gia một năm mưa thuận gió hòa, người người khỏe mạnh, gia đạo an khang, công việc thuận lợi. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Trừ tịch (除夕)",
+        "meaning": "Đêm trừ bỏ cái cũ để đón năm mới, diễn ra vào giờ Tý (23h–01h) đêm Giao thừa."
+      },
+      {
+        "term": "Hành khiển (行遣)",
+        "meaning": "Theo tín ngưỡng dân gian xưa, mỗi năm có một vị Thần Hành khiển cai quản việc nhân gian, bàn giao vào thời khắc Giao thừa."
+      }
+    ],
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "cung-hoa-vang-tien-to-tien": {
+    "customId": "tet-nguyen-dan",
+    "title": "Văn khấn Lễ Hóa vàng tiễn Tổ tiên (Mùng 3 – Mùng 5 Tết)",
+    "structure": "Kính cáo kết thúc ba ngày Tết → Lễ tạ Thần linh & Gia tiên → Xin phép hóa vàng mã và kính tiễn tổ tiên về cõi thanh nhàn.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy Hoàng Thiên Hậu Thổ, Chư vị Tôn thần, Ngài Bản gia Thổ Công, Táo Quân, Long Mạch Tôn thần. Con kính lạy Tổ tiên nội ngoại họ ... cùng chư vị Hương linh.\nHôm nay là ngày ... tháng Giêng năm ... âm lịch, tiệc xuân ba ngày Tết đã viên mãn. Tín chủ con là ..., ngụ tại ..., thành tâm sửa biện hương hoa, lễ vật, cơm canh kính dâng trước án làm lễ Tạ Tết và Hóa vàng.\nCúi xin Chư vị Tôn thần và Gia tiên chứng giám lòng thành, thụ hưởng lễ vật, nhận lấy chút lễ ngân xuyến con cháu kính dâng, rồi thong dong hồi giá. Kính mong Tổ tiên tiếp tục phù hộ độ trì cho gia đình suốt bốn mùa bình an, làm ăn tấn tới, con cháu hiếu thuận học hành giỏi giang. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Hóa vàng / Tạ Tết",
+        "meaning": "Nghi lễ kết thúc kỳ nghỉ Tết cổ truyền (thường vào Mùng 3 đến Mùng 5), tiễn tổ tiên và bắt đầu trở lại công việc thường nhật."
+      },
+      {
+        "term": "Hồi giá",
+        "meaning": "Lời kính cẩn chỉ việc tổ tiên, thần linh trở về cõi thiêng sau khi về sum họp cùng con cháu ngày Tết."
+      }
+    ],
+    "sourceId": "pkb-1915"
+  },
+  "cung-co-hon-ram-thang-bay": {
+    "customId": "le-vu-lan-ram-thang-bay",
+    "title": "Văn khấn Cúng Chúng sinh (Cô hồn) chiều Rằm tháng Bảy",
+    "structure": "Niệm Phật khai lễ → Thỉnh mời thập loại chúng sinh không nơi nương tựa → Bố thí cháo loãng, gạo muối và hồi hướng công đức.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nKính lạy Đức Địa Tạng Vương Bồ Tát, Đức Mục Kiền Liên Tôn Giả. Kính lạy Chư vị Tôn thần bản xứ.\nHôm nay là ngày ... tháng Bảy năm ... âm lịch, tiết Trung Nguyên xá tội vong nhân. Tín chủ con là ..., ngụ tại ..., phát tâm bố thí, sửa biện cháo trắng loãng, gạo muối, bỏng ngô, bánh trái, nước sạch bày ngoài sân (trước cửa).\nKính mời thập loại cô hồn, các vong linh chiến sĩ trận vong, đồng bào tử nạn, những hương linh không nơi nương tựa quanh vùng không phân biệt lớn nhỏ, hãy giữ lòng hòa ái, thụ hưởng chút lễ bạc thanh đạm, sớm nghe pháp lành mà siêu sinh tịnh độ. Nguyện đem công đức này hồi hướng cho quốc thái dân an, gia đình bình yên thuận hòa. Nam mô A Di Đà Phật!",
+    "hanVietNotes": [
+      {
+        "term": "Thập loại chúng sinh",
+        "meaning": "Mười hạng cô hồn cơ nhỡ trong văn tế cổ truyền (nổi tiếng qua Văn tế thập loại chúng sinh của Nguyễn Du)."
+      },
+      {
+        "term": "Xá tội vong nhân",
+        "meaning": "Tín ngưỡng nhân văn dịp Rằm tháng Bảy thể hiện lòng trắc ẩn, sẻ chia với những linh hồn không người thờ cúng."
+      }
+    ],
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "cung-ta-mo-cuoi-nam": {
+    "customId": "tet-thanh-minh",
+    "title": "Văn khấn Lễ Chạp mộ & Tạ mộ cuối năm (Tháng Chạp)",
+    "structure": "Kính cáo Sơn thần Thổ địa cai quản khu mộ → Dọn cỏ đắp đất chỉnh trang mộ phần → Kính mời hương linh tổ tiên về đón Tết cùng gia đình.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nKính lạy Ngài Kim Niên Đương Cai Thái Tuế, Ngài Bản cảnh Thành hoàng, Ngài Sơn thần Thổ địa, Long Mạch Tôn thần cai quản khu vực nghĩa trang này.\nCon kính lạy hương linh cụ (ông/bà) ... cùng tiên tổ nội ngoại họ ...\nHôm nay là ngày ... tháng Chạp năm ... âm lịch, tiết cuối năm gió lạnh, con cháu là ..., ngụ tại ..., tìm về phần mộ làm lễ Chạp mộ, phát quang cỏ dại, sửa sang nơi an nghỉ cho sạch sẽ trang nghiêm, kính dâng hương hoa, trà rượu, trầu cau.\nCúi xin Thần linh bản xứ che chở cho mộ phần được yên ổn vững bền; kính mời hương linh ông bà tổ tiên chứng giám lòng hiếu kính và chuẩn bị về sum vầy cùng con cháu trong những ngày Tết Nguyên Đán sắp tới. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Chạp mộ",
+        "meaning": "Tục đi thăm, dọn cỏ và tạ mộ tổ tiên vào khoảng từ 20 đến 28 tháng Chạp (phổ biến ở cả Bắc, Trung, Nam)."
+      },
+      {
+        "term": "Sơn thần Thổ địa",
+        "meaning": "Các vị thần cai quản đất đai nơi đặt phần mộ, luôn được kính lễ trước khi cúng hương linh."
+      }
+    ],
+    "sourceId": "pkb-1915"
+  },
+  "cung-gio-dau-tieu-tuong": {
+    "customId": "tho-cung-to-tien",
+    "title": "Văn khấn Giỗ đầu (Tiểu tường — 1 năm ngày mất)",
+    "structure": "Kính cáo ngày Tiểu tường tròn một năm → Bày tỏ nỗi thương tiếc hiếu kính → Kính mời hương linh cùng tiên tổ về thụ hưởng lễ giỗ.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nKính lạy Ngài Bản gia Thổ Công, Táo Quân và Chư vị Tôn thần. Kính lạy Tổ tiên nội ngoại họ ... cùng hương linh cụ (ông/bà/cha/mẹ) ...\nHôm nay là ngày ... tháng ... năm ... âm lịch, thấm thoắt đã tròn một năm ngày người đi xa, đúng kỳ Tiểu tường (Giỗ đầu). Hiếu chủ cùng con cháu là ..., ngụ tại ..., tưởng nhớ công ơn sinh thành dưỡng dục, thành tâm sửa biện hương hoa, trà quả, cơm canh đạm bạc kính dâng trước linh sàng.\nCúi xin hương linh về chứng giám tấm lòng thương nhớ khôn nguôi của con cháu, thụ hưởng lễ vật và an vui nơi cõi vĩnh hằng, phù hộ cho gia đình giữ trọn hòa khí, nối tiếp gia phong. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Tiểu tường (小祥)",
+        "meaning": "Ngày giỗ đầu tiên sau đúng 1 năm kể từ ngày mất; xưa thường cử hành trang nghiêm, giữ lễ tang chưa đoạn tang."
+      },
+      {
+        "term": "Linh sàng",
+        "meaning": "Bàn thờ lập riêng để thờ hương linh người mới mất trong thời gian còn để tang."
+      }
+    ],
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "cung-gio-het-dai-tuong": {
+    "customId": "tho-cung-to-tien",
+    "title": "Văn khấn Giỗ hết (Đại tường — 2 năm) & Lễ Trừ phục",
+    "structure": "Kính cáo tròn hai năm Đại tường → Xin phép mãn tang, rước linh vị lên bàn thờ chung → Cầu nguyện hương linh siêu thoát, gia đạo bình an.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nKính lạy Chư vị Tôn thần Bản gia Thổ Công. Kính lạy Cửu huyền Thất tổ nội ngoại họ ... và hương linh cụ (ông/bà/cha/mẹ) ...\nHôm nay là ngày ... tháng ... năm ... âm lịch, đúng kỳ Đại tường (Giỗ hết) sau hai năm kể từ ngày người về với tổ tiên. Con cháu là ..., ngụ tại ..., sửa biện hương hoa, trầu rượu, lễ mặn/chay trang trọng kính dâng trước án, xin làm lễ Mãn tang (Trừ phục) và rước bát hương/di ảnh người lên hợp tự cùng bàn thờ Gia tiên.\nDù kỳ tang chế đã mãn nhưng đạo hiếu và nỗi nhớ ơn sinh thành vẫn khắc ghi đời đời. Cúi xin tiên tổ tiếp dẫn hương linh về tụ hội, phù hộ con cháu thuận hòa, làm ăn lương thiện, giữ gìn nếp nhà. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Đại tường (大祥)",
+        "meaning": "Lễ giỗ hết sau đúng 2 năm ngày mất, đánh dấu việc kết thúc tang kỳ và chuyển sang giỗ thường hằng năm (Cát kỵ)."
+      },
+      {
+        "term": "Trừ phục / Hợp tự",
+        "meaning": "Bỏ tang phục và rước bài vị/di ảnh từ bàn thờ vong lên thờ chung trên bàn thờ Gia tiên."
+      }
+    ],
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "cung-mo-cua-ma-ba-ngay": {
+    "customId": "nghi-le-tang-ma",
+    "title": "Văn khấn Lễ Mở cửa mả (Tam chiêu — 3 ngày sau an táng)",
+    "structure": "Kính cáo Thần linh đất mộ → Thăm nom phần mộ sau ba ngày an táng → An ủi hương linh an nghỉ thanh thản, buông bỏ vướng bận.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nKính lạy Ngài Sơn thần Thổ địa, Long Mạch Tôn thần bản xứ. Kính lạy hương linh cụ (ông/bà) ...\nHôm nay là ngày ... tháng ... năm ... âm lịch, đúng lễ Tam chiêu (3 ngày sau khi an táng/hỏa táng). Gia quyến cùng con cháu là ..., ngụ tại ..., tìm đến phần mộ thành tâm dâng hương hoa, chén nước, đĩa quả, cầu xin Thần linh đất mộ gia hộ cho nơi an nghỉ mới được yên lành, bền vững.\nKính thưa hương linh người thân yêu: nay trần duyên đã mãn, xin người hãy an lòng buông bỏ mọi lo toan cõi tạm, nương theo ánh sáng từ bi mà siêu thoát nhẹ nhàng. Con cháu ở lại nguyện sống thuận hòa, giữ trọn hiếu nghĩa để người được yên vui. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Tam chiêu / Mở cửa mả",
+        "meaning": "Lễ ra thăm mộ sau 3 ngày an táng (nhiều gia đình hiện đại làm gọn gàng, nhân văn, không bày vẽ mê tín)."
+      },
+      {
+        "term": "Trần duyên",
+        "meaning": "Nhân duyên ở cõi đời; lời khấn mang ý nghĩa tiễn biệt nhẹ nhàng, giúp người sống và hương linh đều thanh thản."
+      }
+    ],
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "cung-chuyen-ban-tho-gia-tien": {
+    "customId": "tho-cung-to-tien",
+    "title": "Văn khấn Lễ Bao sái, Tỉa chân nhang & Chuyển Bàn thờ Gia tiên",
+    "structure": "Kính cáo lý do bao sái hoặc di chuyển bàn thờ → Xin phép tạm thỉnh bát hương & lau dọn thanh tịnh → An vị lại và cầu bình an.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy Hoàng Thiên Hậu Thổ, Chư vị Tôn thần, Ngài Bản gia Đông Trù Tư Mệnh Táo Phủ Thần Quân, Ngài Bản gia Thổ Địa Long Mạch Tôn thần. Con kính lạy Tổ tiên nội ngoại họ ...\nHôm nay là ngày ... tháng ... năm ... âm lịch. Tín chủ con là ..., ngụ tại ..., nhân dịp cuối năm (hoặc sửa sang không gian thờ tự), thành tâm dâng nước thơm ngũ vị, hương hoa trà quả, kính xin phép Chư vị Tôn thần và Gia tiên cho con cháu được tiến hành lễ Bao sái bàn thờ, tỉa gọn chân nhang (hoặc di chuyển, an vị lại bàn thờ sang vị trí mới trang nghiêm hơn).\nTrong lúc lau dọn, nếu có điều gì sơ suất cúi xin Chư vị và Tiên tổ hoan hỷ thứ lỗi. Kính mong sau khi an vị trang nghiêm, chốn thờ tự thêm phần thanh tịnh, gia đình an khang thịnh vượng. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Bao sái (包灑)",
+        "meaning": "Lau dọn, tẩy uế bàn thờ và đồ thờ bằng nước ấm pha thảo mộc thơm (quế, hồi, đinh hương, gừng hoặc rượu trắng)."
+      },
+      {
+        "term": "An vị",
+        "meaning": "Đặt lại bát hương, di ảnh, bài vị vào vị trí ngay ngắn, cố định và trang nghiêm sau khi dọn dẹp."
+      }
+    ],
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "cung-dong-tho-khoi-cong": {
+    "customId": "dong-tho-nhap-trach",
+    "title": "Văn khấn Lễ Động thổ khởi công xây dựng / Sửa chữa nhà cửa",
+    "structure": "Kính cáo Thổ Địa, Long Mạch, Thành Hoàng bản xứ → Trần tình việc khởi công xây dựng hoặc sửa sang → Cầu công trình vững chãi, thợ thuyền bình an.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy Hoàng Thiên Hậu Thổ, Chư vị Tôn thần. Con kính lạy Quan Đương niên Hành khiển, Ngài Bản cảnh Thành hoàng chư vị Đại Vương, Ngài Bản xứ Thổ Địa, Long Mạch, Táo Quân và các vị Thần linh cai quản trong khu vực này.\nHôm nay là ngày ... tháng ... năm ... âm lịch. Tín chủ con là ..., hiện cư ngụ tại ..., thành tâm sắm sửa hương hoa, trầu rượu, lễ vật kính dâng trước án, xin phép khởi công động thổ xây dựng (hoặc cải tạo, sửa chữa) ngôi nhà tại địa chỉ ...\nKính xin Chư vị Thần linh chứng giám lòng thành, phù hộ cho công trình thi công thuận buồm xuôi gió, thợ thuyền lao động bình an vô sự, đúng tiến độ và bền vững dài lâu, để gia đình sớm có chốn an cư lạc nghiệp. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Động thổ (動土)",
+        "meaning": "Nghi lễ chạm cuốc đầu tiên xuống đất trước khi xây dựng, thể hiện sự tôn trọng với mảnh đất và thiên nhiên nơi sinh sống."
+      },
+      {
+        "term": "An cư lạc nghiệp",
+        "meaning": "Ổn định chỗ ở rồi mới yên tâm gây dựng sự nghiệp lâu bền."
+      }
+    ],
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "cung-mua-xe-moi-binh-an": {
+    "customId": "tuc-khai-truong-mo-hang",
+    "title": "Văn khấn Lễ Cúng Xe mới cầu thượng lộ bình an",
+    "structure": "Kính cáo Thần linh bản xứ & Gia tiên → Báo tin sắm phương tiện mới phục vụ gia đình/công việc → Nguyện giữ tay lái tỉnh táo, thượng lộ bình an.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy Hoàng Thiên Hậu Thổ, Chư vị Tôn thần bản xứ. Con kính lạy Tổ tiên nội ngoại họ ...\nHôm nay là ngày ... tháng ... năm ... âm lịch. Tín chủ con là ..., ngụ tại ..., nhờ hồng phúc Tổ tiên và công sức lao động nay mới sắm được chiếc xe (biển số ...), thành tâm bày biện hương hoa, trà quả, lễ bạc trước sân (hoặc trước đầu xe) kính cáo Chư vị Tôn thần và Gia tiên.\nCúi xin các Ngài chứng giám lòng thành, phù hộ độ trì cho gia chủ mỗi khi xuất hành luôn giữ tâm tỉnh táo, vững vàng tay lái, tôn trọng luật lệ giao thông, đi đến nơi về đến chốn, vạn dặm thượng lộ bình an, công việc thuận lợi. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Thượng lộ bình an",
+        "meaning": "Lời chúc lên đường an lành, suôn sẻ trên mọi hành trình."
+      },
+      {
+        "term": "Xuất hành",
+        "meaning": "Bước ra khỏi nhà khởi đầu một chuyến đi hay hành trình mới."
+      }
+    ],
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "nha-go-ba-gian-nha-ruong": {
+    "customId": "nha-go-ba-gian-nha-ruong",
+    "title": "Văn khấn Lễ Phạt mộc & Dựng cột nhà gỗ truyền thống",
+    "structure": "Kính cáo Thổ Công & Đức Tổ nghề Mộc (Lỗ Ban) → Xin phép khởi công xẻ gỗ, dựng khung cột → Cầu nhà cửa khang trang, thợ mộc tay nghề tinh xảo bình an.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy Hoàng Thiên Hậu Thổ, Chư vị Tôn thần bản xứ. Con kính lạy Đức Thánh Tổ nghề Mộc cùng chư vị Tiên sư truyền dạy kỹ nghệ dựng nhà.\nHôm nay là ngày ... tháng ... năm ... âm lịch. Tín chủ con là ..., ngụ tại ..., cùng bác thợ cả và anh em thợ mộc thành tâm dâng hương hoa, trầu rượu, lễ vật kính làm lễ Phạt mộc (hoặc Dựng khung cột nhà gỗ).\nCúi xin Chư vị Tôn thần và Đức Tổ nghề Mộc chứng giám, phù hộ cho từng đường cưa mũi đục chuẩn xác tinh xảo, cột kèo mộng mẹo khít bền, thợ thuyền làm việc an toàn khỏe mạnh, để ngôi nhà gỗ truyền thống sớm hoàn thành vững chãi, lưu truyền nhiều đời cho con cháu. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Phạt mộc (伐木)",
+        "meaning": "Nghi lễ chạm rìu/bào đầu tiên vào cây gỗ cái trước khi gia công bộ khung nhà gỗ ba gian hay nhà rường."
+      },
+      {
+        "term": "Tiên sư nghề Mộc",
+        "meaning": "Vị tổ nghề truyền dạy nghệ thuật làm nhà gỗ cổ truyền, được giới thợ mộc tôn kính trong mọi công trình lớn."
+      }
+    ],
+    "sourceId": "pkb-1915"
+  },
+  "tranh-dan-gian-dong-ho": {
+    "customId": "tranh-dan-gian-dong-ho",
+    "title": "Văn khấn Khai xuân & Tạ Tổ nghề Làng thủ công truyền thống",
+    "structure": "Kính cáo Thành hoàng làng & Tiên sư Tổ nghề → Báo cáo thành quả một năm lao động → Cầu năm mới khai xưởng thuận lợi, giữ gìn tinh hoa nghề cũ.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy Ngài Bản cảnh Thành hoàng, Chư vị Tôn thần bản xã. Con kính lạy Đức Thánh Tổ nghề cùng chư vị Tiên hiền, nghệ nhân tiền bối đã khai sáng và truyền giữ nghề thủ công cho làng xã.\nHôm nay là ngày ... tháng Giêng năm ... âm lịch, tiết xuân mới hanh thông. Tín chủ con là ..., đại diện gia đình/xưởng nghề tại ..., thành tâm dâng hương hoa, trà quả, sản phẩm tinh túy đầu xuân kính lễ Tổ nghề.\nNguyện giữ trọn chữ tín và cái tâm trong từng sản phẩm, không ngừng trao truyền cho lớp trẻ để tinh hoa nghề cổ không mai một. Cúi xin Tổ nghề phù hộ cho xưởng nghề năm mới đơn hàng dồi dào, thợ thuyền bình an, danh tiếng làng nghề vươn xa. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Tiên sư Tổ nghề",
+        "meaning": "Người có công sáng lập hoặc truyền bá một nghề thủ công cho cả cộng đồng làng xã."
+      },
+      {
+        "term": "Khai xưởng / Khai nghề",
+        "meaning": "Nghi thức mở hàng sản xuất đầu xuân, cầu một năm lao động sáng tạo và đắt khách."
+      }
+    ],
+    "sourceId": "pkb-1915"
+  },
+  "cung-gia-tien-mung-tho": {
+    "customId": "tuc-mung-tho",
+    "title": "Văn khấn Cáo Gia tiên ngày Lễ Mừng thọ / Lên lão",
+    "structure": "Kính cáo Gia tiên ngày đại thọ của ông bà/cha mẹ → Tri ân công đức tổ tiên & công lao dưỡng dục → Cầu chúc bậc cao niên trường thọ, con cháu sum vầy.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy Ngài Bản gia Thổ Công, Chư vị Tôn thần. Con kính lạy Tổ tiên nội ngoại họ ...\nHôm nay là ngày ... tháng ... năm ... âm lịch, trong không khí đầm ấm đầu xuân (hoặc ngày sinh nhật đại thọ), toàn thể con cháu gia đình ông/bà ..., ngụ tại ..., thành tâm dâng hương hoa, trà rượu, quả đào tiên và lễ vật trước bàn thờ Gia tiên để kính cáo Lễ Mừng thọ (tuổi ...).\nCon cháu cảm niệm hồng phúc Tổ tiên đã che chở cho ông/bà/cha/mẹ tuổi cao vẫn minh mẫn, là tấm gương sáng về đức độ cho cả nhà noi theo. Cúi xin Tiên tổ tiếp tục ban phúc thọ khang ninh, giúp bậc sinh thành sống lâu trăm tuổi, vui vầy cùng con cháu đầy đàn. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Thượng thọ / Đại thọ",
+        "meaning": "Các mốc tuổi mừng thọ truyền thống: 70 (Hạ thọ), 80 (Trung thọ), 90 (Thượng thọ), 100 (Đại thọ)."
+      },
+      {
+        "term": "Phúc thọ khang ninh",
+        "meaning": "Phúc đức, tuổi thọ, sức khỏe dồi dào và tâm hồn an bình."
+      }
+    ],
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "cung-cau-tu-binh-an": {
+    "customId": "sinh-con-day-thang-thoi-noi",
+    "title": "Văn khấn Lễ Cúng Mụ & Cầu bình an cho trẻ nhỏ",
+    "structure": "Kính cáo 12 Bà Mụ, 3 Đức Ông & Gia tiên → Báo tên tuổi cháu bé trong gia đình → Cầu chúc bé hay ăn chóng lớn, bình an ngoan ngoãn.",
+    "text": "Nam mô A Di Đà Phật! (3 lần)\nCon kính lạy Đệ nhất Thiên tỷ đại tiên chúa, Đệ nhị Thiên đế đại tiên chúa, Đệ tam Tiên Mụ đại tiên chúa cùng Thập nhị bộ Tiên Nương (12 Bà Mụ) và Tam vị Đức Ông.\nCon kính lạy Chư vị Tôn thần Bản gia và Gia tiên nội ngoại họ ...\nHôm nay là ngày ... tháng ... năm ... âm lịch. Vợ chồng tín chủ con là ..., ngụ tại ..., thành tâm bày biện hương hoa, xôi chè, trà quả kính dâng lễ tạ ơn chư vị Tiên Nương đã nặn hình, che chở cho cháu bé ... (sinh ngày ...).\nCúi xin các Ngài tiếp tục gia hộ cho cháu ngủ yên giấc, bú ngoan hay ăn, thân thể khỏe mạnh, tránh mọi ốm đau tật bệnh, lớn lên thông minh nhân hậu, biết hiếu kính ông bà cha mẹ. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Thập nhị bộ Tiên Nương",
+        "meaning": "12 Bà Mụ trong tín ngưỡng dân gian, mỗi vị chăm lo một bộ phận và nết ăn ngủ cho trẻ sơ sinh."
+      },
+      {
+        "term": "Bán khoán (lối xưa)",
+        "meaning": "Tục xưa gửi gắm trẻ hay ốm đau vào cửa chùa hoặc đền để cầu Đức Thánh/Phật che chở cho dễ nuôi đến năm 12 tuổi thì chuộc về."
+      }
+    ],
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "khai-but-xin-chu": {
+    "customId": "khai-but-xin-chu",
+    "title": "Văn khấn Khai bút đầu xuân & Cầu học hành đỗ đạt",
+    "structure": "Kính cáo Đức Khổng Tử, Chu Văn An & Tiên tổ → Bày tỏ chí hướng học tập chăm chỉ → Cầu trí tuệ sáng suốt, thi cử hanh thông, lập thân hữu ích.",
+    "text": "Kính lạy Chư vị Tiên thánh, Tiên hiền, Đức Vạn thế Sư biểu Chu Văn An cùng các bậc danh nho nước Việt. Con kính lạy Tổ tiên nội ngoại họ ...\nHôm nay là ngày ... tháng Giêng năm ... âm lịch, tiết xuân mới tốt lành. Con là ..., ngụ tại ..., thành tâm dâng nén hương thơm, chén trà trong kính làm lễ Khai bút đầu xuân.\nCon nguyện một năm mới chuyên tâm đèn sách, giữ lòng ngay thẳng, trọng đạo tôn sư, rèn đức luyện tài để không phụ công ơn cha mẹ và thầy cô. Cúi xin Tiên hiền và Gia tiên chứng giám, phù hộ cho con trí tuệ minh mẫn, học một hiểu mười, mọi kỳ thi cử và công việc học thuật trong năm đều đạt kết quả xứng đáng. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Khai bút (開筆)",
+        "meaning": "Đặt những nét chữ đầu tiên của năm mới để gửi gắm ước nguyện hiếu học, chính trực và may mắn."
+      },
+      {
+        "term": "Tôn sư trọng đạo",
+        "meaning": "Truyền thống kính trọng người thầy và coi trọng đạo lý học làm người của dân tộc Việt."
+      }
+    ],
+    "sourceId": "pkb-1915"
+  },
+  "tuc-le-truong-thanh-nhap-lang": {
+    "customId": "tuc-le-truong-thanh-nhap-lang",
+    "title": "Văn khấn Lễ Trưởng thành & Yết cáo Từ đường dòng họ",
+    "structure": "Kính cáo Thủy tổ & Liệt tổ tại Từ đường → Trình diện con cháu đến tuổi trưởng thành → Nguyện giữ gìn gia phong, sống có trách nhiệm với gia tộc và cộng đồng.",
+    "text": "Kính lạy Thủy tổ, Cao Tằng Tổ khảo, Cao Tằng Tổ tỷ cùng toàn thể chư vị Tiên linh dòng họ ...\nHôm nay là ngày ... tháng ... năm ... âm lịch, nhân dịp cháu ... đã tròn tuổi trưởng thành (18/20 tuổi), đại diện gia đình ông/bà ..., ngụ tại ..., đưa cháu về trước Từ đường dòng họ (hoặc bàn thờ Gia tiên) dâng hương hoa, lễ vật kính cáo Tiên tổ.\nTừ nay cháu chính thức bước vào tuổi trưởng thành, nguyện khắc ghi cội nguồn, sống lương thiện, tự lập, hiếu thảo với song thân, đoàn kết với họ hàng và đóng góp có ích cho xã hội. Cúi xin Tiên tổ chứng giám, ban cho cháu sức khỏe, bản lĩnh và trí sáng để vững bước đường đời. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Yết cáo Từ đường",
+        "meaning": "Về nhà thờ họ thắp hương báo cáo tổ tiên khi trong nhà có việc trọng đại (trưởng thành, đỗ đạt, thành gia lập thất)."
+      },
+      {
+        "term": "Gia phong (家風)",
+        "meaning": "Nếp sống, đạo đức và truyền thống tốt đẹp được truyền giữ qua nhiều thế hệ trong một gia đình, dòng họ."
+      }
+    ],
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "le-hoi-long-tong-tay-nung": {
+    "customId": "le-hoi-long-tong-tay-nung",
+    "title": "Văn khấn Lễ hội Lồng Tồng (Xuống đồng cầu mùa Tày – Nùng)",
+    "structure": "Kính cáo Thần Nông, Thành Hoàng & Thổ Công bản mường → Dâng mâm cỗ xôi ngũ sắc, bánh khảo → Cầu mưa thuận gió hòa, mùa màng bội thu, bản làng no ấm.",
+    "text": "Kính lạy Đức Thần Nông, Chư vị Thần linh cai quản núi rừng, sông suối, ruộng đồng cùng Thành hoàng bản mường.\nHôm nay là ngày ... tháng Giêng năm ... âm lịch, bản làng tổ chức Lễ hội Lồng Tồng (Xuống đồng) khai xuân. Đại diện bà con nhân dân tại ..., thành tâm dâng mâm tồng gồm xôi ngũ sắc, bánh chưng gù, gà trống thiến, rượu men lá và quả còn ngũ sắc kính lễ Thần linh.\nCúi xin các vị Thần Nông, Thổ Địa chứng giám lòng thành, ban cho năm mới mưa thuận gió hòa, suối nguồn đầy nước, lúa ngô trĩu bông, gia súc đầy chuồng, bà con các dân tộc đoàn kết ấm no, bản mường yên vui muôn thuở. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Lồng Tồng",
+        "meaning": "Tiếng Tày – Nùng nghĩa là “Xuống đồng”, lễ hội nông nghiệp lớn nhất đầu xuân vùng Việt Bắc."
+      },
+      {
+        "term": "Mâm Tồng",
+        "meaning": "Mâm lễ vật đặc trưng của mỗi gia đình mang ra bãi hội cúng Thần Nông rồi cùng nhau thụ lộc gắn kết cộng đồng."
+      }
+    ],
+    "sourceId": "pkb-1915"
+  },
+  "chol-chnam-thmay-khmer": {
+    "customId": "chol-chnam-thmay-khmer",
+    "title": "Lời nguyện Cầu an đầu năm Tết Chôl Chnăm Thmây (Khmer)",
+    "structure": "Quy y Tam Bảo & Kính lễ Chư Tăng → Tri ân ông bà cha mẹ nhân dịp rước Đại lịch → Nguyện năm mới thiện lành, phước đức tăng trưởng.",
+    "text": "Nam mô Bổn Sư Thích Ca Mâu Ni Phật! (3 lần)\nCon xin thành kính đảnh lễ Tam Bảo (Phật – Pháp – Tăng) và tri ân công đức sinh thành dưỡng dục của ông bà, cha mẹ cùng tổ tiên nhiều đời.\nHôm nay nhân dịp Tết cổ truyền Chôl Chnăm Thmây — bước sang năm mới ... (ngày ... tháng ... dương lịch), tín chủ con là ..., ngụ tại ..., thành tâm dâng hương hoa, đèn nến, vật thực thanh tịnh lên chùa (hoặc bàn thờ tại gia), đắp núi cát tích phước và thực hành nghi thức tắm Phật trang nghiêm.\nNguyện cầu vị Chư Thiên năm mới (Têvôđa) hộ trì cho phum sóc bình an, mùa màng tươi tốt, mọi người trong gia đình thân tâm thường lạc, giữ trọn ngũ giới, sống hiền hòa và gieo nhiều nhân lành. Sa-thu! Sa-thu! Sa-thu!",
+    "hanVietNotes": [
+      {
+        "term": "Chôl Chnăm Thmây",
+        "meaning": "Nghĩa là “Vào năm mới”, Tết cổ truyền của đồng bào Khmer Nam Bộ diễn ra vào giữa tháng 4 dương lịch."
+      },
+      {
+        "term": "Têvôđa (Tevoda)",
+        "meaning": "Vị Chư Thiên cai quản năm mới theo truyền thống Phật giáo Nam tông Khmer."
+      }
+    ],
+    "sourceId": "ubdt-khmer"
+  },
+  "le-hoi-kate-nguoi-cham": {
+    "customId": "le-hoi-kate-nguoi-cham",
+    "title": "Lời khấn Tri ân Tổ tiên & Thần linh Lễ hội Katê (Chăm)",
+    "structure": "Kính ngưỡng các vị Thần linh & Vua anh hùng (Pô Klong Garai, Pô Rômê) → Tưởng niệm tiền nhân khai khẩn thủy lợi → Cầu mưa thuận gió hòa, gia tộc hưng thịnh.",
+    "text": "Kính lạy Chư vị Thần linh tối cao, các vị Vua anh hùng có công dựng nước, khai mở thủy lợi (Đức Pô Klong Garai, Đức Pô Rômê) cùng toàn thể Tổ tiên, Ông bà các thế hệ trong tộc họ.\nHôm nay vào dịp đầu tháng 7 Chăm lịch, mùa Lễ hội Katê linh thiêng trở về trên khắp các đền tháp và palei (làng Chăm). Con cháu là ..., ngụ tại ..., thành tâm dâng lễ vật truyền thống, hoa quả, bánh tét, trà rượu kính lễ Thần linh và Tổ tiên.\nCúi xin các vị Thần linh và Tiền nhân chứng giám tấm lòng tri ân sâu sắc, phù hộ cho đồng ruộng tươi tốt, nước non thuận hòa, mọi thành viên trong gia đình và dòng tộc được mạnh khỏe, đoàn kết, giữ gìn tiếng nói, chữ viết và nét đẹp văn hóa truyền thống. Cẩn cáo!",
+    "hanVietNotes": [
+      {
+        "term": "Katê",
+        "meaning": "Lễ hội lớn nhất trong năm của đồng bào Chăm theo đạo Bàlamôn, tưởng nhớ các vị thần, vua anh hùng và tổ tiên."
+      },
+      {
+        "term": "Palei",
+        "meaning": "Đơn vị làng truyền thống của người Chăm, nơi diễn ra phần lễ gia tộc và hội múa trống Ghi-năng, kèn Saranai rộn ràng."
+      }
+    ],
+    "sourceId": "pkb-1915"
+  }
+};
+  var extraMeta = {
+  "cung-tat-nien-chieu-30": {
+    "group": "tet-thoi-tiet",
+    "offerings": [
+      "Hương thơm, cặp đèn/nến & nước sạch",
+      "Mâm ngũ quả & bình hoa đào/mai/cúc tươi",
+      "Bánh chưng (hoặc bánh tét), dưa hành/củ kiệu",
+      "Mâm cỗ mặn hoặc chay ngày Tết (gà luộc, nem, canh măng/khổ qua)",
+      "Trầu cau, rượu trắng & trà thơm"
+    ],
+    "etiquette": "Cúng Tất niên thường tiến hành vào chiều 30 Tết (hoặc 29 nếu tháng thiếu), sau khi nhà cửa đã dọn sạch. Nên chuẩn bị 2 mâm (ngoài trời tạ đất trời, trong nhà rước gia tiên) hoặc cúng gọn trang trọng trong nhà tùy không gian."
+  },
+  "cung-giao-thua-ngoai-troi": {
+    "group": "tet-thoi-tiet",
+    "offerings": [
+      "Gà trống luộc ngậm hoa hồng (hoặc thủ lợn/mâm chay)",
+      "Bánh chưng/bánh tét & đĩa xôi gấc đỏ",
+      "Mâm ngũ quả, hoa tươi & cặp nến đỏ",
+      "Trầu cau, rượu trắng, trà khô & chén gạo muối",
+      "Mũ cánh chuồn (tùy phong tục, có thể tinh giản tránh đốt nhiều vàng mã)"
+    ],
+    "etiquette": "Bày mâm cúng ngoài sân hoặc ban công thoáng vào đúng giờ Tý (23h30–00h30). Cúng ngoài trời xong mới vào cúng Giao thừa trong nhà kính cáo Thổ Công và Gia tiên."
+  },
+  "cung-hoa-vang-tien-to-tien": {
+    "group": "tet-thoi-tiet",
+    "offerings": [
+      "Hương thơm, hoa tươi & mâm ngũ quả",
+      "Mâm cơm mặn (gà trống luộc, bánh chưng, canh măng) hoặc mâm chay",
+      "Trầu cau, trà nóng & rượu trắng",
+      "Hai cây mía nguyên ngọn (lệ cổ làm đòn gánh lộc cho tổ tiên, tùy vùng)",
+      "Một ít vàng mã tượng trưng (nên hóa gọn, an toàn phòng cháy)"
+    ],
+    "etiquette": "Thường làm vào sáng hoặc trưa Mùng 3 đến Mùng 5 Tết. Sau khi tàn tuần hương, hóa vàng gọn gàng nơi an toàn, không đốt nhiều gây khói bụi."
+  },
+  "cung-co-hon-ram-thang-bay": {
+    "group": "tet-thoi-tiet",
+    "offerings": [
+      "Nồi cháo trắng loãng (múc ra nhiều chén nhỏ hoặc lá đa)",
+      "Đĩa gạo & đĩa muối trắng (rắc bốn phương sau khi cúng)",
+      "Bỏng ngô, khoai lang luộc, bánh kẹo & mía chặt khúc",
+      "Nước sạch, 3 ly rượu nhỏ & hoa quả tươi",
+      "Hương nhang & cặp nến nhỏ bày ngoài trời"
+    ],
+    "etiquette": "Luôn cúng Phật và Gia tiên trong nhà trước, sau đó mới bày mâm cúng Chúng sinh ngoài sân/trước cửa vào chiều tối (17h–19h). Không mang đồ cúng cô hồn vào đặt lên bàn thờ Gia tiên."
+  },
+  "cung-ta-mo-cuoi-nam": {
+    "group": "tet-thoi-tiet",
+    "offerings": [
+      "Hương thơm, nến & hoa cúc vàng/trắng tươi",
+      "Đĩa trái cây tươi & trầu cau têm sẵn",
+      "Chén rượu trắng, trà khô & nước lọc",
+      "Xôi trắng/gấc & gà luộc nhỏ hoặc lễ chay bánh kẹo",
+      "Dụng cụ cắt cỏ, khăn sạch lau bia mộ"
+    ],
+    "etiquette": "Nên đi tảo mộ vào buổi sáng nắng ấm (từ 20–28 tháng Chạp). Thắp hương trình Thổ Thần nghĩa trang trước, sau đó mới thắp hương và dọn dẹp phần mộ gia tộc."
+  },
+  "cung-gio-dau-tieu-tuong": {
+    "group": "gia-tien",
+    "offerings": [
+      "Hương thơm, cặp nến & hoa huệ trắng hoặc cúc vàng",
+      "Đĩa trái cây tươi & trầu cau",
+      "Mâm cơm cúng thanh đạm (có món người quá cố thích khi sinh thời)",
+      "Chén nước trắng, trà nóng & rượu"
+    ],
+    "etiquette": "Làm lễ Tiên thường chiều hôm trước và Chính kỵ đúng ngày mất Âm lịch. Giữ không khí trang nghiêm, ấm cúng, hạn chế mở nhạc ồn ào."
+  },
+  "cung-gio-het-dai-tuong": {
+    "group": "gia-tien",
+    "offerings": [
+      "Hương thơm, cặp đèn/nến & bình hoa tươi trang trọng",
+      "Mâm ngũ quả, trầu cau, trà rượu",
+      "Mâm cỗ mặn hoặc mâm cỗ chay đầy đủ lễ nghi",
+      "Khăn sạch & nước thơm bao sái bàn thờ khi rước bát hương hợp tự"
+    ],
+    "etiquette": "Sau 2 năm (theo tục xưa tính 24–27 tháng), gia đình làm lễ Đại tường và Trừ phục để kết thúc tang chế, chuyển sang giỗ thường hằng năm."
+  },
+  "cung-mo-cua-ma-ba-ngay": {
+    "group": "gia-tien",
+    "offerings": [
+      "Hương thơm, nến & hoa tươi (cúc, huệ)",
+      "Đĩa quả tươi, trầu cau & nước sạch",
+      "Xôi trắng, trứng luộc hoặc mâm lễ chay thanh tịnh",
+      "Chén cơm trắng & đôi đũa mới"
+    ],
+    "etiquette": "Tiến hành vào sáng sớm ngày thứ 3 sau an táng/hỏa táng. Nhiều gia đình hiện đại thực hiện giản dị, không đốt nhiều vàng mã, cốt ở lòng thương nhớ và lời tiễn biệt bình an."
+  },
+  "cung-chuyen-ban-tho-gia-tien": {
+    "group": "gia-tien",
+    "offerings": [
+      "Nước ấm pha ngũ vị hương (quế, hồi, đinh hương, bạch đàn) hoặc rượu gừng",
+      "Khăn bông mới sạch chuyên dùng lau bàn thờ",
+      "Hương thơm, hoa tươi & đĩa trái cây",
+      "Trà nóng, nước sạch & trầu cau"
+    ],
+    "etiquette": "Tắm rửa sạch sẽ, ăn mặc chỉnh tề trước khi bao sái. Thắp 3 nén hương xin phép trước khi lau; giữ một tay cố định bát hương khi tỉa chân nhang (chừa lại số lẻ 3, 5 hoặc 7 chân)."
+  },
+  "cung-dong-tho-khoi-cong": {
+    "group": "nha-cua",
+    "offerings": [
+      "Bộ Tam sên (thịt luộc, tôm luộc, trứng vịt luộc) hoặc mâm lễ chay",
+      "Gà trống luộc & đĩa xôi gấc/đậu xanh",
+      "Mâm ngũ quả, hoa cúc vàng & cặp nến",
+      "Trầu cau, rượu trắng, trà khô & đĩa gạo muối",
+      "Chiếc cuốc mới sạch để làm lễ chạm đất"
+    ],
+    "etiquette": "Đặt mâm cúng trên bàn sạch ở giữa khu đất (hoặc vị trí sửa chữa). Sau khi đọc văn khấn và hết tuần hương, gia chủ (hoặc người mượn tuổi) cuốc 3–5 nhát tượng trưng rồi thợ mới bắt đầu thi công."
+  },
+  "cung-mua-xe-moi-binh-an": {
+    "group": "nha-cua",
+    "offerings": [
+      "Bình hoa tươi (hoa cúc hoặc đồng tiền)",
+      "Đĩa trái cây tươi 5 loại",
+      "3 chén trà, 3 chén rượu, 1 ly nước lọc",
+      "Đĩa gạo muối & bánh kẹo (hoặc mâm lễ mặn nhỏ tùy gia đình)",
+      "Hương thơm & cặp nến nhỏ đặt xa vị trí dễ cháy"
+    ],
+    "etiquette": "Đậu xe nơi bằng phẳng, thoáng mát, mở nhẹ cửa xe hoặc bật đèn chiếu sáng tượng trưng. Đặt bàn lễ phía trước đầu xe, chú ý an toàn cháy nổ tuyệt đối."
+  },
+  "nha-go-ba-gian-nha-ruong": {
+    "group": "nha-cua",
+    "offerings": [
+      "Gà trống luộc & đĩa xôi gấc",
+      "Hoa tươi, ngũ quả & trầu cau têm",
+      "Rượu trắng, trà nóng & nước sạch",
+      "Thước tầm / dụng cụ nghề mộc đặt trang trọng bên cạnh"
+    ],
+    "etiquette": "Nghi lễ do gia chủ cùng bác thợ cả chủ trì vào giờ lành buổi sáng. Giữ không khí vui vẻ, lời ăn tiếng nói hòa nhã để khởi đầu công trình suôn sẻ."
+  },
+  "tranh-dan-gian-dong-ho": {
+    "group": "nha-cua",
+    "offerings": [
+      "Hương hoa, trà quả & trầu cau",
+      "Sản phẩm thủ công tiêu biểu đầu năm kính dâng Tổ nghề",
+      "Xôi gấc, gà luộc hoặc mâm lễ chay thanh tịnh",
+      "Rượu trắng & bánh chưng ngày xuân"
+    ],
+    "etiquette": "Thường cử hành vào ngày tốt đầu tháng Giêng (Mùng 4, Mùng 6 hoặc ngày Giỗ Tổ nghề của làng). Là dịp gắn kết thầy thợ và truyền lửa cho thế hệ kế cận."
+  },
+  "cung-gia-tien-mung-tho": {
+    "group": "doi-nguoi",
+    "offerings": [
+      "Hương thơm, đèn nến & bình hoa tươi rực rỡ (cúc, lay ơn, đào)",
+      "Đĩa ngũ quả kèm quả đào tiên (hoặc bánh đào trường thọ)",
+      "Xôi gấc đỏ, gà luộc & mâm cỗ sum họp gia đình",
+      "Trầu cau, trà sen & rượu thọ"
+    ],
+    "etiquette": "Nên làm lễ cáo Gia tiên vào buổi sáng trước khi con cháu dâng trà chúc thọ và trao chữ Thọ/áo gấm mừng ông bà cha mẹ."
+  },
+  "cung-cau-tu-binh-an": {
+    "group": "doi-nguoi",
+    "offerings": [
+      "12 phần xôi nhỏ + 1 đĩa xôi lớn, 12 chén chè nhỏ + 1 tô lớn",
+      "Hoa cát tường/đồng tiền & đĩa trái cây tươi",
+      "Trầu cau têm cánh phượng & trà nước",
+      "Hương thơm & cặp nến"
+    ],
+    "etiquette": "Cúng vào buổi sáng sớm hoặc chiều tối trong không gian ấm áp, sạch sẽ; tránh đốt nhiều khói hương gần khu vực trẻ sơ sinh nằm."
+  },
+  "khai-but-xin-chu": {
+    "group": "doi-nguoi",
+    "offerings": [
+      "Nén hương thơm & chén trà nóng trên bàn thờ Gia tiên",
+      "Đĩa trái cây tươi hoặc bánh kẹo ngày Tết",
+      "Giấy sạch, bút mực mới sẵn sàng trên bàn học/bàn viết"
+    ],
+    "etiquette": "Chọn giờ đẹp từ sáng Mùng 1 đến Mùng 6 Tết. Viết nắn nót họ tên, ngày tháng năm mới cùng một câu danh ngôn, lời nguyện học tập hoặc câu thơ ý nghĩa."
+  },
+  "tuc-le-truong-thanh-nhap-lang": {
+    "group": "doi-nguoi",
+    "offerings": [
+      "Hương thơm, hoa tươi & đĩa ngũ quả",
+      "Trầu cau, trà nóng & rượu trắng",
+      "Mâm lễ gọn gàng dâng tại Từ đường dòng họ hoặc bàn thờ Gia tiên"
+    ],
+    "etiquette": "Trang phục lịch sự, áo dài truyền thống hoặc quần áo chỉnh tề. Bậc trưởng tộc hoặc cha mẹ dặn dò người trẻ về cội nguồn và trách nhiệm trước khi dâng hương."
+  },
+  "le-hoi-long-tong-tay-nung": {
+    "group": "le-hoi",
+    "offerings": [
+      "Xôi ngũ sắc & bánh chưng gù truyền thống",
+      "Gà trống thiến luộc hoặc thịt lợn quay",
+      "Bánh khảo, chè lam & rượu men lá",
+      "Quả còn ngũ sắc cầu duyên và cầu mùa"
+    ],
+    "etiquette": "Lễ cúng Thần Nông diễn ra trang nghiêm vào buổi sáng tại bãi đất rộng đầu bản; sau phần lễ là nghi thức cày đường cày tịch điền đầu tiên và hội tung còn, hát Then."
+  },
+  "chol-chnam-thmay-khmer": {
+    "group": "le-hoi",
+    "offerings": [
+      "Hoa tươi (sen, nhài, cúc) & 5 nén hương, 5 ngọn nến",
+      "Nước sạch ướp hoa thơm cho lễ tắm Phật",
+      "Bánh tét, trái cây tươi & vật thực dâng Chư Tăng"
+    ],
+    "etiquette": "Tết diễn ra trong 3 ngày (thường 14–16/4 Dương lịch): ngày 1 rước Đại lịch, ngày 2 đắp núi cát cầu phước, ngày 3 làm lễ tắm Phật và tắm chúc thọ ông bà cha mẹ."
+  },
+  "le-hoi-kate-nguoi-cham": {
+    "group": "le-hoi",
+    "offerings": [
+      "Trầu cau, rượu trắng, trà & nước sạch",
+      "Bánh tét (pei nung), bánh gừng (ginăng) & chuối chín",
+      "Hoa quả tươi & mâm lễ truyền thống tại đền tháp hoặc tại nhà"
+    ],
+    "etiquette": "Giữ thái độ tôn kính khi vào khu vực đền tháp cổ; phần lễ trên tháp diễn ra ngày 1/7 Chăm lịch, tiếp nối bằng lễ cúng tại làng (palei) và đoàn tụ tại từng gia đình."
+  }
+};
+  Object.keys(extraPrayers).forEach(function (k) { if (!cp[k]) cp[k] = extraPrayers[k]; });
+  Object.keys(extraMeta).forEach(function (k) { if (!pm[k]) pm[k] = extraMeta[k]; });
+})();
+
+
+/* === ĐỢT AP (v13.2.0): MỞ RỘNG ĐỐI CHIẾU 3 MIỀN (14 -> 24 CHỦ ĐỀ) === */
+(function () {
+  if (!window.NEPVIET_DATA) return;
+  var arr = window.NEPVIET_DATA.REGIONAL_COMPARISONS || (window.NEPVIET_DATA.REGIONAL_COMPARISONS = []);
+  var existing = {};
+  arr.forEach(function (x) { if (x && x.id) existing[x.id] = true; });
+  var extras = [
+  {
+    "id": "cmp-ong-tao",
+    "title": "Lễ Cúng Ông Công Ông Táo (23 tháng Chạp)",
+    "subtitle": "Nghi thức tiễn Táo Quân chầu trời, lễ vật đặc trưng và cách thả cá chép ba miền.",
+    "customId": "ong-cong-ong-tao",
+    "commonCore": "Cả ba miền đều cử hành lễ tiễn Táo Quân ngày 23 tháng Chạp trước giờ Ngọ, dọn dẹp bếp núc sạch sẽ và gửi gắm lời chúc gia đạo bình an.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ",
+        "accent": "Cá chép sống · Mũ hia giấy · Mâm cỗ mặn",
+        "points": [
+          "Cúng 3 con cá chép đỏ sống (thả sông hồ sạch sau lễ) cùng bộ mũ áo hia Táo Quân.",
+          "Mâm lễ thường có gà luộc, xôi gấc, canh măng, nem rán và đĩa trầu cau rượu trắng.",
+          "Cúng sớm trước 12 giờ trưa ngày 23 Chạp rồi tiến hành bao sái bàn thờ cuối năm."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Ngựa giấy yên cương · Cá thu / cá ngừ · Dựng nêu",
+        "points": [
+          "Nhiều địa phương miền Trung cúng ngựa giấy có yên cương thay vì cá chép sống.",
+          "Mâm cúng có xôi chè, gà luộc hoặc cá thu/cá ngừ nướng, trầu cau và trái cây tươi.",
+          "Nhiều làng quê xứ Huế – Quảng Nam kết hợp dựng cây nêu ngày Tết từ 23 Chạp."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Thèo lèo cứt chuột · Chè trôi nước · Bộ cò bay ngựa chạy",
+        "points": [
+          "Không thể thiếu đĩa “thèo lèo” (kẹo mè xửng đậu phộng) để “ngọt miệng” Táo Quân khi báo cáo.",
+          "Chuộng cúng chè trôi nước, xôi gấc, trầu cau và giấy “cò bay ngựa chạy” thay cho cá chép sống.",
+          "Nhiều gia đình cúng vào tối 22 hoặc sáng 23 tháng Chạp ngay tại gian bếp ấm cúng."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmp-doan-ngo",
+    "title": "Tết Đoan Ngọ (Mùng 5/5) & Tục Giết sâu bọ",
+    "subtitle": "Khác biệt thú vị từ rượu nếp cái hoa vàng, thịt vịt xứ Trung đến bánh ú nước tro phương Nam.",
+    "customId": "tet-doan-ngo",
+    "commonCore": "Đều diễn ra vào chính Ngọ ngày 5 tháng 5 Âm lịch, ăn thức lên men và trái cây mùa hạ để thanh lọc cơ thể, xua bệnh tật giao mùa.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ",
+        "accent": "Rượu nếp cái · Mận hậu · Vải thiều · Bánh gio",
+        "points": [
+          "Sáng sớm ăn ngay bát rượu nếp cẩm hoặc nếp cái hoa vàng, tiếp theo là mận hậu, vải thiều chua ngọt.",
+          "Chấm bánh gio (bánh tro) với mật mía mát lành giải nhiệt giữa mùa hè.",
+          "Nhiều làng quê còn giữ tục hái lá thuốc nam đúng giờ Ngọ (12h trưa) phơi khô uống quanh năm."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Thịt vịt · Chè kê · Bánh ú tro · Cơm rượu",
+        "points": [
+          "Thịt vịt (vịt luộc, cháo vịt, vịt quay) là món chủ đạo để giải nhiệt cơ thể vào ngày mùng 5/5.",
+          "Người Huế – Quảng chuộng ăn chè kê béo bùi, cơm rượu viên và bánh ú tro chấm đường.",
+          "Ngư dân ven biển còn có tục tắm biển đúng giờ Ngọ để cầu sức khỏe và gột rửa xui rủi."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Bánh ú bá trạng · Cơm rượu viên tròn · Chè trôi nước",
+        "points": [
+          "Bánh ú nước tro nhân đậu xanh và bánh bá trạng nhân thịt – trứng muối là món đặc trưng nhất.",
+          "Cơm rượu Nam Bộ vo viên tròn trắng ngần chan nước đường ngọt dịu, ăn kèm chè trôi nước.",
+          "Mâm trái cây mùa hạ phong phú với chôm chôm, măng cụt, sầu riêng, xoài chín và thịt vịt xiêm."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmp-vu-lan",
+    "title": "Lễ Vu Lan & Rằm tháng Bảy Ba miền",
+    "subtitle": "Nghi thức báo hiếu bông hồng cài áo, mâm cúng Gia tiên và cúng Chúng sinh chiều Rằm.",
+    "customId": "le-vu-lan-ram-thang-bay",
+    "commonCore": "Cùng hội tụ hai ý nghĩa nhân văn sâu sắc: mùa Vu Lan báo hiếu cha mẹ và lễ Trung Nguyên sẻ chia bố thí với thập loại chúng sinh.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ",
+        "accent": "Cỗ mặn/chay Gia tiên · Cháo hoa lá đa · Đi chùa cầu siêu",
+        "points": [
+          "Thường cúng Phật (đồ chay) và cúng Gia tiên trong nhà trước, chiều tối mới cúng Chúng sinh ngoài sân.",
+          "Mâm cúng cô hồn có cháo trắng loãng múc vào lá đa, bỏng ngô, khoai luộc, gạo muối.",
+          "Các chùa lớn tổ chức đại lễ Bông hồng cài áo và phóng sinh nhân văn."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Cỗ chay xứ Huế · Đèn hoa đăng · Lễ Trai đàn",
+        "points": [
+          "Xứ Huế và miền Trung rất trọng ăn chay suốt tuần Rằm tháng Bảy, ẩm thực chay cực kỳ tinh tế.",
+          "Nhiều chùa tổ chức lễ thả hoa đăng trên sông Hương, sông Hoài tưởng nhớ tiền nhân.",
+          "Tục cúng cô hồn diễn ra từ mùng 2 đến Rằm tháng Bảy với cháo loãng, mía khúc và khoai sắn."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Bánh ít trần · Chè đậu trắng · Bố thí bình an",
+        "points": [
+          "Mâm cúng chiều Rằm bày trước sân với cháo loãng, muối gạo, bánh kẹo, mía, bắp luộc và trái cây.",
+          "Cỗ chay trong nhà chuộng gỏi ngó sen, khổ qua hầm đậu hũ, cà ri chay và chè trôi nước.",
+          "Người dân tích cực đi chùa nghe pháp, làm thiện nguyện và tặng quà cho người khó khăn."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmp-thanh-minh",
+    "title": "Tết Thanh Minh, Tảo mộ & Chạp mộ cuối năm",
+    "subtitle": "Thời điểm tảo mộ và cách con cháu ba miền chăm sóc phần mộ tổ tiên.",
+    "customId": "tet-thanh-minh",
+    "commonCore": "Đều thể hiện đạo lý uống nước nhớ nguồn, giữ gìn phần mộ tiên tổ sạch đẹp và là dịp họ hàng tề tựu đông đủ.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ",
+        "accent": "Tảo mộ Thanh Minh (tháng 3) · Bánh trôi chay · Đắp mộ",
+        "points": [
+          "Tập trung mạnh vào Tiết Thanh Minh (đầu tháng 4 Dương lịch, khoảng tháng 3 Âm lịch).",
+          "Con cháu phát quang cỏ dại, đắp thêm đất mới lên mộ và dâng hoa cúc, xôi gà hoặc lễ chay.",
+          "Thường kết hợp gần dịp Tết Hàn Thực (3/3) cúng bánh trôi – bánh chay tại gia."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Chạp mã tháng Chạp & Thanh Minh · Cúng họ tộc",
+        "points": [
+          "Nhiều họ tộc miền Trung rất trọng lễ Chạp mã vào tháng Chạp (từ 15–25/12 Âm lịch) bên cạnh Thanh Minh.",
+          "Sau khi tảo mộ ở nghĩa trang, cả tộc họ thường tụ họp ăn bữa cơm gắn kết tại nhà thờ họ.",
+          "Lễ vật gọn nhẹ gồm heo quay, bánh hỏi, bánh ít lá gai, trầu cau và rượu trắng."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Tảo mộ 20–28 tháng Chạp · Sơn sửa mộ · Rước ông bà",
+        "points": [
+          "Người Nam Bộ đi tảo mộ đông nhất vào cuối tháng Chạp (khoảng 20–28 Tết) để mời ông bà về ăn Tết.",
+          "Gia đình mang sơn quét mới bia mộ, nhổ cỏ, cắm hoa vạn thọ và bày bánh bò, vịt quay gọn gàng.",
+          "Nhiều dòng họ vẫn giữ thêm lệ đi Thanh Minh tháng 3 để thăm nom mộ phần giữa năm."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmp-mung-tho",
+    "title": "Tục Mừng thọ, Lên lão & Kính trọng Người cao tuổi",
+    "subtitle": "Nét đẹp tôn vinh bậc cao niên từ lệ lên lão đình làng Bắc Bộ đến tiệc sum vầy phương Nam.",
+    "customId": "tuc-mung-tho",
+    "commonCore": "Đề cao chữ Hiếu, tôn kính bậc cao niên (70, 80, 90, 100 tuổi) như cây cao bóng cả và phúc lớn của gia đình, dòng họ.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ",
+        "accent": "Lễ Lên lão đầu xuân · Áo gấm đỏ/vàng · Yết đình làng",
+        "points": [
+          "Thường tổ chức tập trung vào Mùng 4–Mùng 6 hoặc Rằm tháng Giêng tại nhà văn hóa/đình làng và tại gia.",
+          "Các cụ mặc áo dài gấm đỏ (70–80 tuổi) hoặc vàng (90–100 tuổi), con cháu tặng trướng chữ Thọ.",
+          "Mâm cỗ mừng thọ trang trọng có xôi gấc khuôn chữ Thọ, gà luộc và bánh đào tiên."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Dâng trà sen · Thơ chúc thọ · Tiệc họ hàng ấm cúng",
+        "points": [
+          "Trọng nghi thức con cháu xếp hàng dâng chén trà sen và đọc lời chúc thọ trước bàn thờ Gia tiên.",
+          "Tặng câu đối, bức liễn thư pháp hoặc bộ đồ lụa mềm, chú trọng không khí trang nghiêm đầm ấm.",
+          "Món ăn ưu tiên các món bổ dưỡng mềm dễ tiêu như gà hầm hạt sen, chè sen nhãn nhục."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Tiệc đại gia đình · Mì trường thọ · Bao lì xì đỏ",
+        "points": [
+          "Thường tổ chức vào đúng ngày sinh nhật hoặc mùng 1–3 Tết khi con cháu khắp nơi về đông đủ.",
+          "Bàn tiệc chuộng món mang ý nghĩa trường thọ như mì xào giòn, bánh bao đào tiên, gà tiềm.",
+          "Con cháu mừng tuổi ông bà bằng bao lì xì đỏ, chụp ảnh tứ đại đồng đường lưu niệm."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmp-dong-tho",
+    "title": "Lễ Động thổ, Cất nóc & Nhập trạch Nhà mới",
+    "subtitle": "Nghi lễ an cư lạc nghiệp từ rước bát hương khai bếp đến bộ Tam sên kính Thổ Địa.",
+    "customId": "dong-tho-nhap-trach",
+    "commonCore": "Đều coi trọng việc chọn ngày lành, kính cáo Thổ Thần – Gia tiên và mang sinh khí ấm áp (lửa, nước, gạo muối) vào ngôi nhà mới.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ",
+        "accent": "Rước bát hương · Chiếu mới · Ấm nước đun sôi khai bếp",
+        "points": [
+          "Gia chủ cầm bát hương bước vào nhà đầu tiên, người thân mang chiếu mới, bếp lửa, hũ gạo muối đi sau.",
+          "Lễ Cất nóc (Thượng lương) rất được coi trọng với lễ vật xôi gấc, gà trống luộc, rượu trắng.",
+          "Tiệc tân gia đãi họ hàng láng giềng với mâm cỗ truyền thống đủ món."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Bộ Tam sên · Mở cửa đón sinh khí · Đãi đội thợ",
+        "points": [
+          "Chú trọng mâm cúng Tam sên (thịt luộc, tôm, trứng), heo quay bánh hỏi và xôi gấc kính Thổ Công.",
+          "Mở hết cửa chính cửa sổ, bật đèn sáng khắp phòng trong ngày nhập trạch để tạo vượng khí.",
+          "Luôn dành bữa cơm thân mật cảm ơn bác thợ cả và đội thợ xây sau lễ động thổ và cất nóc."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Cúng Thổ Địa – Tài Thần · Heo quay · Chè trôi nước",
+        "points": [
+          "Bày mâm cúng Thổ Địa – Thần Tài trang trọng ngay khoảng sân trước hoặc phòng khách thoáng.",
+          "Lễ vật đặc trưng gồm heo quay nguyên con hoặc miếng lớn, bộ Tam sên, chè trôi nước, ngũ quả.",
+          "Khách đến mừng tân gia thường tặng câu chúc “Mã đáo thành công”, cây xanh hoặc vật dụng gia đình."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmp-khai-truong",
+    "title": "Khai trương, Mở hàng & Vía Thần Tài đầu năm",
+    "subtitle": "Nét văn hóa kinh doanh đầu xuân từ chọn người xông hàng đến cá lóc nướng ngày Mùng 10.",
+    "customId": "tuc-khai-truong-mo-hang",
+    "commonCore": "Gửi gắm ước nguyện một năm kinh doanh suôn sẻ, giữ chữ tín, đồng thời tạo khí thế phấn khởi cho tập thể đầu năm mới.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ",
+        "accent": "Chọn ngày Mùng 4–6 · Xôi gấc gà luộc · Người mở hàng hợp vía",
+        "points": [
+          "Thường khai trương vào Mùng 4, Mùng 6 hoặc Mùng 8 Tết với gà trống luộc, xôi gấc, trầu cau.",
+          "Rất coi trọng việc nhờ người nhanh nhẹn, vui vẻ, hợp tuổi đến mua món hàng đầu tiên lấy lộc.",
+          "Ngày Vía Thần Tài (Mùng 10) phổ biến tục cúng bộ Tam sên và mua chút vàng cầu may."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Heo quay bánh hỏi · Múa Lân khai xuân · Trà bánh đãi khách",
+        "points": [
+          "Các cửa hiệu và doanh nghiệp chuộng mời đoàn Lân – Sư – Rồng đến múa khai trương cầu tài lộc.",
+          "Mâm cúng có heo quay, bánh hỏi, bộ Tam sên, chè đậu ván hoặc chè trôi nước.",
+          "Lì xì đầu năm cho toàn bộ nhân viên và những vị khách đầu tiên ghé thăm cửa hàng."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Cá lóc nướng trui Mùng 10 · Cúng Thần Tài – Ông Địa hằng ngày",
+        "points": [
+          "Bàn thờ Thần Tài – Ông Địa đặt sát đất gần cửa ra vào, sáng nào cũng dâng ly cà phê sữa đá hoặc trà nóng.",
+          "Ngày Vía Thần Tài (Mùng 10 tháng Giêng) không thể thiếu món cá lóc nướng trui nguyên con kèm rau sống.",
+          "Mâm khai trương chuộng heo quay bánh bao, chè trôi nước và trái cây 5 loại tươi rực rỡ."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmp-dinh-lang",
+    "title": "Hội Làng, Lễ Kỳ Yên & Sinh hoạt Cộng đồng",
+    "subtitle": "Không gian văn hóa gắn kết làng xã từ Hội đình Bắc Bộ đến Lễ Kỳ Yên đình Nam Bộ.",
+    "customId": "le-hoi-dinh-lang",
+    "commonCore": "Đều tôn thờ Thành hoàng làng – các bậc tiền hiền có công khai khẩn và bảo vệ dân làng, kết hợp phần lễ trang nghiêm với phần hội vui tươi.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ",
+        "accent": "Rước kiệu Thành hoàng · Đấu vật · Hát Quan họ / Chèo",
+        "points": [
+          "Tập trung rộn ràng suốt mùa xuân (tháng Giêng – tháng Ba) với lễ rước kiệu, tế nam quan, tế nữ quan.",
+          "Phần hội giàu bản sắc với đấu vật, kéo co, đánh đu, chọi gà, múa rối nước và hát cửa đình.",
+          "Nhiều làng còn duy trì tục kết chạ – kết nghĩa trăm năm giữa hai làng lân cận."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Lễ Tế Thu / Tế Xuân · Đua ghe · Hát Bài Chòi – Hát Bội",
+        "points": [
+          "Đình làng miền Trung thờ Thành hoàng và các vị Tiền hiền khai canh – Hậu hiền khai cơ.",
+          "Phần hội đặc sắc với đua thuyền truyền thống trên sông, hô hát Bài Chòi và diễn Tuồng (Hát Bội).",
+          "Coi trọng nghi thức lễ nhạc cổ truyền và bữa cỗ cộng đồng ấm tình làng nghĩa xóm."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Lễ Kỳ Yên · Xây chầu Đại bội · Đờn ca tài tử",
+        "points": [
+          "Lễ hội đình lớn nhất gọi là Lễ Kỳ Yên (cầu quốc thái dân an), thường tổ chức vào tháng 2–4 hoặc tháng 8–10 Âm lịch.",
+          "Nghi thức đặc trưng gồm lễ Thỉnh sắc thần, lễ Túc yết, lễ Xây chầu và diễn Hát Bội cúng đình suốt đêm.",
+          "Bà con thập phương đến đình được đãi cơm chay/mặn miễn phí trong tinh thần hào sảng phương Nam."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmp-cau-ngu",
+    "title": "Tín ngưỡng Thờ Cá Ông & Lễ hội Cầu Ngư Miền biển",
+    "subtitle": "Nét văn hóa biển thiêng liêng dọc duyên hải miền Trung đến cửa biển Nam Bộ.",
+    "customId": "le-hoi-cau-ngu-ca-ong",
+    "commonCore": "Ngư dân tôn kính cá Voi là Đức Nam Hải Đại Tướng Quân cứu hộ giữa sóng gió, cầu một mùa ra khơi sóng yên biển lặng, tôm cá đầy khoang.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ (Vùng biển)",
+        "accent": "Lễ hội Cầu Ngư ven vịnh · Hát chèo thuyền · Đua thuyền rồng",
+        "points": [
+          "Vùng duyên hải Quảng Ninh – Hải Phòng – Thái Bình cúng Thần Biển, Đức Ông và Thành hoàng vạn chài.",
+          "Kết hợp lễ rước thuyền rồng, hát giao duyên trên vịnh và phát lệnh ra khơi đầu xuân.",
+          "Đề cao tinh thần đoàn kết giữa các tàu thuyền hỗ trợ nhau trên ngư trường Vịnh Bắc Bộ."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Lăng Ông Nam Hải · Hát Bả Trạo · Lễ Khao lề",
+        "points": [
+          "Dọc Huế, Đà Nẵng, Quảng Nam, Bình Định, Khánh Hòa, Bình Thuận đều có Lăng Ông trang nghiêm.",
+          "Nghi thức Hát Bả Trạo (múa chèo cạn) tái hiện hành trình vượt sóng cứu người vô cùng xúc động.",
+          "Khi cá Ông lụy bờ, ngư dân tổ chức tang lễ trọng thể và để tang như bậc tôn trưởng."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Lễ hội Nghinh Ông Cần Giờ – Vũng Tàu – Bến Tre",
+        "points": [
+          "Nổi tiếng nhất là Lễ hội Nghinh Ông Cần Giờ (Rằm tháng 8) và Đình Thắng Tam (Vũng Tàu).",
+          "Hàng trăm tàu cá kết cờ hoa rực rỡ nối đuôi nhau ra biển làm lễ Nghinh Ông rước về Lăng Thủy Tướng.",
+          "Phần hội sôi động với hát bội, múa lân sư rồng, thả đèn hoa đăng và tiệc cộng đồng ngư dân."
+        ]
+      }
+    }
+  },
+  {
+    "id": "cmp-trau-cau",
+    "title": "Văn hóa Trầu cau, Xưng hô & Phép Tiếp khách",
+    "subtitle": "Từ miếng trầu têm cánh phượng Bắc Bộ đến câu chào hào sảng và ly trà đá phương Nam.",
+    "customId": "van-hoa-trau-cau-giao-tiep",
+    "commonCore": "Đều coi “miếng trầu là đầu câu chuyện”, đề cao lễ phép “kính lão đắc thọ”, trọng tình nghĩa và sự hiếu khách chân thành.",
+    "regions": {
+      "bac": {
+        "label": "Bắc Bộ",
+        "accent": "Trầu têm cánh phượng · Trà mạn sen · Lời thưa gửi chuẩn mực",
+        "points": [
+          "Nghệ thuật têm trầu cánh phượng tinh tế trong đám cưới, lễ hội Quan họ và cúng gia tiên.",
+          "Rất chú trọng thứ bậc xưng hô nội – ngoại rạch ròi (bác, chú, cậu, mợ, thím) và lời mời cơm đủ vai vế.",
+          "Tiếp khách bằng ấm trà mạn nóng ướp hương sen hoặc nhài, trò chuyện từ tốn, giữ ý tứ."
+        ]
+      },
+      "trung": {
+        "label": "Trung Bộ",
+        "accent": "Trầu cau têm gọn · Giọng Huế nhẹ nhàng · Trọng chữ lễ",
+        "points": [
+          "Cách giao tiếp ôn tồn, nhã nhặn, thường dùng “dạ, thưa” và cách xưng hô thân tình mộc mạc (mệ, o, dượng).",
+          "Tiếp khách bằng trà cung đình, nước chè xanh nấu lá tươi, kèm miếng mè xửng hoặc bánh in.",
+          "Trong cưới hỏi và giỗ chạp, vai trò lời thưa gửi của trưởng tộc và bậc cao niên rất được kính trọng."
+        ]
+      },
+      "nam": {
+        "label": "Nam Bộ",
+        "accent": "Cau tươi nguyên buồng · Trà đá mát · Hiếu khách hào sảng",
+        "points": [
+          "Trong cưới hỏi Nam Bộ, buồng cau tươi xanh tròn đều đi cùng dây trầu là biểu tượng gắn bó keo sơn.",
+          "Xưng hô phóng khoáng thân mật (bắt đầu từ anh Hai/chị Hai, dùng chú/cô gần gũi), giao tiếp thẳng thắn chân tình.",
+          "Khách đến nhà luôn có ngay ly trà đá mát lạnh hoặc trái cây vườn nhà, sẵn sàng mời ở lại dùng cơm."
+        ]
+      }
+    }
+  }
+];
+  extras.forEach(function (item) { if (!existing[item.id]) arr.push(item); });
+})();
+
+
+/* === ĐỢT AQ (v13.3.0): +60 CÂU QUIZ TÌNH HUỐNG (140->200) & +60 THUẬT NGỮ (140->200 / 680 FLASHCARDS) === */
+(function () {
+  if (!window.NEPVIET_DATA) return;
+  var qs = window.NEPVIET_DATA.QUIZ_QUESTIONS || (window.NEPVIET_DATA.QUIZ_QUESTIONS = []);
+  var seenQ = {};
+  qs.forEach(function (x) { if (x && x.q) seenQ[x.q] = true; });
+  var extraQ = [
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi ngồi vào mâm cơm gia đình có ông bà, cha mẹ và khách quý, hành động nào đúng phép lịch sự truyền thống Việt?",
+    "options": [
+      "Gắp ngay món mình thích trước khi người lớn cầm đũa",
+      "Mời ông bà, cha mẹ và khách theo thứ bậc trước rồi đợi bậc cao niên nâng đũa trước",
+      "Chỉ cần gật đầu nhẹ rồi ăn ngay cho tự nhiên",
+      "Đứng dậy rót đầy chén nước mắm cho riêng mình trước"
+    ],
+    "answer": 1,
+    "explain": "Nếp nhà Việt coi trọng lời mời theo thứ bậc “kính lão đắc thọ” và nhường bậc cao niên cầm đũa trước.",
+    "sourceId": "pkb-1915",
+    "customId": "van-hoa-trau-cau-giao-tiep"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi rót trà mời bậc trưởng bối hoặc khách lớn tuổi đến chơi nhà, bạn nên thực hiện như thế nào?",
+    "options": [
+      "Rót đầy tràn miệng chén và đưa bằng một tay cho nhanh",
+      "Rót khoảng 7–8 phần chén, hai tay nâng chén (hoặc tay phải nâng, tay trái đỡ nhẹ cổ tay) kính mời",
+      "Đặt sẵn chén trà ngoài hiên để khách tự lấy",
+      "Rót trà thật nguội để khách uống một hơi hết luôn"
+    ],
+    "answer": 1,
+    "explain": "“Trà tam tửu tứ” và phép dâng bằng hai tay thể hiện sự trân trọng, chu đáo; rót 7–8 phần chén vừa lịch sự vừa tránh bỏng tay khách.",
+    "sourceId": "pkb-1915",
+    "customId": "nghe-thuat-uong-tra-viet"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Trong bữa cơm, vì sao người Việt kiêng cắm thẳng đôi đũa dựng đứng vào giữa bát cơm?",
+    "options": [
+      "Vì dễ làm đổ bát cơm trên bàn",
+      "Vì hình dáng giống bát cơm cúng (cơm bông) cắm hương cho người đã khuất",
+      "Vì làm cong đầu đũa tre",
+      "Vì chỉ dùng trong lễ cưới hỏi"
+    ],
+    "answer": 1,
+    "explain": "Cắm thẳng đũa vào bát cơm gợi hình ảnh bát cơm cúng cắm nén hương trên bàn thờ vong, bị xem là điều không may trong bữa ăn.",
+    "sourceId": "pkb-1915",
+    "customId": "van-hoa-trau-cau-giao-tiep"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi dùng bữa cùng khách, hành động dùng đũa nào sau đây bị coi là thiếu tế nhị theo phép ăn uống xưa nay?",
+    "options": [
+      "Trở đầu đũa sạch (hoặc dùng đũa chung) khi gắp thức ăn mời khách",
+      "Bới xới đĩa thức ăn để chọn miếng ngon nhất cho mình",
+      "Đặt đũa ngay ngắn lên gác đũa hoặc mép bát khi tạm nghỉ",
+      "Gắp thức ăn gọn gàng về bát mình trước khi ăn"
+    ],
+    "answer": 1,
+    "explain": "Dân gian có câu “Ăn trông nồi, ngồi trông hướng”; bới xới đĩa thức ăn chung hay gõ đũa vào bát đều bị coi là thiếu lễ độ.",
+    "sourceId": "pkb-1915",
+    "customId": "van-hoa-trau-cau-giao-tiep"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Con trai của chị gái mẹ bạn (bên ngoại) lớn hơn bạn 3 tuổi; theo nếp xưng hô truyền thống miền Bắc, bạn gọi người đó là gì?",
+    "options": [
+      "Anh họ (vai anh dù mẹ là chị gái)",
+      "Em họ vì khác họ cha",
+      "Chú họ",
+      "Cậu họ"
+    ],
+    "answer": 0,
+    "explain": "Con của bác gái (chị mẹ) hay dì (em mẹ) đều là anh chị em con dì/con bác; theo vai vế gia đình, con của chị gái mẹ luôn ở vai anh/chị họ.",
+    "sourceId": "pkb-1915",
+    "customId": "van-hoa-trau-cau-giao-tiep"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Khi về thăm họ hàng bên vợ ở Nam Bộ, bạn gặp em gái của bố vợ; cách gọi đúng phong tục địa phương là gì?",
+    "options": [
+      "Gọi là Cô (hoặc Cô Út/Cô Tư theo thứ bậc) như cách vợ gọi",
+      "Gọi là Dì",
+      "Gọi là Mợ",
+      "Gọi là Thím"
+    ],
+    "answer": 0,
+    "explain": "Theo nguyên tắc “gọi theo vai vợ/chồng”, em gái của bố vợ là cô ruột của vợ nên chồng cũng gọi là Cô.",
+    "sourceId": "pkb-1915",
+    "customId": "van-hoa-trau-cau-giao-tiep"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi được người lớn tuổi trao lì xì hoặc quà Tết, trẻ nhỏ nên đáp lại thế nào cho đẹp nếp nhà?",
+    "options": [
+      "Mở ngay phong bao kiểm tra số tiền trước mặt người tặng",
+      "Đón nhận bằng hai tay, lễ phép cảm ơn và chúc sức khỏe người tặng",
+      "Cầm một tay rồi chạy đi ngay",
+      "So sánh phong bao của người này với người khác"
+    ],
+    "answer": 1,
+    "explain": "Lì xì cốt ở lời chúc may mắn đầu xuân; nhận bằng hai tay, nói lời cảm ơn và không mở phong bao trước mặt khách là phép lịch sự căn bản.",
+    "sourceId": "pkb-1915",
+    "customId": "tuc-xong-dat-mung-tuoi"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đi chúc Tết nhà họ hàng hoặc bạn bè, câu nói nào nên tránh vào ba ngày đầu năm?",
+    "options": [
+      "Chúc gia đình năm mới sức khỏe, bình an, vạn sự như ý",
+      "Kể lể chuyện xui rủi, tang chế, nợ nần hoặc than vãn ốm đau",
+      "Khen hoa đào, hoa mai và mâm ngũ quả đẹp mắt",
+      "Hỏi thăm sức khỏe ông bà, chuyện học hành của các cháu"
+    ],
+    "answer": 1,
+    "explain": "Đầu xuân người Việt trọng lời hay ý đẹp để tạo sinh khí tốt lành, tránh nhắc chuyện buồn, cãi vã hay xui xẻo trong nhà gia chủ.",
+    "sourceId": "pkb-1915",
+    "customId": "tet-nguyen-dan"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Nếu đến thăm nhà người thân mà chưa rõ gia chủ đã có người xông đất sáng Mùng 1 chưa, bạn nên làm gì?",
+    "options": [
+      "Cứ tự ý ghé thật sớm lúc 6 giờ sáng để tạo bất ngờ",
+      "Nên hỏi trước hoặc đợi qua trưa Mùng 1 / sang Mùng 2 mới ghé thăm nếu không được mời xông đất",
+      "Đứng ngoài cửa gọi lớn xin vào ngay giao thừa",
+      "Gửi đồ qua hàng rào rồi đi về"
+    ],
+    "answer": 1,
+    "explain": "Nhiều gia đình cẩn trọng chọn người xông đất sáng Mùng 1; nếu không được mời trước, tránh ghé quá sớm để thể hiện sự tinh tế.",
+    "sourceId": "pkb-1915",
+    "customId": "tuc-xong-dat-mung-tuoi"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Trong nghi lễ dâng trà tiếp khách theo lối cổ, chén lớn dùng để rót trà từ ấm ra trước khi chia đều vào các chén nhỏ gọi là gì?",
+    "options": [
+      "Chén quân",
+      "Chén tống (chuyên trà)",
+      "Chén hạt mít",
+      "Chén mắt trâu"
+    ],
+    "answer": 1,
+    "explain": "Chén tống giúp hòa đều độ đậm nhạt của nước trà trước khi rót ra các chén quân, thể hiện sự công bằng và tinh tế của chủ nhà.",
+    "sourceId": "pkb-1915",
+    "customId": "nghe-thuat-uong-tra-viet"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đi lễ chùa đầu năm, bạn nên bước vào chính điện từ cửa nào và ăn mặc ra sao?",
+    "options": [
+      "Đi thẳng cửa giữa (Trung môn) và mặc quần short cho mát",
+      "Đi vào từ cửa bên (Tả/Hữu môn), ăn mặc kín đáo trang nhã, giữ trật tự thanh tịnh",
+      "Mang đồ mặn đặt lên ban Tam Bảo cầu tài",
+      "Đốt thật nhiều vàng mã ngay trong sân chính điện"
+    ],
+    "answer": 1,
+    "explain": "Cửa giữa (Trung môn) theo lệ cổ dành cho chư Tăng và nghi lễ lớn; Phật tử và khách thập phương đi cửa bên, ăn mặc kín đáo, chỉ dâng lễ chay lên ban Phật.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "tuc-hai-loc-dau-xuan"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi thắp hương tại bàn thờ Gia tiên hoặc tại đền chùa, vì sao người Việt luôn thắp số nén hương lẻ (1 hoặc 3 nén)?",
+    "options": [
+      "Vì số lẻ tượng trưng cho phần dương (sinh sôi, kết nối cõi thiêng), 1 nén tâm hương hoặc 3 nén là đủ trang nghiêm",
+      "Vì số chẵn không cháy hết",
+      "Vì quy định phải thắp ít nhất 10 nén mới linh",
+      "Vì chỉ để tiết kiệm diêm quẹt"
+    ],
+    "answer": 0,
+    "explain": "Theo quan niệm âm dương, số lẻ thuộc dương; thực tế văn minh hiện đại khuyến khích thắp 1 hoặc 3 nén để vừa trang nghiêm vừa tránh khói bụi.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "tho-cung-to-tien"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Dịp cuối năm khi bao sái (lau dọn) bàn thờ và tỉa chân nhang, gia chủ nên thao tác thế nào cho đúng nghi lễ?",
+    "options": [
+      "Nhấc hẳn bát hương ra ngoài đổ sạch hết tro đi",
+      "Thắp hương xin phép trước, giữ cố định bát hương bằng một tay, rút tỉa gọn chân nhang và chừa lại số lẻ (3, 5 hoặc 7 chân)",
+      "Dùng khăn lau bàn ăn lau luôn di ảnh và bát hương",
+      "Đợi đúng nửa đêm 30 Tết mới bắt đầu lau dọn"
+    ],
+    "answer": 1,
+    "explain": "Bao sái bàn thờ dùng khăn mới sạch và nước ấm thảo mộc (quế, hồi, gừng), giữ yên vị bát hương và tỉa chân nhang gọn gàng, sạch sẽ.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "tho-cung-to-tien"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đi lễ chùa đầu xuân, nếu thấy nhành cây non trong khuôn viên chùa rất đẹp, bạn có nên bẻ mang về làm “lộc” không?",
+    "options": [
+      "Nên bẻ một cành thật to để cả năm gặp nhiều may mắn",
+      "Không nên bẻ cành phá cây; “hái lộc” văn minh là giữ tâm thiện lành, nhận lộc chữ thư pháp hoặc mua cành lộc từ nhà vườn",
+      "Chỉ nên bẻ cành cây đa cổ thụ",
+      "Bẻ lá mang rải khắp sân chùa"
+    ],
+    "answer": 1,
+    "explain": "Phá hoại cây xanh nơi cửa thiền đi ngược lại tinh thần từ bi; hái lộc đẹp nhất là xin chữ đầu xuân, cầu an và gieo việc thiện.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "tuc-hai-loc-dau-xuan"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Vào chiều Rằm tháng Bảy khi gia đình làm cả lễ cúng Gia tiên và cúng Chúng sinh (Cô hồn), thứ tự và vị trí đặt mâm nào là đúng?",
+    "options": [
+      "Cúng Chúng sinh ngoài sân trước rồi mang đồ cúng đó lên bàn thờ Gia tiên",
+      "Cúng Phật và Gia tiên trong nhà trước; chiều tối bày mâm cúng Chúng sinh riêng ngoài sân hoặc trước cửa, không đặt lên bàn thờ",
+      "Đặt chung cả hai mâm trên cùng một bàn thờ trong nhà",
+      "Chỉ cúng lúc 12 giờ trưa giữa nắng gắt"
+    ],
+    "answer": 1,
+    "explain": "Lễ Phật và Gia tiên luôn đặt trang trọng trong nhà trước; lễ Chúng sinh mang tính bố thí nhân văn nên bày riêng ngoài trời vào chiều tối.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "le-vu-lan-ram-thang-bay"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Trong ngày Lễ Vu Lan tại chùa, người còn cả cha lẫn mẹ sẽ được cài bông hoa hồng màu gì lên ngực áo?",
+    "options": [
+      "Bông hồng màu trắng",
+      "Bông hồng màu đỏ thắm",
+      "Bông hồng màu vàng",
+      "Bông hồng màu tím"
+    ],
+    "answer": 1,
+    "explain": "Nghi thức Bông hồng cài áo (do Thiền sư Thích Nhất Hạnh khởi xướng năm 1962): hoa đỏ dành cho người còn đủ song thân, hoa trắng tưởng nhớ đấng sinh thành đã khuất.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "le-vu-lan-ram-thang-bay"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Khi sắp mâm cúng Giao thừa đêm 30 Tết, gia đình nên cúng mâm ngoài trời hay mâm trong nhà trước?",
+    "options": [
+      "Cúng mâm trong nhà trước rồi sáng Mùng 1 mới cúng ngoài trời",
+      "Cúng Giao thừa ngoài trời trước (tiễn Cựu niên – nghinh Tân niên), sau đó vào cúng Giao thừa trong nhà kính cáo Thổ Công và Gia tiên",
+      "Bỏ qua mâm trong nhà",
+      "Chỉ cúng lúc 6 giờ chiều 30 Tết"
+    ],
+    "answer": 1,
+    "explain": "Theo cổ lễ Trừ tịch, cúng ngoài trời vào giờ Tý để tiễn – đón Hành khiển trước, rồi mới vào làm lễ trong nhà đón năm mới cùng gia tiên.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "le-cung-giao-thua"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đi thả cá chép ngày 23 tháng Chạp tiễn Ông Công Ông Táo, hành động nào vừa giữ trọn tâm linh vừa bảo vệ môi trường?",
+    "options": [
+      "Đứng từ trên cầu cao ném cả túi nilon đựng cá xuống sông",
+      "Xuống sát mép nước sạch, nghiêng nhẹ miệng túi cho cá bơi ra tự nhiên rồi mang túi nilon bỏ vào thùng rác",
+      "Đổ kèm cả tro bát hương xuống thẳng hồ công viên",
+      "Thả cá vào cống thoát nước gần nhà"
+    ],
+    "answer": 1,
+    "explain": "“Thả cá đừng thả túi nilon” là thông điệp ứng xử văn minh giúp cá sống khỏe và giữ sạch nguồn nước sông hồ.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "ong-cong-ong-tao"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Khi chuẩn bị hoa quả bày trên bàn thờ Gia tiên dịp Tết, mẹo nào giúp mâm ngũ quả tươi lâu mà vẫn đúng lễ?",
+    "options": [
+      "Rửa ngập nước tất cả các loại quả rồi bày ướt lên đĩa",
+      "Chọn quả còn cuống tươi, lau sạch bụi bằng khăn ẩm mềm rồi để ráo hoàn toàn trước khi xếp",
+      "Dùng quả nhựa giả bày thay quả thật cho đỡ tốn công",
+      "Chỉ bày một loại quả duy nhất cho nhanh"
+    ],
+    "answer": 1,
+    "explain": "Nước đọng dễ làm quả nhanh thâm héo; dùng khăn ẩm lau sạch và chọn quả tươi nguyên cuống giữ mâm ngũ quả bền đẹp suốt nhiều ngày.",
+    "sourceId": "pkb-1915",
+    "customId": "mam-co-truyen-thong"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Gia đình có đám giỗ vào đúng ngày Rằm hoặc trong tháng Chay muốn đãi cỗ thanh tịnh, điều đó có phù hợp với truyền thống không?",
+    "options": [
+      "Hoàn toàn phù hợp — lễ giỗ cốt ở lòng thành kính và sum họp con cháu, cỗ chay thanh tịnh rất được khuyến khích",
+      "Không được phép vì ngày giỗ bắt buộc phải mổ lợn gà",
+      "Chỉ được cúng nước lã",
+      "Phải dời ngày giỗ sang tháng khác"
+    ],
+    "answer": 0,
+    "explain": "Đạo hiếu trọng tấm lòng thành (“lễ bạc lòng thành”); cỗ chay ngày giỗ giúp nuôi dưỡng lòng từ bi và nhẹ nhàng cho cả gia đình.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "tho-cung-to-tien"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Trong lễ Ăn hỏi truyền thống, khi nhà gái nhận tráp lễ của nhà trai rồi gửi trả lại một phần nhỏ lễ vật để chúc phúc ngược lại cho nhà trai, nghi thức đó gọi là gì?",
+    "options": [
+      "Lễ Dạm ngõ",
+      "Lễ Lại quả",
+      "Lễ Lại mặt",
+      "Lễ Phản bái"
+    ],
+    "answer": 1,
+    "explain": "Lại quả là nét đẹp chia sẻ phúc lộc giữa hai họ; lễ lại quả thường được xé bằng tay (không dùng dao kéo) và đặt ngửa nắp tráp.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "cuoi-hoi-truyen-thong"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi chia đồ “lại quả” trong lễ Ăn hỏi, vì sao các bà các mẹ xưa thường dùng tay tách cau, tách bánh chứ không dùng dao kéo cắt?",
+    "options": [
+      "Vì sợ hỏng dao kéo mới mua",
+      "Vì quan niệm dùng dao kéo gợi sự chia cắt, dùng tay tách nhẹ nhàng mang ý nghĩa gắn kết bền chặt",
+      "Vì không kịp mượn dao của nhà trai",
+      "Vì bánh cốm không cắt được"
+    ],
+    "answer": 1,
+    "explain": "Chi tiết nhỏ này thể hiện sự tinh tế trong tín ngưỡng cầu duyên tròn đầy, tránh mọi biểu tượng chia lìa trong ngày vui đôi lứa.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "cuoi-hoi-truyen-thong"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Một gia đình sinh bé gái vào ngày 15 tháng 4 Âm lịch. Theo lệ cổ “gái lùi hai, trai lùi một”, lễ Đầy tháng của bé thường được tính vào ngày nào tháng sau?",
+    "options": [
+      "Ngày 13 tháng 5 Âm lịch",
+      "Ngày 14 tháng 5 Âm lịch",
+      "Ngày 17 tháng 5 Âm lịch",
+      "Ngày 15 tháng 6 Âm lịch"
+    ],
+    "answer": 0,
+    "explain": "“Gái lùi hai, trai lùi một”: bé gái lùi 2 ngày (15 - 2 = 13), bé trai lùi 1 ngày (15 - 1 = 14) vào tháng Âm lịch kế tiếp.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "sinh-con-day-thang-thoi-noi"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Trong mâm cúng Thôi nôi (bé tròn 1 tuổi) ở Nam Bộ, món chè truyền thống phân biệt giữa bé trai và bé gái như thế nào?",
+    "options": [
+      "Bé trai cúng chè đậu trắng, bé gái cúng chè trôi nước",
+      "Bé trai cúng chè trôi nước, bé gái cúng chè đậu đen",
+      "Cả hai chỉ cúng chè bưởi",
+      "Không cúng chè mà chỉ cúng bánh chưng"
+    ],
+    "answer": 0,
+    "explain": "Người Nam Bộ cúng chè đậu trắng cho bé trai (cầu đỗ đạt, công danh) và chè trôi nước cho bé gái (cầu cuộc sống trôi chảy, tròn đầy).",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "sinh-con-day-thang-thoi-noi"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Trong lễ Mừng thọ truyền thống, các mốc tuổi 70, 80, 90, 100 tương ứng với tên gọi trang trọng nào sau đây?",
+    "options": [
+      "70 Hạ thọ · 80 Trung thọ · 90 Thượng thọ · 100 Đại thọ (Bách tuế)",
+      "70 Đại thọ · 80 Thượng thọ · 90 Trung thọ · 100 Hạ thọ",
+      "Tất cả đều gọi chung là Lễ Nhập làng",
+      "Chỉ từ 100 tuổi mới tổ chức mừng thọ"
+    ],
+    "answer": 0,
+    "explain": "Các mốc Hạ thọ (70), Trung thọ (80), Thượng thọ (90), Đại thọ (100) tôn vinh từng chặng đường trường thọ quý giá của bậc cao niên.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "tuc-mung-tho"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đến dự tiệc Mừng thọ ông bà của bạn thân, món quà nào sau đây vừa thiết thực vừa hợp phong tục?",
+    "options": [
+      "Đồng hồ treo tường có tiếng tích tắc lớn",
+      "Trà ngon, bức thư pháp chữ Thọ/Phúc, khăn lụa hoặc giỏ trái cây bổ dưỡng kèm lời chúc sức khỏe",
+      "Bộ dao kéo làm bếp sắc nhọn",
+      "Bó hoa cúc trắng tang lễ"
+    ],
+    "answer": 1,
+    "explain": "Quà mừng thọ chuộng vật phẩm ấm áp, bổ dưỡng, sắc đỏ/vàng cát tường; tránh tặng đồng hồ hay vật sắc nhọn mang nghĩa không vui.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "tuc-mung-tho"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Ngày làm lễ Nhập trạch về nhà mới, hành động đun sôi một ấm nước ngay trên bếp nhà mới mang ý nghĩa gì?",
+    "options": [
+      "Để thử xem đường điện có bị chập không",
+      "Khai bếp, đánh thức sinh khí ấm áp và pha trà dâng Thổ Công – Gia tiên cầu tài lộc dồi dào",
+      "Chỉ để nấu mì ăn tạm",
+      "Để xua muỗi trong nhà"
+    ],
+    "answer": 1,
+    "explain": "Đun sôi nước và pha trà khai bếp tượng trưng cho hơi ấm gia đình, nguồn sống dồi dào và sự khởi đầu hanh thông ở tổ ấm mới.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "dong-tho-nhap-trach"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đến viếng tang lễ một gia đình người quen, ứng xử nào thể hiện sự chia buồn chân thành và văn minh?",
+    "options": [
+      "Mặc trang phục sặc sỡ, nói cười lớn tiếng ngoài sảnh",
+      "Ăn mặc tối màu giản dị, giữ thái độ trang nghiêm, thắp hương chia buồn ngắn gọn và tránh chụp ảnh đăng mạng xã hội",
+      "Hỏi dò thật kỹ nguyên nhân mất khiến gia quyến thêm đau lòng",
+      "Yêu cầu gia chủ đãi tiệc rượu lớn"
+    ],
+    "answer": 1,
+    "explain": "Ứng xử văn minh trong tang lễ là sự sẻ chia lặng lẽ, tinh tế, tôn trọng không gian đau buồn và riêng tư của tang quyến.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "nghi-le-tang-ma"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Sau khi tổ chức lễ Cưới, đôi vợ chồng mới cưới về thăm nhà bố mẹ vợ sau 1–3 ngày kèm chút lễ vật tạ ơn gia tiên nhà gái; nghi lễ đó gọi là gì?",
+    "options": [
+      "Lễ Dạm ngõ",
+      "Lễ Lại mặt (Nhị hỷ)",
+      "Lễ Rước dâu",
+      "Lễ Khai tâm"
+    ],
+    "answer": 1,
+    "explain": "Lễ Lại mặt (Nhị hỷ) giúp cô dâu vơi nỗi nhớ nhà, đồng thời thể hiện sự kính trọng và gắn bó của chàng rể mới với gia đình bên ngoại.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "tuc-lai-mat-sau-cuoi"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Khi xây dựng nhà cửa, gia chủ tổ chức lễ cúng vào thời điểm đặt thanh đòn nóc chính (hoặc đổ sàn mái tầng trên cùng) gọi là lễ gì?",
+    "options": [
+      "Lễ Động thổ",
+      "Lễ Thượng lương (Cất nóc)",
+      "Lễ Phạt mộc",
+      "Lễ Tạ đất"
+    ],
+    "answer": 1,
+    "explain": "Thượng lương (Cất nóc) đánh dấu cột mốc hoàn thành phần khung mái quan trọng nhất của ngôi nhà, tạ ơn Thổ Địa và đội thợ xây.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "tuc-thuong-luong-mung-nha-moi"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Sau lễ Động thổ xây nhà, gia chủ nên làm gì với chiếc cuốc/xẻng chạm đất đầu tiên?",
+    "options": [
+      "Vứt bỏ ngay ra ngoài đường",
+      "Cuốc tượng trưng 3–5 nhát (theo hướng tốt) sau khi đọc văn khấn để báo hiệu khởi công rồi mới bàn giao mặt bằng cho thợ thi công",
+      "Đem chôn luôn xuống hố móng",
+      "Đặt lên bàn thờ Gia tiên"
+    ],
+    "answer": 1,
+    "explain": "Nghi thức chạm cuốc tượng trưng thể hiện sự trang trọng xin phép khởi công trước khi anh em thợ chính thức bắt tay xây dựng.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "dong-tho-nhap-trach"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Khi đi tảo mộ Tiết Thanh Minh hoặc Chạp mộ cuối năm, gia đình nên thắp hương ở đâu trước?",
+    "options": [
+      "Thắp hương tại ban Thần linh / Thổ Thần nghĩa trang trước, sau đó mới thắp hương và dọn dẹp phần mộ gia tộc",
+      "Dọn cỏ xong rồi mới mua hương",
+      "Chỉ thắp hương ở mộ mới nhất, bỏ qua mộ các cụ đời trước",
+      "Đốt hết cỏ khô ngay cạnh bia mộ dễ gây cháy lan"
+    ],
+    "answer": 0,
+    "explain": "Trình Thổ Thần bản xứ trước rồi mới cúng mộ tổ tiên là phép “nhập gia tùy tục” trong nghi lễ tâm linh truyền thống.",
+    "sourceId": "pkb-1915",
+    "customId": "tet-thanh-minh"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Trong tang lễ gia đình, lễ cúng tròn 49 ngày kể từ ngày mất gọi là gì?",
+    "options": [
+      "Lễ Tam chiêu (3 ngày)",
+      "Lễ Chung thất (49 ngày)",
+      "Lễ Tốt khốc (100 ngày)",
+      "Lễ Đại tường (2 năm)"
+    ],
+    "answer": 1,
+    "explain": "Theo truyền thống Phật giáo và gia lễ Việt, 49 ngày gồm 7 tuần thất (7 × 7), tuần thứ 7 gọi là Chung thất, cầu hương linh siêu thoát.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "nghi-le-tang-ma"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đặt tên cho con trong gia tộc Việt, điều gì được ông bà khuyên nên tránh theo tục “kiêng húy” xưa và lễ phép nay?",
+    "options": [
+      "Tránh đặt tên con trùng tên húy của ông bà, tổ tiên trực hệ còn sống hoặc đã khuất trong dòng họ",
+      "Không được đặt tên con có chữ đệm",
+      "Bắt buộc phải đặt tên theo tên mùa sinh",
+      "Chỉ được đặt tên dài đúng 2 chữ"
+    ],
+    "answer": 0,
+    "explain": "Tránh đặt trùng tên ông bà, tổ tiên (kiêng húy) thể hiện lòng tôn kính tiền nhân và tránh sự bất tiện khi gọi tên trong gia đình.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "tuc-dat-ten-tranh-huy"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đưa trẻ mới bước vào lớp 1 làm lễ “Khai tâm” hoặc “Khai bút” đầu xuân, điều cốt lõi cha mẹ muốn gửi gắm là gì?",
+    "options": [
+      "Ép trẻ viết thật nhiều trang trong một buổi sáng",
+      "Khơi mở niềm vui học hỏi, tinh thần tôn sư trọng đạo và nếp giữ gìn sách vở sạch đẹp",
+      "Bắt trẻ phải học thuộc lòng hết sách ngay ngày Mùng 1",
+      "Chỉ chụp ảnh đăng mạng rồi cất bút"
+    ],
+    "answer": 1,
+    "explain": "Tục Khai tâm – Khai bút đề cao sự ham học, lòng kính thầy và niềm hào hứng khởi đầu hành trình tri thức của trẻ.",
+    "sourceId": "nvh-le-tuc-vong-doi",
+    "customId": "tuc-nhap-hoc-le-khai-tam"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Bạn chuẩn bị mâm ngũ quả Tết cho gia đình bên vợ ở Miền Nam. Bộ 5 loại quả nào đúng nhất với câu đọc trại cát tường địa phương?",
+    "options": [
+      "Chuối – Bưởi – Cam – Lê – Ớt",
+      "Mãng cầu – Sung – Dừa – Đu đủ – Xoài",
+      "Táo – Nho – Lê – Cam – Quýt",
+      "Ổi – Mận – Khế – Chanh – Tắc"
+    ],
+    "answer": 1,
+    "explain": "Người Nam Bộ đọc trại “Cầu – Sung – Dừa – Đủ – Xoài” (cầu vừa đủ xài, sung túc) và thường tránh chuối, cam, lê.",
+    "sourceId": "pkb-1915",
+    "customId": "tet-nguyen-dan"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Vào sáng Mùng 5 tháng 5 (Tết Đoan Ngọ), nếu được mời về nhà bạn ở Huế hoặc Đà Nẵng dùng bữa trưa, món ăn truyền thống nào gần như chắc chắn sẽ xuất hiện trên mâm?",
+    "options": [
+      "Thịt đông dưa hành",
+      "Thịt vịt (vịt luộc, cháo vịt hoặc vịt quay) và chè kê",
+      "Bánh chưng xanh",
+      "Cốm tươi Làng Vòng"
+    ],
+    "answer": 1,
+    "explain": "Theo quan niệm miền Trung, thịt vịt tính mát giúp giải nhiệt ngày hè Đoan Dương (5/5), ăn cùng chè kê và bánh ú tro.",
+    "sourceId": "pkb-1915",
+    "customId": "tet-doan-ngo"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Vào ngày Vía Thần Tài (Mùng 10 tháng Giêng) ở TP. Hồ Chí Minh và các tỉnh Nam Bộ, món ăn đặc trưng nào thường được bày cúng cùng bộ Tam sên?",
+    "options": [
+      "Cá lóc nướng trui nguyên con (để nguyên vảy)",
+      "Canh măng móng giò",
+      "Bánh trôi bánh chay",
+      "Thịt nấu đông"
+    ],
+    "answer": 0,
+    "explain": "Cá lóc nướng trui nguyên con gắn với ký ức khai hoang Nam Bộ, trở thành lễ vật đặc trưng mỗi dịp Vía Thần Tài phương Nam.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "tho-thanh-hoang-ong-dia-than-tai"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi nấu mâm cỗ Tết cổ truyền miền Bắc theo chuẩn “4 bát 4 đĩa” cơ bản, 4 bát canh/món nước điển hình thường gồm những món nào?",
+    "options": [
+      "Bát canh măng, bát bóng thả, bát miến nấu lòng gà, bát mọc nấm hương",
+      "Bốn bát chè ngọt các loại",
+      "Bốn bát phở bò tái chín",
+      "Bốn bát canh chua cá lóc"
+    ],
+    "answer": 0,
+    "explain": "Cỗ 4 bát 4 đĩa tượng trưng cho tứ trụ, bốn mùa, bốn phương; 4 bát truyền thống gồm canh măng, canh bóng, miến gà và bát mọc.",
+    "sourceId": "pkb-1915",
+    "customId": "mam-co-truyen-thong"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Trong mâm cúng ngày Tết Nguyên Đán của người miền Nam, bát canh khổ qua (mướp đắng) nhồi thịt gửi gắm ước nguyện gì?",
+    "options": [
+      "Mong mọi nỗi khổ, khó khăn của năm cũ sẽ qua đi, đón năm mới an vui",
+      "Thể hiện sự giàu sang phú quý",
+      "Chỉ để trang trí cho có màu xanh",
+      "Tượng trưng cho mùa thu hoạch lúa"
+    ],
+    "answer": 0,
+    "explain": "Lối chơi chữ lạc quan của người Nam Bộ: ăn “khổ qua” để mọi vất vả năm cũ qua đi, năm mới đón điều lành.",
+    "sourceId": "pkb-1915",
+    "customId": "tet-nguyen-dan"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Vào ngày Tết Hạ Nguyên (Mùng 10 tháng 10 Âm lịch), món lễ vật nào mang ý nghĩa cốt lõi nhất trên bàn thờ Gia tiên?",
+    "options": [
+      "Bát cơm gạo mới nấu từ lúa vừa thu hoạch (hoặc xôi cốm, bánh giầy)",
+      "Bánh trung thu thập cẩm",
+      "Bánh trôi nước đường",
+      "Củ kiệu tôm khô"
+    ],
+    "answer": 0,
+    "explain": "Tết Hạ Nguyên gắn với Lễ Cơm mới (Tết Trùng Thập), con cháu dâng hạt gạo mới thơm dẻo đầu vụ tạ ơn Trời Đất và tổ tiên.",
+    "sourceId": "pkb-1915",
+    "customId": "tet-ha-nguyen-com-moi"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Chiều 30 Tết ở miền Bắc, nhiều gia đình đun nồi nước lá mùi già để tắm gội mang ý nghĩa gì?",
+    "options": [
+      "Gột rửa bụi bặm, vướng bận của năm cũ bằng hương thơm thanh khiết để đón xuân mới bình an",
+      "Chỉ dùng để lau sàn nhà",
+      "Để pha trà uống đêm Giao thừa",
+      "Để nhuộm màu bánh chưng"
+    ],
+    "answer": 0,
+    "explain": "Hương thơm cay ấm của cây mùi già đã trổ hoa kết hạt là ký ức Tết sâu đậm của người Bắc, tượng trưng cho sự thanh tẩy đón năm mới.",
+    "sourceId": "pkb-1915",
+    "customId": "tet-nguyen-dan"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Bộ lễ vật “Tam sên” (Tam sinh) thường dùng trong lễ Động thổ, Nhập trạch và cúng Thần Tài ở miền Trung – Nam gồm 3 món đại diện cho 3 yếu tố Thổ – Thủy – Thiên là gì?",
+    "options": [
+      "Thịt heo luộc (Thổ), tôm hoặc cua luộc (Thủy), trứng vịt/gà luộc (Thiên)",
+      "Ba loại trái cây ngọt",
+      "Ba chén trà, rượu và nước lọc",
+      "Xôi, chè và bánh chưng"
+    ],
+    "answer": 0,
+    "explain": "Bộ Tam sên gồm thịt (loài sống trên cạn), tôm/cua (loài dưới nước) và trứng (tượng trưng loài có cánh/sinh sôi), rất phổ biến ở Trung và Nam Bộ.",
+    "sourceId": "tvh-giale-cotruyen",
+    "customId": "dong-tho-nhap-trach"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi thưởng thức Phở truyền thống Hà Nội, thực khách sành ăn thường làm gì trước khi nêm thêm chanh, ớt hay tương?",
+    "options": [
+      "Cho thật nhiều tương đen và ớt ngay khi bát phở vừa bưng ra",
+      "Nếm trước một thìa nước dùng nguyên bản để cảm nhận vị ngọt thanh từ xương ninh và thảo mộc",
+      "Gắp hết thịt ra đĩa riêng trước",
+      "Đợi bát phở nguội hẳn mới ăn"
+    ],
+    "answer": 1,
+    "explain": "Nước dùng là linh hồn của bát phở; nếm vị nguyên bản trước thể hiện sự trân trọng công phu của người nấu phở.",
+    "sourceId": "pkb-1915",
+    "customId": "van-hoa-pho-viet-nam"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đi chợ nổi Cái Răng (Cần Thơ) vào sáng sớm, làm sao du khách nhận biết chiếc ghe nào bán loại nông sản gì từ xa?",
+    "options": [
+      "Nhìn vào cây “bẹo” (sào tre) cắm trước mũi ghe treo đúng loại nông sản đang bán",
+      "Hỏi từng ghe một bằng loa phát thanh",
+      "Xem màu sơn của mui ghe",
+      "Đọc biển đèn LED trên ghe"
+    ],
+    "answer": 0,
+    "explain": "“Cây bẹo” là nét văn hóa độc đáo của chợ nổi miền Tây: “treo gì bán nấy”, riêng ghe bán đồ ăn uống hay quần áo lại có quy ước treo riêng thú vị.",
+    "sourceId": "pkb-1915",
+    "customId": "cho-noi-mien-tay"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Vào dịp Rằm tháng Tám (Tết Trung Thu), vì sao người Việt xưa gọi là “Tết Trông Trăng” và “Tết Đoàn Viên”?",
+    "options": [
+      "Vì trăng Rằm tháng Tám tròn sáng nhất năm, gắn với niềm vui sum họp gia đình, phá cỗ trông trăng cùng trẻ nhỏ và tạ mùa thu hoạch",
+      "Vì chỉ tổ chức vào buổi sáng sớm",
+      "Vì đây là ngày đầu tiên của mùa đông",
+      "Vì chỉ dành riêng cho lễ cưới"
+    ],
+    "answer": 0,
+    "explain": "Trung Thu kết hợp hài hòa giữa đạo lý gia đình sum vầy, tình yêu thương trẻ thơ (rước đèn, múa lân) và niềm vui nông nghiệp mùa thu.",
+    "sourceId": "pkb-1915",
+    "customId": "tet-trung-thu"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Vào Tết Hàn Thực (Mùng 3 tháng 3 Âm lịch), khi tự tay nặn bánh trôi – bánh chay cúng gia tiên, nhân truyền thống bên trong bánh trôi là gì?",
+    "options": [
+      "Đường phên cắt hạt lựu",
+      "Thịt băm mộc nhĩ",
+      "Đậu phộng rang muối",
+      "Hạt tiêu xanh"
+    ],
+    "answer": 0,
+    "explain": "Bánh trôi vỏ bột nếp trắng nhân đường phên ngọt đậm, còn bánh chay nhân đậu xanh đồ mịn chan nước đường bột sắn hoa bưởi.",
+    "sourceId": "pkb-1915",
+    "customId": "tet-han-thuc"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Khi đi dự lễ hội Chôl Chnăm Thmây của đồng bào Khmer Nam Bộ vào ngày thứ ba, nghi thức nhân văn nào thể hiện lòng hiếu kính với ông bà, cha mẹ?",
+    "options": [
+      "Lễ tắm Phật tại chùa và nghi thức tắm nước thơm chúc thọ ông bà, cha mẹ tại nhà",
+      "Lễ thả cá chép",
+      "Lễ dựng cây nêu",
+      "Lễ gói bánh chưng"
+    ],
+    "answer": 0,
+    "explain": "Ngày thứ ba (Thngay Lơng Săk) của Tết Chôl Chnăm Thmây có nghi thức tắm Phật cầu an và tắm chúc thọ đấng sinh thành vô cùng xúc động.",
+    "sourceId": "ubdt-khmer",
+    "customId": "chol-chnam-thmay-khmer"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Nếu bạn đến thăm bản làng người Ê Đê hay Gia Rai ở Tây Nguyên và được mời uống rượu cần, cử chỉ nào thể hiện sự tôn trọng chủ nhà?",
+    "options": [
+      "Từ chối thẳng thừng và quay mặt đi",
+      "Nhận cần rượu bằng hai tay, cúi đầu cảm ơn già làng/chủ nhà, nhấp một ngụm vừa sức trong tiếng cồng chiêng giao hòa",
+      "Rút hẳn cần rượu ra khỏi ché để rót vào ly riêng",
+      "Uống một mình quay lưng lại vòng tròn khách"
+    ],
+    "answer": 1,
+    "explain": "Rượu cần Tây Nguyên là biểu tượng của tình đoàn kết cộng đồng; nhận cần lễ phép và hòa mình vào vòng giao lưu thể hiện sự trân quý văn hóa bản địa.",
+    "sourceId": "unesco-2005",
+    "customId": "ruou-can-tay-nguyen"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đi tham quan tháp Chăm cổ dịp Lễ hội Katê (Ninh Thuận – Bình Thuận), du khách nên ứng xử thế nào khi các chức sắc Bàlamôn đang hành lễ?",
+    "options": [
+      "Chen lấn sát bàn lễ để quay livestream nói chuyện ồn ào",
+      "Ăn mặc lịch sự, giữ im lặng trang nghiêm, đứng ngoài khu vực hành lễ và xin phép trước khi chụp ảnh cận mặt nghệ nhân",
+      "Tự ý chạm tay vào tượng thờ cổ trên tháp",
+      "Mang đồ ăn nhanh vào ăn ngay trong lòng tháp"
+    ],
+    "answer": 1,
+    "explain": "Tôn trọng không gian thiêng, trang phục lịch sự và xin phép khi ghi hình là nguyên tắc ứng xử văn minh khi tham dự lễ hội các dân tộc.",
+    "sourceId": "pkb-1915",
+    "customId": "le-hoi-kate-nguoi-cham"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi nghe biểu diễn Ca trù hoặc Đờn ca tài tử tại không gian truyền thống, khán giả thể hiện sự thưởng thức tinh tế bằng cách nào?",
+    "options": [
+      "Nói chuyện riêng và mở chuông điện thoại lớn",
+      "Lắng nghe trọn câu hát/nhịp đàn, vỗ tay tán thưởng đúng lúc dứt khổ hoặc cuối bài",
+      "Huýt sáo cổ vũ giữa câu ngân",
+      "Đi lại liên tục trước mặt nghệ nhân"
+    ],
+    "answer": 1,
+    "explain": "Nghệ thuật thính phòng truyền thống như Ca trù, Ca Huế, Đờn ca tài tử đề cao sự đồng điệu tĩnh tại giữa nghệ nhân và tri âm.",
+    "sourceId": "pkb-1915",
+    "customId": "ca-tru-hat-a-dao"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi dự hội Quan họ Bắc Ninh và được các liền anh, liền chị mời miếng trầu têm cánh phượng, bạn nên đón nhận thế nào?",
+    "options": [
+      "Đón nhận bằng hai tay cùng nụ cười và lời cảm ơn trân trọng (dù không ăn trầu vẫn cầm nâng niu trên tay)",
+      "Lắc đầu xua tay bảo không biết ăn",
+      "Cầm một tay rồi bỏ ngay vào túi quần",
+      "Ném lại vào khay trầu"
+    ],
+    "answer": 0,
+    "explain": "Trong văn hóa Quan họ, miếng trầu têm cánh phượng gói trọn tình hiếu khách (“khách đến chơi nhà”); đón bằng hai tay là đáp lại tấm chân tình ấy.",
+    "sourceId": "pkb-1915",
+    "customId": "quan-ho-bac-ninh"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Khi thăm làng nghề gốm Bàu Trúc (Ninh Thuận), điểm khác biệt độc đáo nhất của kỹ thuật làm gốm Chăm so với nhiều làng gốm khác là gì?",
+    "options": [
+      "Nghệ nhân đi giật lùi quanh khối đất nặn hoàn toàn bằng tay (không dùng bàn xoay) và nung lộ thiên",
+      "Dùng hoàn toàn máy ép công nghiệp",
+      "Chỉ làm gốm tráng men xanh coban",
+      "Nung trong lò điện ở 1.500 độ C"
+    ],
+    "answer": 0,
+    "explain": "Kỹ thuật làm gốm thủ công không bàn xoay và nung lộ thiên của người Chăm Bàu Trúc đã được UNESCO ghi danh Di sản văn hóa phi vật thể cần bảo vệ khẩn cấp.",
+    "sourceId": "pkb-1915",
+    "customId": "nghe-gom-bau-truc-cham"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Khi chọn mua tranh dân gian Đông Hồ chuẩn cổ truyền tại Bắc Ninh, dấu hiệu nào giúp bạn nhận biết giấy nền đặc trưng của làng tranh?",
+    "options": [
+      "Giấy in công nghiệp bóng loáng",
+      "Giấy dó quét lớp hồ điệp (từ vỏ sò điệp nghiền mịn) ánh lấp lánh tự nhiên và mùi màu thảo mộc",
+      "Giấy nhựa chống thấm",
+      "Vải bố sơn dầu"
+    ],
+    "answer": 1,
+    "explain": "Giấy điệp (giấy dó phủ bột vỏ sò điệp) cùng hệ màu tự nhiên từ hoa hòe, lá chàm, than rơm nếp tạo nên vẻ đẹp bền màu trăm năm của tranh Đông Hồ.",
+    "sourceId": "pkb-1915",
+    "customId": "tranh-dan-gian-dong-ho"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi dự lễ hội Lồng Tồng (Xuống đồng) của đồng bào Tày – Nùng đầu xuân, trò chơi tung quả còn ngũ sắc qua vòng tròn trên cây nêu cao mang ý nghĩa gì?",
+    "options": [
+      "Cầu mưa thuận gió hòa, mùa màng bội thu và là dịp giao duyên nam nữ đầu xuân",
+      "Cuộc thi ném tạ thể lực",
+      "Nghi thức kết thúc mùa đông",
+      "Trò chơi chỉ dành cho trẻ em dưới 6 tuổi"
+    ],
+    "answer": 0,
+    "explain": "Tung còn xuyên thủng vòng tròn dán giấy đỏ trên đỉnh cây nêu tượng trưng cho âm dương giao hòa, mở đầu năm mới mưa thuận gió hòa.",
+    "sourceId": "pkb-1915",
+    "customId": "le-hoi-long-tong-tay-nung"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi mặc Áo dài ngũ thân truyền thống trong dịp lễ Tết hoặc sự kiện trang trọng, chi tiết nào thể hiện đúng tinh thần thẩm mỹ cổ truyền?",
+    "options": [
+      "Phom dáng suông vừa vặn, cổ đứng thanh lịch, 5 tà áo và 5 khuy tượng trưng cho Nhân – Lễ – Nghĩa – Trí – Tín",
+      "Cắt xẻ thật cao và bỏ hoàn toàn cổ áo",
+      "Chỉ mặc riêng tà áo không cần quần dài",
+      "Chỉ dành riêng cho phụ nữ, nam giới không được mặc"
+    ],
+    "answer": 0,
+    "explain": "Áo dài ngũ thân (dành cho cả nam và nữ) là quốc phục trang nhã kết tinh từ triết lý ngũ thường và vẻ đẹp kín đáo, thanh tao của người Việt.",
+    "sourceId": "pkb-1915",
+    "customId": "ao-dai-ngu-than-trang-phuc"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Khi ghé thăm một ngôi nhà rường cổ xứ Huế hoặc nhà gỗ ba gian Bắc Bộ, tấm bình phong (án phong) xây ngay trước sân có tác dụng văn hóa gì?",
+    "options": [
+      "Che chắn gió độc, giữ sự kín đáo cho không gian sinh hoạt bên trong và tạo điểm nhấn thẩm mỹ phong thủy hài hòa",
+      "Dùng để treo quần áo phơi nắng",
+      "Là nơi đậu xe ngựa",
+      "Để ngăn hàng xóm không được vào chơi"
+    ],
+    "answer": 0,
+    "explain": "Bình phong kết hợp bể cạn (tiểu cảnh non bộ) trước hiên nhà rường thể hiện triết lý sống hòa hợp thiên nhiên và sự tế nhị trong kiến trúc Việt.",
+    "sourceId": "pkb-1915",
+    "customId": "nha-go-ba-gian-nha-ruong"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi đi tham quan lễ hội Đền Hùng ngày Mùng 10 tháng Ba Âm lịch, cách ứng xử nào giúp giữ gìn nét đẹp văn minh lễ hội?",
+    "options": [
+      "Xếp hàng trật tự khi lên đền Thượng, không chen lấn xô đẩy, bỏ rác đúng nơi quy định và không rải tiền lẻ bừa bãi lên tượng/cây",
+      "Cố gắng chen lên thật nhanh bằng mọi cách để đặt tiền lẻ khắp nơi",
+      "Khắc tên mình lên thân cây cổ thụ trong khu di tích",
+      "Đốt hàng chục bó hương cùng lúc trong không gian kín"
+    ],
+    "answer": 0,
+    "explain": "Lòng thành kính với các Vua Hùng thể hiện qua sự trang nghiêm, trật tự và ý thức gìn giữ cảnh quan khu di tích lịch sử quốc gia.",
+    "sourceId": "unesco-2012",
+    "customId": "tin-nguong-hung-vuong"
+  },
+  {
+    "tier": "nang-cao",
+    "q": "Tình huống: Trong ngày Tết Ok Om Bok (Cúng Trăng) của người Khmer Nam Bộ, khi người lớn đút nắm cốm dẹp cho trẻ em và hỏi điều ước, nghi thức đó mang ý nghĩa gì?",
+    "options": [
+      "Tạ ơn Thần Mặt Trăng đã bảo hộ mùa màng và gửi gắm niềm tin, ước mơ tốt đẹp vào thế hệ tương lai",
+      "Kiểm tra xem trẻ có ăn nhanh hay không",
+      "Thử độ dẻo của cốm mới bán ra chợ",
+      "Nghi thức kết thúc năm học"
+    ],
+    "answer": 0,
+    "explain": "Nghi thức đút cốm dẹp dưới ánh trăng Rằm tháng Mười là khoảnh khắc ấm áp, gắn kết thế hệ và cầu chúc mùa màng năm sau tươi tốt.",
+    "sourceId": "ubdt-khmer",
+    "customId": "le-hoi-ok-om-bok-khmer"
+  },
+  {
+    "tier": "co-ban",
+    "q": "Tình huống: Khi được mời thưởng thức cốm Làng Vòng (Hà Nội) vào mùa thu, cách ăn đúng điệu của người xưa là gì?",
+    "options": [
+      "Xúc từng thìa lớn nhai thật nhanh cho no",
+      "Nhón từng chút cốm bằng đầu ngón tay, nhai chậm rãi để cảm nhận vị ngọt bùi và hương lúa non thanh tao, có thể ăn kèm chuối tiêu chín trứng cuốc",
+      "Nấu sôi cốm với nước mắm",
+      "Ngâm cốm trong nước lạnh qua đêm"
+    ],
+    "answer": 1,
+    "explain": "Nhà văn Thạch Lam từng viết: ăn cốm phải ăn từng chút ít, thong thả và ngẫm nghĩ để thưởng trọn “thức quà của lúa non” đất Hà thành.",
+    "sourceId": "pkb-1915",
+    "customId": "com-lang-vong-ha-noi"
+  }
+];
+  extraQ.forEach(function (item) { if (!seenQ[item.q]) { qs.push(item); seenQ[item.q] = true; } });
+  var gl = window.NEPVIET_DATA.GLOSSARY || (window.NEPVIET_DATA.GLOSSARY = {});
+  var extraG = {
+  "Tất niên": {
+    "tag": "Tết Nguyên Đán",
+    "def": "Bữa cơm và nghi lễ chiều 30 Tết (hoặc 29 tháng thiếu) khép lại năm cũ, kính mời gia tiên về sum họp đón năm mới cùng con cháu.",
+    "sourceId": "pkb-1915"
+  },
+  "Hóa vàng": {
+    "tag": "Tết Nguyên Đán",
+    "def": "Lễ tạ Tết (thường vào Mùng 3–Mùng 5 tháng Giêng) tiễn tổ tiên hồi giá sau ba ngày Tết và khởi đầu công việc năm mới.",
+    "sourceId": "pkb-1915"
+  },
+  "Khai hạ": {
+    "tag": "Tết Nguyên Đán",
+    "def": "Lễ hạ cây nêu vào ngày Mùng 7 tháng Giêng, đánh dấu kết thúc trọn vẹn kỳ nghỉ Tết cổ truyền để trở lại nếp sinh hoạt, đồng áng.",
+    "sourceId": "pkb-1915"
+  },
+  "Cây nêu": {
+    "tag": "Tết Nguyên Đán",
+    "def": "Cây tre cao dựng trước sân từ 23 tháng Chạp đến Mùng 7 Tết, treo khánh đất, bùa nêu hoặc đèn lồng cầu bình an, trừ tà khí.",
+    "sourceId": "pkb-1915"
+  },
+  "Chạp mộ": {
+    "tag": "Hiếu đạo · Mộ phần",
+    "def": "Tục đi thăm nom, dọn cỏ và sửa sang phần mộ tổ tiên vào cuối tháng Chạp (20–28 Tết) để mời ông bà về đón Tết.",
+    "sourceId": "pkb-1915"
+  },
+  "Bao sái": {
+    "tag": "Gia lễ · Thờ cúng",
+    "def": "Nghi thức lau dọn, tẩy uế bàn thờ và đồ thờ bằng khăn mới cùng nước ấm thảo mộc thơm (quế, hồi, gừng) trước dịp lễ lớn.",
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "An vị": {
+    "tag": "Gia lễ · Thờ cúng",
+    "def": "Đặt lại bát hương, bài vị, di ảnh vào đúng vị trí trang nghiêm, cố định sau khi bao sái hoặc lập bàn thờ mới.",
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "Linh sàng": {
+    "tag": "Gia lễ · Tang chế",
+    "def": "Bàn thờ lập riêng để thờ hương linh người mới mất trong thời gian còn để tang, trước khi làm lễ hợp tự lên bàn thờ Gia tiên.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Hợp tự": {
+    "tag": "Gia lễ · Giỗ chạp",
+    "def": "Nghi thức rước bài vị hoặc di ảnh người đã khuất từ bàn thờ vong lên thờ chung trên bàn thờ Gia tiên khi mãn tang (Đại tường).",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Chung thất": {
+    "tag": "Gia lễ · Tang chế",
+    "def": "Lễ cúng tròn 49 ngày kể từ ngày mất (tuần thất thứ 7), cầu nguyện hương linh nhẹ nhàng siêu thoát.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Tốt khốc": {
+    "tag": "Gia lễ · Tang chế",
+    "def": "Lễ cúng tròn 100 ngày kể từ ngày mất, mang nghĩa thôi khóc than bi lụy để giữ lòng thanh thản, hướng thiện hồi hướng cho người đã khuất.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Tam chiêu": {
+    "tag": "Gia lễ · Tang chế",
+    "def": "Lễ thăm mộ sau 3 ngày an táng (còn gọi là lễ Mở cửa mả), thể hiện sự quan tâm, tiễn biệt bình an của con cháu.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Cát kỵ": {
+    "tag": "Gia lễ · Giỗ chạp",
+    "def": "Ngày giỗ thường hằng năm tính từ năm thứ ba sau ngày mất trở đi (sau khi đã mãn tang Đại tường), là dịp đoàn tụ dòng họ.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Từ đường": {
+    "tag": "Dòng họ · Kiến trúc",
+    "def": "Nhà thờ họ — không gian thiêng thờ Thủy tổ và các đời tiên tổ của một dòng tộc, nơi tổ chức ngày giỗ họ và lễ yết cáo.",
+    "sourceId": "pkb-1915"
+  },
+  "Gia phả": {
+    "tag": "Dòng họ · Di sản",
+    "def": "Bộ sổ ghi chép huyết thống, thế thứ, hành trạng và ngày kỵ của các thế hệ trong dòng họ để con cháu đời sau biết rõ cội nguồn.",
+    "sourceId": "pkb-1915"
+  },
+  "Gia phong": {
+    "tag": "Đạo lý · Ứng xử",
+    "def": "Nếp sống, phép tắc lễ nghĩa và truyền thống đạo đức tốt đẹp được trao truyền qua nhiều thế hệ trong một gia đình.",
+    "sourceId": "pkb-1915"
+  },
+  "Dạm ngõ": {
+    "tag": "Đời người · Cưới hỏi",
+    "def": "Buổi gặp mặt chính thức đầu tiên giữa hai gia đình nhà trai và nhà gái để thưa chuyện hôn nhân và định ngày Ăn hỏi.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Nạp tài": {
+    "tag": "Đời người · Cưới hỏi",
+    "def": "Nghi thức nhà trai trao sính lễ (mâm tráp ăn hỏi) cho nhà gái, chính thức công nhận đôi trẻ đã đính ước.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Trầu têm cánh phượng": {
+    "tag": "Giao tiếp · Cưới hỏi",
+    "def": "Nghệ thuật cắt tỉa lá trầu, cau tươi, vỏ rễ và vôi thành hình chim phượng uyển chuyển, dùng trong đám cưới và lễ hội Quan họ.",
+    "sourceId": "pkb-1915"
+  },
+  "Nến tơ hồng": {
+    "tag": "Đời người · Cưới hỏi",
+    "def": "Cặp nến long phụng (đèn cầy lớn) thắp sáng trên bàn thờ gia tiên trong lễ cưới Trung – Nam Bộ, cầu hôn nhân ấm áp trăm năm.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Bắt miếng (Khai hoa)": {
+    "tag": "Đời người · Trẻ nhỏ",
+    "def": "Nghi thức dùng cành hoa nhẹ nhàng chạm môi bé trong lễ Đầy tháng kèm những lời chúc tốt lành cho bé mau ăn chóng lớn, ăn nói duyên dáng.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Thượng thọ": {
+    "tag": "Đời người · Hiếu đạo",
+    "def": "Mốc mừng thọ 90 tuổi (cùng Hạ thọ 70, Trung thọ 80, Đại thọ 100), dịp con cháu dâng trà chúc phúc bậc cao niên.",
+    "sourceId": "nvh-le-tuc-vong-doi"
+  },
+  "Phạt mộc": {
+    "tag": "Nhà cửa · Nghề mộc",
+    "def": "Lễ chạm rìu hoặc bào đầu tiên vào cây gỗ cái trước khi gia công bộ khung nhà gỗ ba gian hay nhà rường truyền thống.",
+    "sourceId": "pkb-1915"
+  },
+  "Động thổ": {
+    "tag": "Nhà cửa · Công việc",
+    "def": "Nghi lễ kính cáo Thổ Thần và cuốc những nhát đất đầu tiên khi khởi công xây dựng, sửa chữa nhà cửa.",
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "Nhập trạch": {
+    "tag": "Nhà cửa · Đời người",
+    "def": "Lễ dọn vào nhà mới gồm nghi thức rước bát hương, mang gạo – muối – chiếu, đun nước khai bếp và khấn cáo Thổ Công – Gia tiên.",
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "Hương ước": {
+    "tag": "Làng xã · Cộng đồng",
+    "def": "Bản quy ước văn hóa và phép ứng xử cộng đồng của làng xã Việt xưa, điều chỉnh việc cưới, việc tang, hội làng và bảo vệ môi trường.",
+    "sourceId": "pkb-1915"
+  },
+  "Cây đa – Giếng nước – Sân đình": {
+    "tag": "Làng xã · Biểu tượng",
+    "def": "Ba hình ảnh biểu tượng gắn liền với không gian sinh hoạt cộng đồng và ký ức quê hương làng Việt đồng bằng Bắc Bộ.",
+    "sourceId": "pkb-1915"
+  },
+  "Tiền hiền – Hậu hiền": {
+    "tag": "Tín ngưỡng · Đình làng",
+    "def": "Các bậc tiền nhân có công đầu khai hoang lập làng (Tiền hiền) và những người tiếp nối xây dựng, mở mang quê hương (Hậu hiền).",
+    "sourceId": "pkb-1915"
+  },
+  "Rước kiệu": {
+    "tag": "Lễ hội · Tín ngưỡng",
+    "def": "Nghi thức rước bài vị, sắc phong Thành hoàng hoặc Thánh nhân diễu hành quanh làng trong tiếng trống chiêng, cờ ngũ sắc ngày hội.",
+    "sourceId": "pkb-1915"
+  },
+  "Khai ấn": {
+    "tag": "Lễ hội · Đầu xuân",
+    "def": "Nghi lễ mở ấn tín đầu năm (nổi tiếng tại Đền Trần, Nam Định đêm 14 rạng sáng 15 tháng Giêng) cầu quốc thái dân an, tích phúc.",
+    "sourceId": "bvhttdl-dentran-chuahuong"
+  },
+  "Thập loại chúng sinh": {
+    "tag": "Tín ngưỡng · Vu Lan",
+    "def": "Mười hạng cô hồn cơ nhỡ không nơi nương tựa trong văn tế cổ truyền, được người dân bố thí cháo loãng, gạo muối chiều Rằm tháng Bảy.",
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "Xá tội vong nhân": {
+    "tag": "Tín ngưỡng · Rằm tháng 7",
+    "def": "Quan niệm dân gian dịp Trung Nguyên (Rằm tháng Bảy) mang tinh thần từ bi, cầu siêu và sẻ chia với các linh hồn khổ nạn.",
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "Phóng sinh": {
+    "tag": "Đạo lý · Từ bi",
+    "def": "Hành động giải thoát sinh vật về môi trường tự nhiên phù hợp để nuôi dưỡng lòng từ bi; cần thực hiện đúng sinh thái, không mua bán trục lợi.",
+    "sourceId": "tvh-giale-cotruyen"
+  },
+  "Cầu – Sung – Dừa – Đủ – Xoài": {
+    "tag": "Tết Nam Bộ · Ngũ quả",
+    "def": "Lối chơi chữ đọc trại cát tường trên mâm ngũ quả Tết Nam Bộ (mãng cầu, sung, dừa, đu đủ, xoài), gửi gắm ước nguyện “cầu vừa đủ xài, sung túc”.",
+    "sourceId": "pkb-1915"
+  },
+  "Thèo lèo": {
+    "tag": "Ẩm thực · Tết Nam Bộ",
+    "def": "Món kẹo đậu phộng, mè xửng và mứt bí cắt hạt lựu đặc trưng trên mâm cúng Ông Công Ông Táo và khay mứt Tết Nam Bộ.",
+    "sourceId": "pkb-1915"
+  },
+  "Bánh ú nước tro": {
+    "tag": "Ẩm thực · Đoan Ngọ",
+    "def": "Loại bánh gói từ gạo nếp ngâm nước tro thảo mộc, dẻo trong màu hổ phách, thường ăn vào Tết Đoan Ngọ (Mùng 5/5) để giải nhiệt.",
+    "sourceId": "pkb-1915"
+  },
+  "Bánh tét lá cẩm": {
+    "tag": "Ẩm thực · Nam Bộ",
+    "def": "Đặc sản Cần Thơ – Tây Nam Bộ gói bằng gạo nếp nhuộm màu tím tự nhiên từ lá cẩm, nhân đậu xanh, thịt mỡ và trứng muối.",
+    "sourceId": "pkb-1915"
+  },
+  "Bánh phu thê": {
+    "tag": "Ẩm thực · Cưới hỏi",
+    "def": "Loại bánh vuông bọc lá dong/lá dừa (nổi tiếng ở Đình Bảng và Huế) tượng trưng cho tình nghĩa vợ chồng son sắt, thủy chung.",
+    "sourceId": "pkb-1915"
+  },
+  "Bánh cốm": {
+    "tag": "Ẩm thực · Cưới hỏi",
+    "def": "Bánh truyền thống Hà Nội làm từ cốm non xào đường bọc nhân đậu xanh dừa nạo, là lễ vật quen thuộc trong mâm tráp ăn hỏi miền Bắc.",
+    "sourceId": "pkb-1915"
+  },
+  "Cốm Làng Vòng": {
+    "tag": "Làng nghề · Ẩm thực",
+    "def": "Thức quà mùa thu Hà Nội làm từ lúa nếp cái hoa vàng non rang giã thủ công, gói lá sen thơm dịu, biểu tượng tinh tế của đất kinh kỳ.",
+    "sourceId": "pkb-1915"
+  },
+  "Cây bẹo": {
+    "tag": "Văn hóa sông nước",
+    "def": "Cây sào tre cắm trước mũi ghe tại chợ nổi miền Tây treo đúng loại trái cây, nông sản đang bán để khách nhận diện từ xa.",
+    "sourceId": "pkb-1915"
+  },
+  "Múa Lân – Sư – Rồng": {
+    "tag": "Lễ hội · Nghệ thuật",
+    "def": "Nghệ thuật múa dân gian rộn ràng dịp Tết, Trung Thu và Khai trương, tượng trưng cho phúc lộc, thịnh vượng và xua tan điều xấu.",
+    "sourceId": "pkb-1915"
+  },
+  "Kéo co": {
+    "tag": "Di sản UNESCO · Lễ hội",
+    "def": "Nghi lễ và trò chơi dân gian cầu mùa (được UNESCO ghi danh năm 2015), nổi tiếng với kéo co ngồi đền Trấn Vũ và kéo co dây song.",
+    "sourceId": "pkb-1915"
+  },
+  "Đấu vật cổ truyền": {
+    "tag": "Lễ hội · Hội xuân",
+    "def": "Môn võ dân tộc thượng võ diễn ra tại sới vật đầu xuân (như vật Cầu, vật Liễu Đôi, vật làng Sình), đề cao mưu trí và lễ nghi xe đài.",
+    "sourceId": "pkb-1915"
+  },
+  "Xe đài": {
+    "tag": "Lễ hội · Đấu vật",
+    "def": "Màn múa nghi lễ uyển chuyển của đô vật trước khi vào keo đấu nhằm kính lễ Thành hoàng, chào khán giả và thể hiện tinh thần thượng võ.",
+    "sourceId": "pkb-1915"
+  },
+  "Trống đồng Đông Sơn": {
+    "tag": "Khảo cổ · Biểu tượng",
+    "def": "Kiệt tác luyện kim của cư dân Lạc Việt cổ, mặt trống khắc hình mặt trời nhiều tia, chim Lạc và cảnh sinh hoạt lễ hội sông nước.",
+    "sourceId": "pkb-1915"
+  },
+  "Bát âm": {
+    "tag": "Âm nhạc cổ truyền",
+    "def": "Dàn nhạc cụ cổ truyền phân theo 8 chất liệu phát âm (tơ, tre, đá, kim loại, da, đất nung, bầu, gỗ), dùng trong tế lễ và hội làng.",
+    "sourceId": "pkb-1915"
+  },
+  "Sân khấu Cải lương": {
+    "tag": "Nghệ thuật · Nam Bộ",
+    "def": "Loại hình kịch hát đặc sắc hình thành đầu thế kỷ XX tại Nam Bộ trên nền Đờn ca tài tử và bài Dạ cổ hoài lang – Vọng cổ.",
+    "sourceId": "pkb-1915"
+  },
+  "Vọng cổ": {
+    "tag": "Nghệ thuật · Nam Bộ",
+    "def": "Bài bản chủ lực của sân khấu Cải lương phát triển từ bản Dạ cổ hoài lang (nhạc sĩ Cao Văn Lầu), giàu chất trữ tình sâu lắng.",
+    "sourceId": "pkb-1915"
+  },
+  "Hát Bả Trạo": {
+    "tag": "Nghệ thuật · Miền biển",
+    "def": "Lối múa hát chèo cạn đặc trưng trong Lễ hội Cầu Ngư duyên hải miền Trung, ca ngợi ân đức Cá Ông và tinh thần vượt sóng của ngư dân.",
+    "sourceId": "bvhttdl-caungu"
+  },
+  "Múa Sạp": {
+    "tag": "Dân tộc · Tây Bắc",
+    "def": "Điệu múa cộng đồng rộn ràng của đồng bào Thái, Mường vùng Tây Bắc nhảy nhịp nhàng qua những thanh tre gõ rộn rã ngày xuân.",
+    "sourceId": "unesco-2021-xoe"
+  },
+  "Vẽ sáp ong": {
+    "tag": "Làng nghề · Dân tộc",
+    "def": "Kỹ thuật dùng bút đồng chấm sáp ong nóng vẽ hoa văn tinh xảo lên vải lanh trước khi nhuộm chàm của phụ nữ Mông và Dao Tiền.",
+    "sourceId": "pkb-1915"
+  },
+  "Têvôđa": {
+    "tag": "Dân tộc · Khmer",
+    "def": "Vị Chư Thiên cai quản năm mới theo truyền thống Tết Chôl Chnăm Thmây của đồng bào Khmer Nam Bộ.",
+    "sourceId": "ubdt-khmer"
+  },
+  "Palei": {
+    "tag": "Dân tộc · Chăm",
+    "def": "Đơn vị làng truyền thống của đồng bào Chăm, nơi lưu giữ nếp sống mẫu hệ, nghề gốm dệt và không gian tổ chức Lễ hội Katê.",
+    "sourceId": "pkb-1915"
+  },
+  "Trống Ghi-năng": {
+    "tag": "Âm nhạc · Dân tộc Chăm",
+    "def": "Cặp trống hai mặt chơi phối hợp cùng trống Paranưng và kèn Saranai, linh hồn âm nhạc trong Lễ hội Katê của người Chăm.",
+    "sourceId": "pkb-1915"
+  },
+  "Cồng chiêng Tây Nguyên": {
+    "tag": "Di sản UNESCO",
+    "def": "Không gian văn hóa gắn liền với mọi nghi lễ vòng đời và lễ hội cộng đồng của các dân tộc Tây Nguyên, được UNESCO ghi danh năm 2005.",
+    "sourceId": "unesco-2005"
+  },
+  "Rượu cần": {
+    "tag": "Dân tộc · Tây Nguyên",
+    "def": "Loại rượu ủ men lá tự nhiên trong ché gốm, thưởng thức chung bằng cần trúc cong biểu tượng cho tình đoàn kết và lòng hiếu khách núi rừng.",
+    "sourceId": "unesco-2005"
+  },
+  "Gốm hoa lam Chu Đậu": {
+    "tag": "Làng nghề · Di sản",
+    "def": "Dòng gốm mỹ nghệ trứ danh thế kỷ XIV–XVII tại Hải Dương với hoa văn vẽ tay màu xanh cô-ban thanh thoát dưới men trắng ngà.",
+    "sourceId": "pkb-1915"
+  },
+  "Áo tứ thân": {
+    "tag": "Trang phục · Bắc Bộ",
+    "def": "Trang phục truyền thống phụ nữ đồng bằng Bắc Bộ gồm 4 vạt áo (2 trước, 2 sau) mặc cùng yếm đào và thắt lưng lụa duyên dáng.",
+    "sourceId": "pkb-1915"
+  },
+  "Áo bà ba": {
+    "tag": "Trang phục · Nam Bộ",
+    "def": "Chiếc áo không cổ xẻ tà hai bên, hai túi trước giản dị mà duyên dáng, gắn liền với đời sống lao động sông nước của người Nam Bộ.",
+    "sourceId": "pkb-1915"
+  }
+};
+  Object.keys(extraG).forEach(function (k) { if (!gl[k]) gl[k] = extraG[k]; });
+})();
+
+
+/* === ĐỢT AR (v13.4.0): +6 ẢNH CẬN CẢNH DI SẢN (20 BỘ CẬN CẢNH · 140 ẢNH WEBP) === */
+(function () {
+  if (!window.NEPVIET_DATA) return;
+  var ex = window.NEPVIET_DATA.CUSTOM_EXTRA_PHOTOS || (window.NEPVIET_DATA.CUSTOM_EXTRA_PHOTOS = {});
+  var more = {
+  "tuc-mung-tho": [
+    {
+      "src": "./photos/mung-tho-tra-dao-can-canh.webp",
+      "caption": "Cận cảnh chén trà sen men ngọc nóng hổi, đĩa đào tiên trên khay sơn mài đỏ và dải gấm chữ Thọ trong lễ Mừng thọ đầu xuân",
+      "credit": "Ảnh cận cảnh biên tập Nếp Việt",
+      "regionTag": "Toàn quốc",
+      "isDetail": true
+    }
+  ],
+  "tet-doan-ngo": [
+    {
+      "src": "./photos/doan-ngo-ruou-nep-banh-tro-can-canh.webp",
+      "caption": "Mẹt tre sáng Tết Đoan Ngọ (Mùng 5/5) với rượu nếp cẩm, bánh gio chấm mật mía, vải thiều đỏ mọng và mận hậu tươi",
+      "credit": "Ảnh cận cảnh biên tập Nếp Việt",
+      "regionTag": "Bắc Bộ",
+      "isDetail": true
+    }
+  ],
+  "nghe-non-la-bai-tho-hue": [
+    {
+      "src": "./photos/non-la-bai-tho-hue-can-canh.webp",
+      "caption": "Đôi tay nghệ nhân xứ Huế chằm từng mũi chỉ mảnh hoàn thiện chiếc nón lá bài thơ với hình bóng chùa Thiên Mụ ẩn hiện dưới nắng nhẹ",
+      "credit": "Ảnh cận cảnh biên tập Nếp Việt",
+      "regionTag": "Trung Bộ",
+      "isDetail": true
+    }
+  ],
+  "com-lang-vong-ha-noi": [
+    {
+      "src": "./photos/com-lang-vong-la-sen-can-canh.webp",
+      "caption": "Gói cốm xanh ngọc Làng Vòng bọc lá sen tươi buộc rơm nếp vàng đặt cạnh nải chuối tiêu chín trứng cuốc mùa thu Hà Nội",
+      "credit": "Ảnh cận cảnh biên tập Nếp Việt",
+      "regionTag": "Bắc Bộ",
+      "isDetail": true
+    }
+  ],
+  "van-hoa-pho-viet-nam": [
+    {
+      "src": "./photos/pho-ha-noi-nuoc-dung-can-canh.webp",
+      "caption": "Cận cảnh bát phở bò truyền thống Hà Nội trong bát chiết yêu men lam với nước dùng trong vắt nghi ngút khói, hoa hồi và thanh quế thơm",
+      "credit": "Ảnh cận cảnh biên tập Nếp Việt",
+      "regionTag": "Bắc Bộ",
+      "isDetail": true
+    }
+  ],
+  "tet-trung-thu": [
+    {
+      "src": "./photos/trung-thu-den-ong-sao-banh-nuong-can-canh.webp",
+      "caption": "Mâm cỗ Trông Trăng Trung Thu với bánh nướng hoa văn cổ truyền, ấm trà sen gốm mộc và chiếc đèn ông sao giấy kính thắp nến ấm áp",
+      "credit": "Ảnh cận cảnh biên tập Nếp Việt",
+      "regionTag": "Toàn quốc",
+      "isDetail": true
+    }
+  ]
+};
+  Object.keys(more).forEach(function (k) { if (!ex[k]) ex[k] = more[k]; });
+})();
