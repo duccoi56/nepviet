@@ -2769,7 +2769,7 @@
 
       const SOLAR_TERMS_24 = [
         { name: 'Xuân phân', note: 'Ngày đêm dài bằng nhau, giữa mùa xuân', proverb: 'Xuân phân mưa bụi bay, cấy mạ kịp mùa ngay.' },
-        { name: 'Thanh minh', note: 'Trời trong sáng, tiết tảo mộ tổ tiên', proverb: 'Thanh minh trong tiết tháng ba, lễ là tảo mộ hội là đạp thanh.' },
+        { name: 'Thanh minh', note: 'Trời trong sáng, tiết tảo mộ tổ tiên', proverb: 'Thanh minh trong tiết tháng ba, lễ là tảo mộ hội là đạp thanh. (Nguyễn Du — Truyện Kiều)' },
         { name: 'Cốc vũ', note: 'Mưa rào nuôi dưỡng hạt giống', proverb: 'Tháng Ba mưa cốc vũ, đồng ruộng xanh mướt lúa.' },
         { name: 'Lập hạ', note: 'Bắt đầu mùa hè, dương khí vượng', proverb: 'Lập hạ nắng trải sân, ve ngân đón mùa gặt.' },
         { name: 'Tiểu mãn', note: 'Hạt lúa bắt đầu mẩy căng', proverb: 'Tiểu mãn mưa đầy đồng, nông gia mừng bội thu.' },
@@ -4130,7 +4130,7 @@
               return `<button type="button" data-season="${sf.id}" class="shrink-0 px-3 py-1.5 rounded-full text-[12.5px] font-medium transition" style="background: ${active ? 'var(--ios-tint)' : 'var(--ios-fill)'}; color: ${active ? '#FFFFFF' : 'var(--ios-label)'};">${sf.name}</button>`;
             }).join('')}
           </div>
-          <div class="feast-trigger-card" data-open-feast="tet-nguyen-dan" role="button" tabindex="0">
+          <div class="feast-trigger-card" data-open-feast-planner="1" data-feast-occ-id="tat-nien" role="button" tabindex="0">
             <span class="w-11 h-11 rounded-xl flex items-center justify-center shrink-0" style="background: var(--ios-tint-soft); color: var(--ios-tint);">
               <i data-lucide="utensils" class="w-5 h-5"></i>
             </span>
@@ -4444,7 +4444,7 @@
         </section>
       `;
 
-      // Đợt 2 + v13.5.0: Giải mã lễ vật & vật phẩm cốt lõi (hỗ trợ cả extra.offerings lẫn custom.offerings)
+      // Đợt 2 + v13.5.5: Giải mã lễ vật & vật phẩm cốt lõi (hỗ trợ cả extra.offerings lẫn custom.offerings)
       const hasExtraOfferings = Boolean(extra && extra.offerings && extra.offerings.length);
       const hasCustomOfferings = Boolean(!hasExtraOfferings && Array.isArray(custom.offerings) && custom.offerings.length);
       const offeringsHtml = hasExtraOfferings ? `
@@ -4767,7 +4767,7 @@
         </section>
       ` : '';
 
-      // Đợt H (v13.5.0): Ghi chú cá nhân / gia đình cho từng phong tục (lưu riêng trên máy)
+      // Đợt H (v13.5.5): Ghi chú cá nhân / gia đình cho từng phong tục (lưu riêng trên máy)
       const personalNoteText = (typeof window.__getCustomPersonalNote === 'function')
         ? window.__getCustomPersonalNote(custom.id)
         : '';
@@ -5977,7 +5977,7 @@
 
       applyTransform();
 
-      // Đợt I (v13.5.0): Focus & zoom directly to a searched province (34 new or 63 old)
+      // Đợt I (v13.5.5): Focus & zoom directly to a searched province (34 new or 63 old)
       window.__focusMapProvince = (provId, oldName, lonLat, infoText) => {
         if (lonLat && typeof vnMapViewState.project === 'function') {
           const [px, py] = vnMapViewState.project(lonLat);
@@ -6255,7 +6255,7 @@
 
 
     // =========================================================================
-    // GÓI C (v13.5.0): Global Command Palette (Cmd/Ctrl+K or /) & Mobile Swipes
+    // GÓI C (v13.5.5): Global Command Palette (Cmd/Ctrl+K or /) & Mobile Swipes
     // =========================================================================
     const cmdkBackdropEl = document.getElementById('cmdk-backdrop');
     const cmdkInputEl = document.getElementById('cmdk-input');
@@ -6854,7 +6854,8 @@
       { id: 'all', label: 'Tất cả' },
       { id: 'co-ban', label: 'Nền tảng' },
       { id: 'ba-mien', label: '3 miền' },
-      { id: 'di-san', label: 'Di sản & Thư tịch' }
+      { id: 'di-san', label: 'Di sản & Thư tịch' },
+      { id: 'nang-cao', label: 'Nâng cao & Tình huống' }
     ];
 
     const quizState = {
@@ -9193,31 +9194,64 @@
 
     function buildPersonalizedPrayerText(baseText) {
       const p = state.prayerProfile || loadPrayerProfile();
+      let body = String(baseText || '');
+      let replacedHost = false;
+      let replacedAddr = false;
+      let replacedHonoree = false;
+      let replacedDate = false;
+
+      let lunarDateStr = '';
+      let lunarYearStr = '';
+      let lunarLine = '';
+      try {
+        let dt = new Date();
+        if (p.ceremonyDate && /^\d{4}-\d{2}-\d{2}$/.test(p.ceremonyDate)) {
+          const pts = p.ceremonyDate.split('-').map(Number);
+          dt = new Date(pts[0], pts[1] - 1, pts[2]);
+        }
+        const lun = VNLunar.convertSolar2Lunar(dt.getDate(), dt.getMonth() + 1, dt.getFullYear(), 7);
+        if (lun && lun.day) {
+          const ccYear = VNLunar.getCanChiYear(lun.year);
+          lunarYearStr = ccYear;
+          lunarDateStr = `ngày ${lun.day} tháng ${lun.month}${lun.leap ? ' (nhuận)' : ''} năm ${ccYear} âm lịch`;
+          lunarLine = `Hôm nay là ${lunarDateStr}.`;
+        }
+      } catch (_) {}
+
+      if (lunarDateStr && /\[Ngày âm lịch\]/i.test(body)) {
+        body = body.replace(/\[Ngày âm lịch\]/gi, lunarDateStr);
+        replacedDate = true;
+      }
+      if (lunarYearStr && /\[Năm âm lịch\]/i.test(body)) {
+        body = body.replace(/\[Năm âm lịch\]/gi, lunarYearStr);
+        replacedDate = true;
+      }
+      if (p.hostName && /\[Họ tên tín chủ\]/i.test(body)) {
+        const hostFull = p.familyMembers ? `${p.hostName} (cùng gia quyến: ${p.familyMembers})` : p.hostName;
+        body = body.replace(/\[Họ tên tín chủ\]/gi, hostFull);
+        replacedHost = true;
+      }
+      if (p.address && /\[Địa chỉ cư ngụ\]/i.test(body)) {
+        body = body.replace(/\[Địa chỉ cư ngụ\]/gi, p.address);
+        replacedAddr = true;
+      }
+      if (p.honoree && /\[Tên gia tiên\]/i.test(body)) {
+        body = body.replace(/\[Tên gia tiên\]/gi, p.honoree);
+        replacedHonoree = true;
+      }
+
       let header = '';
       if (p.hostName || p.familyMembers || p.address || p.honoree || p.ceremonyDate) {
-        let lunarLine = '';
-        try {
-          let dt = new Date();
-          if (p.ceremonyDate && /^\d{4}-\d{2}-\d{2}$/.test(p.ceremonyDate)) {
-            const pts = p.ceremonyDate.split('-').map(Number);
-            dt = new Date(pts[0], pts[1] - 1, pts[2]);
-          }
-          const lun = VNLunar.convertSolar2Lunar(dt.getDate(), dt.getMonth() + 1, dt.getFullYear(), 7);
-          if (lun && lun.day) {
-            const ccYear = VNLunar.getCanChiYear(lun.year);
-            lunarLine = `Hôm nay là ngày ${lun.day} tháng ${lun.month}${lun.leap ? ' (nhuận)' : ''} năm ${ccYear} (Âm lịch).`;
-          }
-        } catch (_) {}
         const parts = [];
-        if (lunarLine) parts.push(lunarLine);
-        if (p.hostName) parts.push(`Tín chủ con là: ${p.hostName}.`);
-        if (p.familyMembers) parts.push(`Cùng toàn thể gia quyến: ${p.familyMembers}.`);
-        if (p.address) parts.push(`Ngụ tại: ${p.address}.`);
-        if (p.honoree) parts.push(`Thành tâm kính mời chân linh / gia tiên: ${p.honoree}.`);
-        header = parts.join(' ') + '\n\n';
+        if (lunarLine && !replacedDate) parts.push(lunarLine);
+        if (p.hostName && !replacedHost) parts.push(`Tín chủ con là: ${p.hostName}.`);
+        if (p.familyMembers && !replacedHost) parts.push(`Cùng toàn thể gia quyến: ${p.familyMembers}.`);
+        if (p.address && !replacedAddr) parts.push(`Ngụ tại: ${p.address}.`);
+        if (p.honoree && !replacedHonoree) parts.push(`Thành tâm kính mời chân linh / gia tiên: ${p.honoree}.`);
+        if (parts.length) header = parts.join(' ') + '\n\n';
       }
       const footer = p.wish ? `\n\nCúi xin chứng giám tâm nguyện: ${p.wish}.` : '';
-      return header + (baseText || '') + footer;
+      return header + body + footer;
     }
 
     function printPersonalizedPrayer(title, text) {
@@ -9240,7 +9274,7 @@
         <h1>${safeTitle}</h1>
         <div class="sub">Nếp Việt — Cẩm nang Phong tục & Gia lễ Việt Nam</div>
         <div class="body">${safeBody}</div>
-        <div class="foot">Biên soạn từ kho tư liệu Nếp Việt (v13.5.0)</div>
+        <div class="foot">Biên soạn từ kho tư liệu Nếp Việt (v13.5.5)</div>
         </body></html>`);
       w.document.close();
       setTimeout(() => { try { w.focus(); w.print(); } catch (_) {} }, 250);
@@ -9487,7 +9521,7 @@
     }
 
   
-    // === Đợt 16 (v6.4.1): Thẻ ghi nhớ 3D Flashcard (140 thuật ngữ) & Thử thách hằng ngày ===
+    // === Đợt 16 (v6.4.1): Thẻ ghi nhớ 3D Flashcard (200 thuật ngữ) & Thử thách hằng ngày ===
     const studyState = {
       mode: 'quiz', // 'quiz' | 'flashcard' | 'daily'
       fcDeck: 'glossary', // 'glossary' | 'proverbs'
@@ -9936,776 +9970,27 @@
 
   
     // =========================================================================
-    // ĐỢT C (v13.5.0): CHUYÊN MỤC MÂM CỖ & LỄ VẬT 3 MIỀN + CHECKLIST CHUẨN BỊ
+    // ĐỢT C (v13.5.5): CHUYÊN MỤC MÂM CỖ & LỄ VẬT 3 MIỀN + CHECKLIST CHUẨN BỊ
     // =========================================================================
-    const FEAST_GUIDES = [
-      {
-        id: 'tet-nguyen-dan',
-        title: 'Mâm cỗ Tết',
-        fullTitle: 'Mâm cỗ Tết Nguyên Đán truyền thống 3 miền',
-        timing: 'Chiều 30 (Tất niên) & Sáng mùng 1 Tết',
-        customId: 'tet-nguyen-dan',
-        intro: 'Mâm cỗ Tết phản ánh sản vật địa phương và triết lý âm dương ngũ hành trong ẩm thực cổ truyền: Bắc cầu kỳ chuẩn mực (4 bát 4 đĩa), Trung tinh tế mặn mà, Nam phóng khoáng ngọt thanh.',
-        regions: {
-          bac: {
-            label: 'Miền Bắc',
-            tag: '4 bát · 4 đĩa (hoặc 6 bát 6 đĩa)',
-            dishes: ['Bánh chưng xanh & dưa hành muối', 'Gà trống luộc lá chanh, xôi gấc đỏ', 'Giò lụa, giò thủ (giò xào), nem rán', 'Canh măng khô chân giò, canh bóng thả, miến nấu lòng gà, thịt đông'],
-            meaning: 'Biểu trưng cho bốn mùa xuân – hạ – thu – đông và sự đủ đầy, chuẩn mực gia phong đất Bắc.'
-          },
-          trung: {
-            label: 'Miền Trung',
-            tag: 'Tinh tế · Đậm đà · Gìn giữ lâu',
-            dishes: ['Bánh tét (hoặc bánh chưng), dưa món củ kiệu', 'Thịt heo ngâm nước mắm, nem chua, tré Huế', 'Gà bóp rau răm, chả bò, tôm chua thịt luộc', 'Canh khổ qua hoặc canh măng khô ninh xương'],
-            meaning: 'Đề cao sự chắt chiu, hài hòa ngũ vị chua – cay – mặn – ngọt và tính thanh lịch cung đình.'
-          },
-          nam: {
-            label: 'Miền Nam',
-            tag: 'Phóng khoáng · Cầu bình an',
-            dishes: ['Bánh tét nhân đậu thịt / chuối, củ kiệu tôm khô', 'Thịt kho hột vịt (thịt kho tàu nước dừa)', 'Canh khổ qua nhồi thịt, lạp xưởng, chả giò', 'Gỏi ngó sen tôm thịt, dưa giá hẹ'],
-            meaning: 'Món thịt kho vuông – trứng tròn tượng trưng trời đất hòa hợp; canh khổ qua gửi ước mong "khổ qua, phúc tới".'
-          }
-        },
-        taboos: [
-          'Tránh bày đồ ăn sống, đồ đã dùng dở hoặc bát đũa sứt mẻ lên bàn thờ gia tiên.',
-          'Không cần nấu quá nhiều gây lãng phí; cỗ vừa sức gia đình, nóng sốt và sạch sẽ mới là trọng lễ.'
-        ],
-        checklist: {
-          bac: ['Bánh chưng xanh & dưa hành', 'Gà trống ta luộc & lá chanh', 'Gạo nếp, gấc tươi nấu xôi', 'Giò lụa, giò xào & nem rán', 'Măng khô, miến dong, mộc nhĩ, nấm hương', 'Hương thơm, trầu cau, rượu trắng, trà sen'],
-          trung: ['Bánh tét & hũ dưa món củ kiệu', 'Thịt ba rọi ngâm mắm nhĩ', 'Nem chua, tré & chả bò', 'Gà luộc xé phay rau răm', 'Măng khô hoặc khổ qua nấu canh', 'Hương hoa cúc vàng, trầu cau têm sẵn'],
-          nam: ['Bánh tét & củ kiệu tôm khô', 'Thịt ba rọi, trứng vịt & nước dừa xiêm', 'Khổ qua tươi & thịt băm nhồi canh', 'Lạp xưởng, chả lụa, dưa giá', 'Hoa mai vàng / hoa vạn thọ tươi', 'Nhang trầm, trà nóng, rượu gạo']
-        }
-      },
-      {
-        id: 'ngu-qua-tet',
-        title: 'Mâm Ngũ quả',
-        fullTitle: 'Mâm Ngũ quả ngày Tết 3 miền',
-        timing: 'Bày trước giao thừa 30 Tết',
-        customId: 'tet-nguyen-dan',
-        intro: 'Năm loại quả tượng trưng cho Ngũ hành (Kim – Mộc – Thủy – Hỏa – Thổ) và năm điều phúc (Phú – Quý – Thọ – Khang – Ninh), biến hóa linh hoạt theo khí hậu và ngữ âm từng miền.',
-        regions: {
-          bac: {
-            label: 'Miền Bắc',
-            tag: 'Ngũ hành hài hòa sắc màu',
-            dishes: ['Nải chuối xanh (Hành Mộc — nâng đỡ)', 'Quả bưởi vàng hoặc phật thủ (Hành Thổ — trung tâm)', 'Quả hồng đỏ / ớt / quýt (Hành Hỏa)', 'Quả đào / lê trắng (Hành Kim)', 'Quả mận hoặc nho đen (Hành Thủy)'],
-            meaning: 'Nải chuối xanh xòe như bàn tay che chở bao bọc quả bưởi ở giữa, cầu sum vầy và che chở của tổ tiên.'
-          },
-          trung: {
-            label: 'Miền Trung',
-            tag: 'Thành tâm · Mộc mạc theo mùa',
-            dishes: ['Thanh long, chuối, mãng cầu, dứa (thơm)', 'Cam, quýt, dưa hấu ruột đỏ', 'Không quá câu nệ âm đọc, chọn quả tươi đẹp nhất của vùng đất miền Trung'],
-            meaning: 'Thể hiện tấm lòng chân chất, kính dâng những sản vật tinh túy nhất mà đất trời ban tặng.'
-          },
-          nam: {
-            label: 'Miền Nam',
-            tag: 'Cầu – Sung – Dừa – Đủ – Xoài',
-            dishes: ['Mãng cầu (Cầu)', 'Trái dừa xiêm (Vừa)', 'Đu đủ (Đủ)', 'Xoài cát (Xài)', 'Trái sung (Sung túc) kèm cặp dưa hấu đỏ'],
-            meaning: 'Đọc chệch theo phương ngữ Nam Bộ thành lời chúc "Cầu sung vừa đủ xài", mong năm mới no ấm.'
-          }
-        },
-        taboos: [
-          'Chọn quả còn tươi cuống, hơi ương để giữ đẹp suốt 3 ngày Tết; lau sạch bằng khăn ẩm thay vì rửa nước lã dễ úng.',
-          'Miền Nam thường tránh chuối ("chúi"), cam ("cam chịu"), lê ("lê lết") theo âm đọc — đây là nét thú vị ngôn ngữ vùng miền, không phải điều cấm kỵ cứng nhắc.'
-        ],
-        checklist: {
-          bac: ['1 nải chuối xanh quả đều, số lẻ', '1 quả bưởi vàng hoặc phật thủ thơm', 'Quýt / cam tươi còn lá', 'Táo đỏ / hồng chín tới', 'Khăn sạch lau khô vỏ quả'],
-          trung: ['Thanh long đỏ tươi tai xanh', 'Dưa hấu tròn hoặc dứa (thơm)', 'Cam, quýt, mãng cầu tươi', 'Đĩa mâm bồng sạch bày bàn thờ'],
-          nam: ['Mãng cầu xiêm / na', 'Dừa xiêm gọt gọn đẹp', 'Đu đủ mỏ vịt ương', 'Xoài cát vàng & chùm sung tươi', 'Cặp dưa hấu tròn chưng hai bên']
-        }
-      },
-      {
-        id: 'gia-tien-ngay-gio',
-        title: 'Cỗ Giỗ & Gia tiên',
-        fullTitle: 'Mâm cúng Gia tiên & Ngày Giỗ (Tiên thường – Chính kỵ)',
-        timing: 'Chiều hôm trước (Tiên thường) & Đúng ngày mất (Chính kỵ)',
-        customId: 'tho-cung-to-tien',
-        intro: 'Cỗ giỗ cốt ở lòng hiếu kính và sự sum họp con cháu. Nét nhân văn nhất của tục cúng giỗ Việt là luôn kèm những món sinh thời ông bà yêu thích.',
-        regions: {
-          bac: {
-            label: 'Miền Bắc',
-            tag: 'Trang trọng · Đủ món nước – món khô',
-            dishes: ['Xôi đỗ xanh hoặc xôi gấc, gà trống luộc', 'Nem rán, giò lụa, thịt đông hoặc thịt kho', 'Canh măng miến hoặc canh mọc nấm hương', 'Đĩa nộm/xào thập cẩm, cơm trắng và chén nước mắm cốt'],
-            meaning: 'Tái hiện bữa cơm gia đình trang trọng mời tiên tổ về thụ hưởng cùng con cháu.'
-          },
-          trung: {
-            label: 'Miền Trung',
-            tag: 'Đậm vị quê · Bánh lá cổ truyền',
-            dishes: ['Bánh ít lá gai, bánh chưng hoặc xôi đậu', 'Thịt heo luộc chấm mắm nêm / tôm chua', 'Ram cuốn, chả lụa, cá kho tộ đậm đà', 'Canh chua cá lóc hoặc canh mít non'],
-            meaning: 'Gìn giữ hương vị quê nhà mộc mạc, đậm nghĩa tình họ tộc.'
-          },
-          nam: {
-            label: 'Miền Nam',
-            tag: 'Đầm ấm · Tứ món truyền thống',
-            dishes: ['Thịt kho tàu hoặc cá lóc nướng trui', 'Gỏi ngó sen / gỏi gà xé phay, chả giò', 'Canh chua cá hoặc canh khổ qua hầm', 'Bánh tét, bánh ít trần và chè trôi nước'],
-            meaning: 'Đủ 4 nhóm món "hầm – xào – kho – gỏi", thể hiện sự hào sảng và hiếu khách Nam Bộ.'
-          }
-        },
-        taboos: [
-          'Đặt bát cơm úp đũa ngay ngắn, nước chấm tinh sạch; không nếm thử đồ ăn trước khi dâng cúng.',
-          'Ưu tiên các món thanh đạm, có thể làm cỗ chay hoàn toàn nếu gia đình hoặc người đã khuất theo nếp ăn chay.'
-        ],
-        checklist: {
-          bac: ['Gà luộc & xôi đỗ xanh/gấc', 'Giò lụa & nem rán', 'Canh măng miến & món xào', 'Cơm trắng, chén nước mắm nguyên chất', 'Hoa cúc vàng/trắng, trầu cau, trà rượu'],
-          trung: ['Bánh ít lá gai / xôi đậu', 'Thịt luộc & mắm nêm/tôm chua', 'Ram cuốn, cá kho & canh nóng', 'Trầu cau têm, hoa tươi, hương trầm'],
-          nam: ['Thịt kho / cá kho tộ', 'Gỏi ngó sen & chả giò', 'Canh hầm & cơm trắng', 'Bánh ít / chè tráng miệng', 'Trà nóng, hoa tươi, nhang thơm']
-        }
-      },
-      {
-        id: 'day-thang-thoi-noi',
-        title: 'Đầy tháng – Thôi nôi',
-        fullTitle: 'Mâm cúng Đầy tháng & Thôi nôi (Tạ ơn 12 Bà Mụ)',
-        timing: 'Đủ 1 tháng (Đầy tháng) & Đủ 1 năm âm lịch (Thôi nôi)',
-        customId: 'sinh-con-day-thang-thoi-noi',
-        intro: 'Nghi lễ tạ ơn 12 Bà Mụ (Thập nhị Mụ bà) và Đức Ông đã che chở mẹ tròn con vuông, đồng thời làm lễ "khai hoa" (bắt miếng) chúc phúc cho bé.',
-        regions: {
-          bac: {
-            label: 'Miền Bắc',
-            tag: '12 lễ nhỏ + 1 lễ lớn đồng bộ',
-            dishes: ['12 đĩa xôi nhỏ + 1 đĩa xôi lớn (xôi vò hoặc xôi gấc)', '12 chén chè hoa cau / chè đậu xanh + 1 tô lớn', '1 con gà luộc chéo cánh (cúng Đức Ông)', '12 miếng trầu têm cánh phượng + 1 quả cau nguyên'],
-            meaning: 'Con số 12 tương ứng 12 Bà Mụ chăm lo từng phần hình hài và nết ăn ngủ của trẻ.'
-          },
-          trung: {
-            label: 'Miền Trung',
-            tag: 'Gọn gàng · Trọng lễ khai hoa',
-            dishes: ['12 chén chè đậu xanh / chè kê + 1 tô lớn', '12 đĩa xôi nhỏ + 1 đĩa xôi lớn', 'Gà luộc nguyên con, mâm ngũ quả và hoa cát tường', 'Bộ đồ chơi / vật dụng tượng trưng (dịp Thôi nôi)'],
-            meaning: 'Cầu cho bé cứng cáp, sáng dạ và gửi gắm lời chúc tốt lành từ ông bà nội ngoại.'
-          },
-          nam: {
-            label: 'Miền Nam',
-            tag: 'Phân biệt chè bé trai / bé gái',
-            dishes: ['Bé trai: 12 chén chè đậu trắng + 1 tô lớn', 'Bé gái: 12 chén chè trôi nước + 1 tô lớn', '12 đĩa xôi gấc/xôi vò nhỏ + 1 đĩa lớn, gà luộc hoặc vịt luộc', 'Mâm "bốc đồ chọn nghề" (bút, sách, gương, lược, xôi...) khi Thôi nôi'],
-            meaning: 'Chè trôi nước chúc bé gái duyên dáng tròn đầy; chè đậu trắng chúc bé trai đỗ đạt, vững vàng.'
-          }
-        },
-        taboos: [
-          'Tính ngày cúng theo tục "gái lùi hai, trai lùi một" (âm lịch) hoặc đúng ngày sinh dương lịch tùy thuận tiện gia đình hiện đại.',
-          'Không đốt quá nhiều giấy tiền vàng mã trong phòng kín có trẻ sơ sinh để tránh khói ảnh hưởng hô hấp của bé.'
-        ],
-        checklist: {
-          bac: ['12 đĩa xôi nhỏ + 1 đĩa xôi lớn', '12 chén chè hoa cau + 1 tô lớn', '1 gà trống luộc chéo cánh', '12 miếng trầu têm cánh phượng', 'Hoa tươi, ngũ quả, 13 cây nến nhỏ'],
-          trung: ['12 đĩa xôi + 12 chén chè + 1 bộ lớn', '1 con gà luộc nguyên con', 'Hoa tươi, trái cây ngũ quả', 'Mâm vật dụng bốc thử (nếu là Thôi nôi)'],
-          nam: ['12 chén chè (đậu trắng/trôi nước) + 1 tô lớn', '12 đĩa xôi nhỏ + 1 đĩa lớn', 'Gà luộc chéo cánh & mâm ngũ quả', 'Trầu têm cánh phượng, hoa cát tường', 'Mâm đồ chọn nghề (nếu là Thôi nôi)']
-        }
-      },
-      {
-        id: 'ram-thang-bay',
-        title: 'Rằm tháng Bảy',
-        fullTitle: 'Mâm cúng Rằm tháng Bảy (Lễ Vu Lan & Xá tội vong nhân)',
-        timing: 'Từ mùng 2 đến chính Rằm 15/7 âm lịch',
-        customId: 'le-vu-lan-ram-thang-bay',
-        intro: 'Dịp lễ kết hợp hài hòa hai tầng ý nghĩa: tri ân cha mẹ, tổ tiên (lễ Vu Lan báo hiếu trong nhà) và lòng từ bi sẻ chia với chúng sinh không nơi nương tựa (lễ thí thực ngoài trời).',
-        regions: {
-          bac: {
-            label: 'Miền Bắc',
-            tag: '3 mâm rõ rệt: Phật · Gia tiên · Chúng sinh',
-            dishes: ['Mâm cúng Phật (chay): xôi trắng, chè sen, canh nấm, rau củ xào', 'Mâm Gia tiên (chay hoặc mặn): gà luộc, xôi, nem, canh măng', 'Mâm ngoài trời: cháo hoa loãng, bỏng ngô, khoai luộc, muối gạo'],
-            meaning: 'Phân tách rõ không gian thờ tự trong nhà và lòng bố thí bên ngoài sân.'
-          },
-          trung: {
-            label: 'Miền Trung',
-            tag: 'Ưu tiên cỗ chay thanh tịnh',
-            dishes: ['Các món chay Huế tinh tế: mít trộn chay, nem rán chay, canh nấm', 'Bánh nậm chay, bánh lọc chay, chè hạt sen', 'Cháo loãng, mía chặt khúc, bánh tráng cúng ngoài sân'],
-            meaning: 'Đề cao tinh thần thanh tịnh mùa Vu Lan báo hiếu và hạn chế sát sinh.'
-          },
-          nam: {
-            label: 'Miền Nam',
-            tag: 'Bình dị · Sẻ chia cộng đồng',
-            dishes: ['Mâm chay gia tiên: tàu hũ ky kho nấm, gỏi ngó sen chay, canh kiểm', 'Mâm cúng ngoài trời: cháo trắng loãng, muối gạo, mía, khoai lang luộc, bánh kẹo'],
-            meaning: 'Nhấn mạnh tinh thần "lá lành đùm lá rách", nhiều gia đình kết hợp phát quà thiện nguyện.'
-          }
-        },
-        taboos: [
-          'Mâm cúng chúng sinh (cô hồn) luôn đặt ngoài sân hoặc trước cửa, không đặt lên bàn thờ gia tiên trong nhà.',
-          'Khuyến khích cúng chay thanh tịnh và hạn chế tối đa đốt vàng mã cồng kềnh gây ô nhiễm.'
-        ],
-        checklist: {
-          bac: ['Hoa sen / hoa cúc vàng & ngũ quả', 'Mâm chay cúng Phật (xôi, chè, canh nấm)', 'Mâm cúng Gia tiên (chay hoặc mặn)', 'Cháo hoa loãng, bỏng ngô, muối gạo (cúng ngoài sân)'],
-          trung: ['Mâm cơm chay thanh đạm (mít trộn, canh nấm)', 'Chè hạt sen & hoa tươi', 'Cháo trắng, mía chặt khúc, muối gạo ngoài trời'],
-          nam: ['Mâm chay gia tiên (canh kiểm, đồ kho chay)', 'Cháo trắng loãng, khoai lang, mía, bánh kẹo', 'Hoa tươi, trái cây, nhang thơm']
-        }
-      },
-{
-      "id": "ong-tao",
-      "title": "Ông Công Ông Táo",
-      "fullTitle": "Mâm cúng tiễn Ông Công Ông Táo 3 miền (23 tháng Chạp)",
-      "timing": "Trước 12 giờ trưa ngày 23 tháng Chạp Âm lịch",
-      "customId": "ong-cong-ong-tao",
-      "intro": "Lễ tiễn Táo Quân về trời mang ý nghĩa tổng kết một năm giữ lửa gia đình. Dù mặn hay chay, điểm chung cả ba miền là sự ấm cúng, tươm tất và tránh phóng sinh gây ô nhiễm nguồn nước.",
-      "regions": {
-            "bac": {
-                  "label": "Miền Bắc",
-                  "tag": "Cá chép sống · Mũ hia · Xôi gấc",
-                  "dishes": [
-                        "3 con cá chép sống (phóng sinh sau lễ)",
-                        "Gà trống luộc ngậm hoa hồng hoặc chân giò luộc",
-                        "Xôi gấc đỏ, giò lụa, nem rán, canh mọc nấm hương",
-                        "Trầu cau, rượu trắng, hoa cúc, mũ áo Táo Quân tượng trưng"
-                  ],
-                  "meaning": "Cá chép đỏ tượng trưng phương tiện vượt Vũ Môn đưa Táo Quân về chầu Ngọc Hoàng."
-            },
-            "trung": {
-                  "label": "Miền Trung",
-                  "tag": "Ngựa giấy yên cương · Chè trôi · Cá thu/cá ngừ",
-                  "dishes": [
-                        "Ngựa giấy có yên cương (hoặc cá chép giấy)",
-                        "Mâm cơm mặn với thịt luộc, cá kho/rán, rau xào",
-                        "Xôi đậu, chè ngọt, trầu cau têm cánh phượng",
-                        "Hoa tươi, ngũ quả, nhang đèn đặt gọn tại bàn thờ"
-                  ],
-                  "meaning": "Người miền Trung chuộng ngựa giấy tượng trưng cho hành trình hanh thông, dâng lễ trang trọng."
-            },
-            "nam": {
-                  "label": "Miền Nam",
-                  "tag": "Cò bay ngựa chạy · Kẹo thèo lèo · Gọn nhẹ",
-                  "dishes": [
-                        "Đĩa kẹo mè xửng / thèo lèo (đậu phộng rang đường)",
-                        "Chè trôi nước hoặc xôi chè ngọt",
-                        "Bộ giấy 'cò bay ngựa chạy' tượng trưng",
-                        "Trái cây tươi, trà nóng, trầu cau, bình hoa vạn thọ"
-                  ],
-                  "meaning": "Dâng kẹo ngọt với ước mong Táo Quân tấu trình những điều êm đẹp, hòa thuận của gia đình."
-            }
-      },
-      "taboos": [
-            "Không thả túi nilon, tro hương hay vàng mã xuống sông hồ khi phóng sinh cá chép.",
-            "Cúng xong trước giờ Ngọ (12h trưa) ngày 23 tháng Chạp; không cần đốt quá nhiều vàng mã gây khói bụi."
-      ],
-      "checklist": {
-            "bac": [
-                  "3 con cá chép đỏ khỏe mạnh",
-                  "Gà luộc / giò lụa / xôi gấc",
-                  "Trầu cau, hoa cúc, trái cây tươi",
-                  "Rượu trắng, trà sen, hương thơm"
-            ],
-            "trung": [
-                  "Mâm cơm mặn hoặc xôi chè ngọt",
-                  "Hoa cúc vàng, trái cây tươi",
-                  "Trầu cau, rượu trà, hương đèn",
-                  "Giấy lễ tượng trưng gọn nhẹ"
-            ],
-            "nam": [
-                  "Đĩa kẹo thèo lèo (kẹo đậu phộng, mè)",
-                  "Chè trôi nước hoặc xôi đậu",
-                  "Hoa vạn thọ, trái cây tươi, trà nóng",
-                  "Nhang trầm, đèn cầy, trầu cau"
-            ]
-      }
-},
-{
-      "id": "giao-thua",
-      "title": "Cúng Giao thừa",
-      "fullTitle": "Mâm cúng Giao thừa Ngoài trời & Trong nhà 3 miền",
-      "timing": "Giờ Tý (23h–1h) đêm 30 (hoặc 29) tháng Chạp",
-      "customId": "tet-nguyen-dan",
-      "intro": "Lễ Trừ Tịch (Giao thừa) gồm lễ ngoài trời tiễn quan Hành Khiển năm cũ – đón quan năm mới và lễ trong nhà kính cáo Thổ Công, Gia tiên thời khắc chuyển giao đất trời.",
-      "regions": {
-            "bac": {
-                  "label": "Miền Bắc",
-                  "tag": "Gà trống hoa · Xôi gấc · Bánh chưng",
-                  "dishes": [
-                        "Gà trống tơ luộc (mào cờ, chân vàng) đặt mâm ngoài trời",
-                        "Bánh chưng xanh bóc sẵn, đĩa xôi gấc đỏ, giò lụa",
-                        "Mũ cánh chuồn tượng trưng quan Hành Khiển",
-                        "Rượu trắng, trà nóng, trầu cau, đĩa muối gạo"
-                  ],
-                  "meaning": "Tiếng gà gáy gọi bình minh đầu năm mới, xua tan điều cũ và đón sinh khí cát tường."
-            },
-            "trung": {
-                  "label": "Miền Trung",
-                  "tag": "Thủ lợn / Gà luộc · Bánh tét · Mứt gừng",
-                  "dishes": [
-                        "Gà luộc hoặc thủ lợn luộc chín, bánh tét cắt khoanh",
-                        "Mứt gừng cay ấm, hạt dưa, trà Huế nóng",
-                        "Mâm ngũ quả, hoa cúc vàng, trầu cau",
-                        "Chén muối gạo và 3 chung rượu nhỏ"
-                  ],
-                  "meaning": "Hài hòa giữa lễ tiễn năm cũ ngoài sân và nén hương trầm ấm áp mời ông bà về đón Tết."
-            },
-            "nam": {
-                  "label": "Miền Nam",
-                  "tag": "Thịt kho · Bánh tét · Trái dừa tươi",
-                  "dishes": [
-                        "Gà luộc (hoặc đầu heo/thịt luộc) đặt bàn ngoài sân",
-                        "Bánh tét, củ kiệu, mâm ngũ quả cầu – dừa – đủ – xài",
-                        "Trái dừa tươi chặt sẵn, đĩa mứt dừa, trà nóng",
-                        "Bình hoa mai / vạn thọ, cặp đèn cầy đỏ, muối gạo"
-                  ],
-                  "meaning": "Mời thần linh và tổ tiên chứng giám thời khắc năm mới tròn đầy, mát lành như nước dừa xiêm."
-            }
-      },
-      "taboos": [
-            "Đặt mâm cúng ngoài trời ở nơi sạch sẽ, vững chắc (sân, ban công), tránh nơi ẩm thấp hoặc chắn lối đi.",
-            "Cẩn trọng an toàn lửa nến, hương thơm trong đêm khuya; không rải muối gạo gây trơn trượt hành lang chung cư."
-      ],
-      "checklist": {
-            "bac": [
-                  "Gà trống luộc & xôi gấc đỏ",
-                  "Bánh chưng, giò lụa",
-                  "Trầu cau, rượu trắng, trà sen",
-                  "Đĩa muối gạo, hoa tươi, đèn nến"
-            ],
-            "trung": [
-                  "Gà luộc / thịt luộc & bánh tét",
-                  "Mứt gừng, trà nóng, rượu gạo",
-                  "Hoa cúc vàng, trái cây ngũ quả",
-                  "Trầu cau, hương trầm, muối gạo"
-            ],
-            "nam": [
-                  "Gà luộc & bánh tét",
-                  "Trái dừa tươi, mứt Tết, ngũ quả",
-                  "Hoa mai / vạn thọ, cặp đèn cầy",
-                  "Trà nóng, rượu, trầu cau, muối gạo"
-            ]
-      }
-},
-{
-      "id": "cuoi-hoi",
-      "title": "Tráp Ăn hỏi",
-      "fullTitle": "Tráp Ăn hỏi & Mâm lễ Cưới hỏi truyền thống 3 miền",
-      "timing": "Ngày lành lễ Đính hôn (Ăn hỏi) & Vu quy – Tân hôn",
-      "customId": "cuoi-hoi-truyen-thong",
-      "intro": "Sính lễ ăn hỏi là sự gửi gắm lòng trân trọng của nhà trai dành cho công ơn sinh thành của nhà gái. Miền Bắc chuộng số tráp lẻ (5–7–9), miền Nam chuộng số chẵn (6–8) tượng trưng có đôi có cặp.",
-      "regions": {
-            "bac": {
-                  "label": "Miền Bắc",
-                  "tag": "Số tráp lẻ (5, 7, 9) · Bánh cốm – Phu thê",
-                  "dishes": [
-                        "Tráp trầu cau tươi (buồng cau xanh đẹp, lá trầu)",
-                        "Tráp rượu – thuốc lá & tráp chè Thái Nguyên – mứt hạt sen",
-                        "Tráp bánh cốm (Hàng Than) & tráp bánh phu thê (Đình Bảng)",
-                        "Tráp lợn sữa quay (hoặc xôi gấc đỗ xanh) & tráp hoa quả rồng phượng"
-                  ],
-                  "meaning": "Số tráp lẻ nhưng lễ vật bên trong luôn xếp đôi chẵn, gửi gắm mong ước sinh sôi phát triển."
-            },
-            "trung": {
-                  "label": "Miền Trung",
-                  "tag": "Gọn gàng chuẩn mực · Cặp đèn long phụng",
-                  "dishes": [
-                        "Mâm trầu cau têm cánh phượng & cặp đèn cầy long phụng",
-                        "Mâm trà rượu truyền thống & bánh phu thê / bánh in",
-                        "Mâm nem chả, xôi gấc hoặc heo quay nhỏ",
-                        "Mâm ngũ quả tươi & lễ đen (tiền nạp tài) đặt trang trọng"
-                  ],
-                  "meaning": "Coi trọng lễ nghĩa chân thành, giản dị mà tươm tất, đặc biệt không thể thiếu cặp nến long phụng."
-            },
-            "nam": {
-                  "label": "Miền Nam",
-                  "tag": "Số mâm chẵn (6, 8) · Bánh kem – Đôi đèn lớn",
-                  "dishes": [
-                        "Mâm trầu cau & mâm trà rượu + cặp đèn cầy lớn",
-                        "Mâm bánh phu thê / bánh pía & mâm xôi gấc hình tim",
-                        "Mâm trái cây ngũ quả kết đẹp & mâm heo quay / gà luộc",
-                        "Khay rượu trầu mở lời và hộp nữ trang sính lễ"
-                  ],
-                  "meaning": "Số mâm chẵn tượng trưng song hỷ lâm môn, đôi lứa xứng đôi hòa hợp trọn đời."
-            }
-      },
-      "taboos": [
-            "Tránh dùng hoa héo, trái cây dập nát hoặc chọn số lượng lễ vật bên trong tráp lẻ loi không cân xứng.",
-            "Hai họ nên thống nhất trước số lượng tráp và phong tục lại quả để buổi lễ diễn ra vui vẻ, nhẹ nhàng."
-      ],
-      "checklist": {
-            "bac": [
-                  "Buồng cau tươi & lá trầu xanh",
-                  "Bánh cốm & bánh phu thê",
-                  "Chè sen, rượu vang/rượu nếp, mứt sen",
-                  "Xôi gấc, hoa quả tươi & lễ nạp tài"
-            ],
-            "trung": [
-                  "Trầu cau & cặp đèn cầy long phụng",
-                  "Trà, rượu & bánh phu thê",
-                  "Nem chả / xôi gấc & trái cây tươi",
-                  "Phong bì lễ nạp tài trang trọng"
-            ],
-            "nam": [
-                  "Trầu cau & cặp đèn cầy lớn",
-                  "Trà rượu & bánh phu thê / bánh kem",
-                  "Xôi gấc, gà luộc / heo quay",
-                  "Mâm trái cây tươi & sính lễ nữ trang"
-            ]
-      }
-},
-{
-      "id": "dong-tho-nhap-trach",
-      "title": "Động thổ – Nhập trạch",
-      "fullTitle": "Mâm cúng Động thổ & Nhập trạch (Về nhà mới) 3 miền",
-      "timing": "Giờ hoàng đạo ngày khởi công hoặc ngày dọn vào nhà mới",
-      "customId": "dong-tho-nhap-trach",
-      "intro": "Nghi lễ kính cáo Thổ Công, Long Mạch khi dựng nhà và rước gia tiên vào tổ ấm mới, cầu cho công trình bình an và gia đạo an cư lạc nghiệp.",
-      "regions": {
-            "bac": {
-                  "label": "Miền Bắc",
-                  "tag": "Bộ tam sên · Gà luộc · Xôi đỗ xanh",
-                  "dishes": [
-                        "Gà trống luộc nguyên con, đĩa xôi đỗ xanh hoặc xôi gấc",
-                        "Bộ tam sên (thịt luộc, trứng luộc, tôm/cua luộc) khi động thổ",
-                        "Mâm ngũ quả, hoa cúc/hoa hồng đỏ, trầu cau 3 lá 3 quả",
-                        "Đĩa muối gạo, 3 chén nước, 3 chén rượu, ấm trà nóng mới pha"
-                  ],
-                  "meaning": "Đun ấm nước sôi và bật bếp lửa đầu tiên khi nhập trạch tượng trưng cho sinh khí ấm áp lan tỏa."
-            },
-            "trung": {
-                  "label": "Miền Trung",
-                  "tag": "Xôi gà · Chè đậu · Trà rượu trang nghiêm",
-                  "dishes": [
-                        "Gà luộc, đĩa xôi trắng/xôi gấc, bát chè đậu xanh",
-                        "Mâm ngũ quả, bình hoa tươi, trầu cau têm sẵn",
-                        "Đĩa muối gạo, rượu trắng, trà nóng, 3 chén nước sạch",
-                        "Bếp than hoặc bếp mới bật lửa nấu nước pha trà dâng lễ"
-                  ],
-                  "meaning": "Giữ nếp lễ nghi cẩn trọng, mong mảnh đất hiền hòa che chở cho gia đình nhiều thế hệ."
-            },
-            "nam": {
-                  "label": "Miền Nam",
-                  "tag": "Heo quay / Gà luộc · 3 hũ Muối – Gạo – Nước",
-                  "dishes": [
-                        "Gà luộc hoặc đĩa heo quay bánh hỏi, xôi đậu/xôi gấc",
-                        "3 hũ nhỏ đựng muối, gạo, nước sạch mang vào nhà đầu tiên",
-                        "Mâm ngũ quả tươi, bình hoa đồng tiền/cúc, trầu cau",
-                        "Bếp nấu nước sôi pha trà, rượu trắng, nhang đèn"
-                  ],
-                  "meaning": "Ba hũ muối – gạo – nước tượng trưng cho cuộc sống đủ đầy, no ấm dài lâu trong ngôi nhà mới."
-            }
-      },
-      "taboos": [
-            "Tránh tranh cãi, làm vỡ đồ đạc hoặc để nhà tối om, lạnh lẽo trong ngày đầu nhập trạch.",
-            "Cẩn thận an toàn điện và phòng cháy khi bật bếp, thắp hương tại công trình hoặc căn hộ chung cư."
-      ],
-      "checklist": {
-            "bac": [
-                  "Gà trống luộc & đĩa xôi gấc/đỗ xanh",
-                  "Bộ tam sên (thịt, trứng, tôm luộc)",
-                  "Ngũ quả, hoa tươi, trầu cau",
-                  "Muối gạo, rượu, trà nóng, hương nến"
-            ],
-            "trung": [
-                  "Gà luộc, xôi & chè đậu xanh",
-                  "Hoa cúc tươi, mâm ngũ quả, trầu cau",
-                  "Rượu trắng, trà nóng, muối gạo",
-                  "Nhang trầm, đèn cầy, bật lửa bếp mới"
-            ],
-            "nam": [
-                  "Gà luộc hoặc heo quay & xôi",
-                  "3 hũ muối – gạo – nước sạch",
-                  "Ngũ quả, hoa tươi, trầu cau",
-                  "Ấm đun nước pha trà, rượu, nhang đèn"
-            ]
-      }
-},
-{
-      "id": "khai-truong",
-      "title": "Cúng Khai trương",
-      "fullTitle": "Mâm cúng Khai trương & Mở hàng đầu năm 3 miền",
-      "timing": "Buổi sáng giờ đẹp ngày mở cửa hàng hoặc đầu xuân (mùng 4–10)",
-      "customId": "tuc-khai-truong-mo-hang",
-      "intro": "Lễ kính cáo Thổ Địa, Thần Tài cai quản khu vực kinh doanh, gửi gắm mong ước buôn may bán đắt, gặp đối tác thiện lành và giữ trọn chữ tín suốt năm.",
-      "regions": {
-            "bac": {
-                  "label": "Miền Bắc",
-                  "tag": "Gà luộc · Xôi gấc đỏ · Hoa đồng tiền",
-                  "dishes": [
-                        "Gà trống luộc nguyên con, đĩa xôi gấc đỏ lấy may",
-                        "Mâm ngũ quả tươi, lọ hoa đồng tiền hoặc hoa cúc vàng",
-                        "3 đĩa chè/xôi nhỏ, trầu cau, đĩa muối gạo",
-                        "3 chén nước, 3 chén trà, 3 chén rượu, cặp nến đỏ"
-                  ],
-                  "meaning": "Sắc đỏ của xôi gấc và hoa đồng tiền tượng trưng cho khởi đầu rực rỡ, hanh thông."
-            },
-            "trung": {
-                  "label": "Miền Trung",
-                  "tag": "Xôi chè · Gà luộc / Heo quay · Gọn gàng",
-                  "dishes": [
-                        "Gà luộc hoặc đĩa heo quay, bánh hỏi, xôi đậu",
-                        "3 chén chè đậu ván / chè trôi nước ngọt lành",
-                        "Mâm ngũ quả, hoa cúc tươi, trầu cau têm sẵn",
-                        "Trà nóng, rượu trắng, muối gạo, hương đèn"
-                  ],
-                  "meaning": "Kết hợp vị ngọt chè truyền thống với mâm lễ tươm tất cầu công việc êm xuôi, bền vững."
-            },
-            "nam": {
-                  "label": "Miền Nam",
-                  "tag": "Heo quay · Bộ tam sên · Xôi chè",
-                  "dishes": [
-                        "Heo sữa quay (hoặc đĩa thịt heo quay bánh hỏi) & bộ tam sên",
-                        "3 chén chè trôi nước, 3 đĩa xôi gấc/đậu xanh",
-                        "Mâm ngũ quả (mãng cầu, dừa, đu đủ, xoài, sung), hoa đồng tiền",
-                        "3 ly trà, 3 ly rượu, 3 ly nước, cặp đèn cầy đỏ, muối gạo"
-                  ],
-                  "meaning": "Chè trôi nước mang lời chúc mọi việc 'trôi chảy', bộ tam sên thể hiện sự chu toàn lễ nghĩa."
-            }
-      },
-      "taboos": [
-            "Không đốt vàng mã tràn lan trên vỉa hè gây mất mỹ quan và nguy cơ cháy nổ nơi phố thị.",
-            "Giữ lời nói vui vẻ, niềm nở với khách mở hàng đầu tiên; không nặng nề chuyện trả giá gây căng thẳng."
-      ],
-      "checklist": {
-            "bac": [
-                  "Gà trống luộc & đĩa xôi gấc đỏ",
-                  "Hoa đồng tiền / cúc vàng & ngũ quả",
-                  "Trầu cau, đĩa muối gạo, nến đỏ",
-                  "Trà, rượu, nước sạch, hương thơm"
-            ],
-            "trung": [
-                  "Gà luộc / heo quay & đĩa xôi",
-                  "3 chén chè ngọt truyền thống",
-                  "Hoa tươi, trái cây ngũ quả, trầu cau",
-                  "Trà nóng, rượu, muối gạo, nhang đèn"
-            ],
-            "nam": [
-                  "Heo quay bánh hỏi & bộ tam sên",
-                  "3 chén chè trôi nước & 3 đĩa xôi",
-                  "Ngũ quả, hoa đồng tiền, trầu cau",
-                  "Trà, rượu, đèn cầy đỏ, muối gạo"
-            ]
-      }
-}
-    ];
-
-    const feastState = {
-      activeId: 'tet-nguyen-dan',
-      activeRegion: 'bac',
-      checks: (function(){ try { return JSON.parse(localStorage.getItem('nepviet_feast_checks') || '{}'); } catch(_) { return {}; } })()
-    };
-
-    function saveFeastChecks() {
-      try { localStorage.setItem('nepviet_feast_checks', JSON.stringify(feastState.checks)); } catch (_) {}
-    }
-
+    // Đợt AX (v13.5.5): Hợp nhất hoàn toàn sang Trợ lý Mâm cỗ 3 Miền (js/nepviet-feast.js), gỡ bỏ ~740 dòng mã thừa FEAST_GUIDES cũ
     function openFeastModal(feastId) {
-      if (feastId && FEAST_GUIDES.some(f => f.id === feastId)) {
-        feastState.activeId = feastId;
+      if (typeof window.openFeastPlanner === 'function') {
+        const legacyMap = {
+          'tet-nguyen-dan': 'tat-nien',
+          'gio-to-gia-tien': 'gio-to-gia-tien',
+          'day-thang-thoi-noi': 'day-thang-thoi-noi',
+          'le-vu-lan-ram-thang-bay': 'le-vu-lan-ram-thang-bay',
+          'ong-cong-ong-tao': 'ong-cong-ong-tao',
+          'cuoi-hoi': 'cuoi-hoi'
+        };
+        window.openFeastPlanner(legacyMap[feastId] || feastId || 'tat-nien');
       }
-      const bd = document.getElementById('feast-backdrop');
-      if (!bd) return;
-      renderFeastModal();
-      bd.classList.add('open');
-      if (typeof lucide !== 'undefined' && lucide.createIcons) lucide.createIcons();
     }
+    window.openFeastModal = openFeastModal;
 
-    function closeFeastModal() {
-      const bd = document.getElementById('feast-backdrop');
-      if (bd) bd.classList.remove('open');
-    }
-
-    const FEAST_CUSTOM_KEY = 'nepviet_feast_custom_items_v1';
-    function loadFeastCustomItems() {
-      try {
-        const raw = localStorage.getItem(FEAST_CUSTOM_KEY);
-        const obj = raw ? JSON.parse(raw) : {};
-        return (obj && typeof obj === 'object') ? obj : {};
-      } catch (_) { return {}; }
-    }
-    function saveFeastCustomItems(map) {
-      try { localStorage.setItem(FEAST_CUSTOM_KEY, JSON.stringify(map)); } catch (_) {}
-    }
-
-    function renderFeastModal() {
-      const tabsEl = document.getElementById('feast-tabs');
-      const bodyEl = document.getElementById('feast-body');
-      if (!tabsEl || !bodyEl) return;
-
-      const guide = FEAST_GUIDES.find(f => f.id === feastState.activeId) || FEAST_GUIDES[0];
-      tabsEl.innerHTML = FEAST_GUIDES.map(f => `
-        <button type="button" class="feast-tab-pill ${f.id === guide.id ? 'active' : ''}" data-feast-tab="${f.id}">${f.title}</button>
-      `).join('');
-
-      const regKeys = ['bac', 'trung', 'nam'];
-      const activeItems = guide.checklist[feastState.activeRegion] || [];
-      const customKey = `${guide.id}_${feastState.activeRegion}`;
-      const customMap = loadFeastCustomItems();
-      const customItems = Array.isArray(customMap[customKey]) ? customMap[customKey] : [];
-      const baseDone = activeItems.filter((_, idx) => !!feastState.checks[`${guide.id}_${feastState.activeRegion}_${idx}`]).length;
-      const customDone = customItems.filter((ci) => !!feastState.checks[`${customKey}_c_${ci.id}`]).length;
-      const doneCount = baseDone + customDone;
-      const totalItemsCount = activeItems.length + customItems.length;
-
-      bodyEl.innerHTML = `
-        <div>
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <h3 class="editorial-serif text-[18px] font-semibold">${guide.fullTitle}</h3>
-            <span class="text-[11.5px] px-2.5 py-0.5 rounded-full font-medium" style="background: var(--ios-tint-soft); color: var(--ios-tint);">${guide.timing}</span>
-          </div>
-          <p class="text-[13px] leading-relaxed mt-1.5" style="color: var(--ios-secondary);">${guide.intro}</p>
-        </div>
-
-        <div>
-          <div class="text-[12px] font-semibold mb-2" style="color: var(--ios-secondary);">Đối chiếu 3 miền Bắc – Trung – Nam (chạm thẻ miền để lọc danh sách đi chợ)</div>
-          <div class="feast-region-grid">
-            ${regKeys.map(rk => {
-              const r = guide.regions[rk];
-              const isSel = feastState.activeRegion === rk;
-              return `
-                <div class="feast-region-card ${isSel ? 'is-selected' : ''}" data-feast-region="${rk}" style="cursor:pointer;">
-                  <div class="flex items-center justify-between gap-1.5">
-                    <span class="text-[14px] font-bold" style="color: ${isSel ? 'var(--ios-tint)' : 'var(--ios-label)'};">${r.label}</span>
-                    <span class="text-[10.5px] font-medium" style="color: var(--ios-jade);">${r.tag}</span>
-                  </div>
-                  <ul class="text-[12.5px] leading-relaxed space-y-1 pl-4 m-0 list-disc" style="color: var(--ios-label);">
-                    ${r.dishes.map(d => `<li>${d}</li>`).join('')}
-                  </ul>
-                  <div class="text-[11.5px] pt-2 mt-auto leading-snug" style="border-top: 0.5px solid var(--ios-separator); color: var(--ios-secondary);">${r.meaning}</div>
-                </div>
-              `;
-            }).join('')}
-          </div>
-        </div>
-
-        <div class="p-3.5 rounded-xl" style="background: var(--ios-amber-soft); border: 0.5px solid var(--ios-separator);">
-          <div class="text-[12.5px] font-semibold mb-1.5" style="color: var(--ios-amber);">Lưu ý &amp; Kiêng kỵ thực tế</div>
-          <ul class="text-[12.5px] leading-relaxed space-y-1 pl-4 m-0 list-disc" style="color: var(--ios-label);">
-            ${guide.taboos.map(t => `<li>${t}</li>`).join('')}
-          </ul>
-        </div>
-
-        <div>
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-            <div>
-              <div class="text-[13.5px] font-semibold">Checklist chuẩn bị (${guide.regions[feastState.activeRegion].label})</div>
-              <div class="text-[11.5px]" style="color: var(--ios-secondary);">Đã chuẩn bị ${doneCount}/${totalItemsCount} mục</div>
-            </div>
-            <div class="flex items-center gap-1.5">
-              <button type="button" id="btn-feast-copy" class="px-2.5 py-1.5 rounded-lg text-[11.5px] font-semibold flex items-center gap-1" style="background: var(--ios-fill); color: var(--ios-label);">
-                <i data-lucide="copy" class="w-3.5 h-3.5"></i><span>Sao chép</span>
-              </button>
-              <button type="button" id="btn-feast-reset" class="px-2.5 py-1.5 rounded-lg text-[11.5px] font-semibold flex items-center gap-1" style="background: var(--ios-fill); color: var(--ios-secondary);">
-                <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i><span>Đặt lại</span>
-              </button>
-              <button type="button" id="btn-feast-open-custom" data-open-custom="${guide.customId}" class="px-2.5 py-1.5 rounded-lg text-[11.5px] font-semibold text-white" style="background: var(--ios-tint);">
-                Đọc bài gốc
-              </button>
-            </div>
-          </div>
-          <div class="space-y-1.5">
-            ${activeItems.map((item, idx) => {
-              const key = `${guide.id}_${feastState.activeRegion}_${idx}`;
-              const checked = !!feastState.checks[key];
-              return `
-                <div class="feast-check-item ${checked ? 'is-done' : ''}" data-feast-check="${key}">
-                  <span class="feast-check-box">${checked ? '<i data-lucide="check" class="w-3 h-3"></i>' : ''}</span>
-                  <span class="flex-1">${item}</span>
-                </div>
-              `;
-            }).join('')}
-            ${customItems.map((ci) => {
-              const cKey = `${customKey}_c_${ci.id}`;
-              const checked = !!feastState.checks[cKey];
-              return `
-                <div class="feast-check-item ${checked ? 'is-done' : ''}" data-feast-check="${cKey}">
-                  <span class="feast-check-box">${checked ? '<i data-lucide="check" class="w-3 h-3"></i>' : ''}</span>
-                  <span class="flex-1">${escapeHtml(ci.text)} <span class="text-[10.5px] font-semibold" style="color: var(--ios-jade);">(Tự thêm)</span></span>
-                  <button type="button" class="feast-custom-del-btn" data-feast-del-custom="${ci.id}" aria-label="Xóa mục tự thêm">
-                    <i data-lucide="x" class="w-3.5 h-3.5"></i>
-                  </button>
-                </div>
-              `;
-            }).join('')}
-          </div>
-          <form id="feast-custom-add-form" class="feast-custom-add-row">
-            <input id="feast-custom-input" type="text" maxlength="90" placeholder="Thêm món hoặc lễ vật riêng của gia đình..." class="feast-custom-input" />
-            <button type="submit" id="btn-feast-add-custom" class="feast-custom-add-btn">Thêm món</button>
-          </form>
-        </div>
-      `;
-      if (typeof lucide !== 'undefined' && lucide.createIcons) lucide.createIcons();
-    }
-
-    (function initFeastEvents() {
-      const bd = document.getElementById('feast-backdrop');
-      if (!bd) return;
-      bd.addEventListener('submit', (e) => {
-        if (e.target && e.target.id === 'feast-custom-add-form') {
-          e.preventDefault();
-          const inp = document.getElementById('feast-custom-input');
-          const txt = inp ? inp.value.trim() : '';
-          if (!txt) return;
-          const ck = `${feastState.activeId}_${feastState.activeRegion}`;
-          const map = loadFeastCustomItems();
-          const arr = Array.isArray(map[ck]) ? map[ck] : [];
-          arr.push({ id: String(Date.now()), text: txt });
-          map[ck] = arr;
-          saveFeastCustomItems(map);
-          renderFeastModal();
-          showToast('Đã thêm món vào checklist mâm cỗ');
-        }
-      });
-      bd.addEventListener('click', (e) => {
-        if (e.target === bd || e.target.closest('#btn-close-feast')) {
-          closeFeastModal();
-          return;
-        }
-        const tabBtn = e.target.closest('[data-feast-tab]');
-        if (tabBtn) {
-          feastState.activeId = tabBtn.dataset.feastTab;
-          renderFeastModal();
-          return;
-        }
-        const regCard = e.target.closest('[data-feast-region]');
-        if (regCard) {
-          feastState.activeRegion = regCard.dataset.feastRegion;
-          renderFeastModal();
-          return;
-        }
-        const delBtn = e.target.closest('[data-feast-del-custom]');
-        if (delBtn) {
-          e.stopPropagation();
-          const delId = delBtn.dataset.feastDelCustom;
-          const ck = `${feastState.activeId}_${feastState.activeRegion}`;
-          const map = loadFeastCustomItems();
-          map[ck] = (map[ck] || []).filter(x => String(x.id) !== String(delId));
-          saveFeastCustomItems(map);
-          delete feastState.checks[`${ck}_c_${delId}`];
-          saveFeastChecks();
-          renderFeastModal();
-          return;
-        }
-        const chk = e.target.closest('[data-feast-check]');
-        if (chk) {
-          const k = chk.dataset.feastCheck;
-          feastState.checks[k] = !feastState.checks[k];
-          saveFeastChecks();
-          renderFeastModal();
-          return;
-        }
-        if (e.target.closest('#btn-feast-copy')) {
-          const g = FEAST_GUIDES.find(f => f.id === feastState.activeId) || FEAST_GUIDES[0];
-          const items = g.checklist[feastState.activeRegion] || [];
-          const ck = `${g.id}_${feastState.activeRegion}`;
-          const customItems = (loadFeastCustomItems()[ck] || []);
-          const lines = [
-            ...items.map((it, i) => `${feastState.checks[`${ck}_${i}`] ? '[x]' : '[ ]'} ${it}`),
-            ...customItems.map(ci => `${feastState.checks[`${ck}_c_${ci.id}`] ? '[x]' : '[ ]'} ${ci.text} (Tự thêm)`)
-          ];
-          const txt = `${g.fullTitle} (${g.regions[feastState.activeRegion].label})\n` + lines.join('\n');
-          copyTextSafe(txt, 'Đã sao chép danh sách chuẩn bị mâm cỗ');
-          return;
-        }
-        if (e.target.closest('#btn-feast-reset')) {
-          const g = FEAST_GUIDES.find(f => f.id === feastState.activeId) || FEAST_GUIDES[0];
-          const ck = `${g.id}_${feastState.activeRegion}`;
-          (g.checklist[feastState.activeRegion] || []).forEach((_, i) => {
-            delete feastState.checks[`${ck}_${i}`];
-          });
-          (loadFeastCustomItems()[ck] || []).forEach(ci => {
-            delete feastState.checks[`${ck}_c_${ci.id}`];
-          });
-          saveFeastChecks();
-          renderFeastModal();
-          showToast('Đã đặt lại danh sách chuẩn bị');
-          return;
-        }
-        const openBtn = e.target.closest('#btn-feast-open-custom');
-        if (openBtn) {
-          const cid = openBtn.dataset.openCustom;
-          closeFeastModal();
-          if (cid) openCustom(cid);
-        }
-      });
-
-      // Global trigger delegation (from Calendar tab card or article buttons)
-      document.addEventListener('click', (e) => {
-        const trig = e.target.closest('[data-open-feast]');
-        if (trig) {
-          openFeastModal(trig.dataset.openFeast || 'tet-nguyen-dan');
-        }
-      });
-    })();
+    document.addEventListener('click', (e) => {
+      const trig = e.target.closest('[data-open-feast]');
+      if (trig) {
+        openFeastModal(trig.dataset.openFeast || 'tat-nien');
+      }
+    });

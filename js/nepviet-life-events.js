@@ -1,4 +1,4 @@
-/* === ĐỢT AN (v13.5.0): TRỢ LÝ SỰ KIỆN VÒNG ĐỜI TRỌN GÓI (8 NGHI LỄ TRỌNG ĐẠI · 3 MIỀN) === */
+/* === ĐỢT AN (v13.5.5): TRỢ LÝ SỰ KIỆN VÒNG ĐỜI TRỌN GÓI (8 NGHI LỄ TRỌNG ĐẠI · 3 MIỀN) === */
 (function () {
   'use strict';
 
@@ -117,7 +117,7 @@
       id: 'tang-le',
       title: 'Tang lễ Nhân văn & Tinh giản',
       subtitle: 'Trang nghiêm · Tiết kiệm · Đúng hiếu đạo hiện đại',
-      prayerId: 'cung-mo-cua-ma-ba-ngay',
+      prayerId: 'nghi-le-tang-ma',
       feastId: 'chay-ram',
       stages: ['Khi hữu sự & Khâm liệm', 'Phúng viếng & Truy điệu', 'An táng / Hỏa táng', 'Mở cửa mả & 49 ngày'],
       regionNotes: {

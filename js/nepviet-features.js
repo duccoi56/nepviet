@@ -181,7 +181,7 @@
     })();
   
 
-    /* === ĐỢT R (v13.5.0): ĐẤU TRÍ THEO CHỦ ĐỀ, THẺ NHỚ 2.0 & CHỨNG NHẬN PNG === */
+    /* === ĐỢT R (v13.5.5): ĐẤU TRÍ THEO CHỦ ĐỀ, THẺ NHỚ 2.0 & CHỨNG NHẬN PNG === */
     (function initWaveRStudyArena() {
       const TOPIC_DEFS = [
         { id: 'all', label: 'Tất cả' },
@@ -505,7 +505,7 @@
         ctx.textAlign = 'center';
         ctx.fillStyle = '#8C7A66';
         ctx.font = '500 19px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-        ctx.fillText('Nếp Việt v13.5.0 · Bách khoa Phong tục Việt Nam · 100% Ngoại tuyến', W / 2, H - 92);
+        ctx.fillText('Nếp Việt v13.5.5 · Bách khoa Phong tục Việt Nam · 100% Ngoại tuyến', W / 2, H - 92);
 
         const fname = `nep-viet-chung-nhan-${quizState.topic || 'tong-hop'}.png`;
         if (canvas.toBlob) {
@@ -936,7 +936,7 @@
 
   
 
-    /* === ĐỢT S (v13.5.0): BẢN ĐỒ LỄ HỘI 4 MÙA & GỢI Ý "THÁNG NÀY CÓ GÌ?" === */
+    /* === ĐỢT S (v13.5.5): BẢN ĐỒ LỄ HỘI 4 MÙA & GỢI Ý "THÁNG NÀY CÓ GÌ?" === */
     (function initWaveSSeasonAtlas() {
       const LUNAR_MONTH_NAMES = [
         '', 'Tháng Giêng', 'Tháng Hai', 'Tháng Ba', 'Tháng Tư',
@@ -975,9 +975,9 @@
         { id: 'fest-dinh-lang', title: 'Lễ hội Đình làng & Đấu vật xuân', lDay: 12, lMonth: 2, dateLabel: 'Tháng Giêng – Tháng Hai', season: 'xuan', region: 'bac', regionLabel: 'Bắc Bộ · Toàn quốc', customId: 'le-hoi-dinh-lang', summary: 'Rước kiệu Thành hoàng, hội vật đầu xuân, kéo co và múa rối nước thủy đình.' },
         { id: 'fest-cau-ngu', title: 'Lễ hội Cầu Ngư & Hò Bả trạo', lDay: 16, lMonth: 2, dateLabel: 'Tháng Hai – Tháng Ba ÂL', season: 'xuan', region: 'trung', regionLabel: 'Duyên hải Trung Bộ', customId: 'le-hoi-cau-ngu-ca-ong', summary: 'Lễ Nghinh Ông ra khơi và diễn xướng Hò Bả trạo cầu mùa biển bình an.' },
         { id: 'fest-dua-voi', title: 'Lễ cúng Sức khỏe & Hội voi Buôn Đôn', lDay: 12, lMonth: 2, dateLabel: 'Tháng 3 Dương lịch (Tháng 2 ÂL)', season: 'xuan', region: 'tay-nguyen', regionLabel: 'Đắk Lắk · Tây Nguyên', customId: 'le-hoi-dua-voi-buon-don', summary: 'Nghi thức cúng sức khỏe cho voi nhà và tôn vinh mối gắn bó người – voi.' },
-        { id: 'fest-han-thuc', title: 'Tết Hàn Thực (Bánh trôi – Bánh chay)', lDay: 3, lMonth: 3, dateLabel: 'Mùng 3 tháng Ba ÂL', season: 'xuan', region: 'bac', regionLabel: 'Bắc Bộ · Toàn quốc', customId: 'tet-han-thuc', summary: 'Cả nhà quây quần nặn bánh trôi, bánh chay dâng cúng gia tiên.' },
+        { id: 'fest-han-thuc', title: 'Tết Hàn Thực (Bánh trôi – Bánh chay)', lDay: 3, lMonth: 3, dateLabel: 'Mùng 3 tháng Ba ÂL', season: 'xuan', region: 'all', regionLabel: 'Bắc Bộ · Toàn quốc', customId: 'tet-han-thuc', summary: 'Cả nhà quây quần nặn bánh trôi, bánh chay dâng cúng gia tiên.' },
         { id: 'fest-thanh-minh', title: 'Tiết Thanh Minh & Tảo mộ', lDay: 5, lMonth: 3, dateLabel: 'Đầu tháng 4 DL (Tháng 3 ÂL)', season: 'xuan', region: 'all', regionLabel: 'Toàn quốc', customId: 'tet-thanh-minh', summary: 'Dọn cỏ, đắp mộ tổ tiên, dâng hương hoa tưởng nhớ cội nguồn.' },
-        { id: 'fest-hung-vuong', title: 'Giỗ Tổ Hùng Vương (10/3 ÂL)', lDay: 10, lMonth: 3, dateLabel: 'Mùng 10 tháng Ba ÂL', season: 'xuan', region: 'bac', regionLabel: 'Phú Thọ · Toàn quốc', customId: 'tin-nguong-hung-vuong', summary: 'Quốc lễ hướng về núi Nghĩa Lĩnh — Di sản văn hóa phi vật thể UNESCO.' },
+        { id: 'fest-hung-vuong', title: 'Giỗ Tổ Hùng Vương (10/3 ÂL)', lDay: 10, lMonth: 3, dateLabel: 'Mùng 10 tháng Ba ÂL', season: 'xuan', region: 'all', regionLabel: 'Phú Thọ · Toàn quốc', customId: 'tin-nguong-hung-vuong', summary: 'Quốc lễ hướng về núi Nghĩa Lĩnh — Di sản văn hóa phi vật thể UNESCO.' },
         { id: 'fest-hoang-sa', title: 'Lễ Khao lề thế lính Hoàng Sa', lDay: 18, lMonth: 3, dateLabel: '18 – 20 tháng Ba ÂL', season: 'xuan', region: 'trung', regionLabel: 'Lý Sơn · Trung Bộ', customId: 'le-khao-le-the-linh-hoang-sa', summary: 'Tri ân hùng binh đội Hoàng Sa kiêm quản Bắc Hải và thả thuyền mô hình ra biển.' },
         { id: 'fest-khau-vai', title: 'Chợ tình Khâu Vai (Phong lưu)', lDay: 27, lMonth: 3, dateLabel: '27 tháng Ba ÂL', season: 'xuan', region: 'bac', regionLabel: 'Cao nguyên đá · Bắc Bộ', customId: 'le-hoi-cho-tinh-khau-vai', summary: 'Phiên chợ nhân văn mỗi năm họp một lần của đồng bào vùng cao Đông Bắc.' },
         // MÙA HẠ (Tháng 4 - 6 ÂL)
@@ -1291,7 +1291,7 @@
 
   
 
-    /* === ĐỢT T (v13.5.0): TÌM KIẾM TOÀN VĂN 2.0 & TỔNG TỐI ƯU v9 === */
+    /* === ĐỢT T (v13.5.5): TÌM KIẾM TOÀN VĂN 2.0 & TỔNG TỐI ƯU v9 === */
     (function initWaveTFullTextSearch2() {
       const RECENT_KEY = 'nepviet_recent_searches_v1';
       const SUGGESTED_CHIPS = ['Đền Trần', 'Bún bò Huế', 'Cải lương', 'Ghe Ngo', 'Chùa Hương', 'Tương Bần', 'UNESCO', 'Tết Nguyên Đán'];
@@ -1373,7 +1373,7 @@
         { id: 'act-kinship', title: 'Mở Tra cứu Xưng hô 3 Miền 2.0 (42 vai)', sub: 'Bên Nội · Ngoại · Vợ/Chồng · Giao tiếp & Quy tắc Nam–Bắc', kw: 'xung ho ho hang 3 mien bac trung nam co di chu bac', icon: 'users', run: () => { document.querySelector('[data-open-kinship]')?.click(); } },
         { id: 'act-compare', title: 'Mở Bảng Đối chiếu 3 Miền 2.0 (24 chủ đề)', sub: 'So sánh cặp miền Bắc–Trung–Nam & sao chép nhanh', kw: 'doi chieu 3 mien so sanh bac trung nam tet cuoi am thuc', icon: 'columns-3', run: () => { document.querySelector('[data-open-compare]')?.click(); } },
         { id: 'act-prayer-hub', title: 'Mở Trợ lý Văn khấn 2.0 (65 bài & Mâm lễ)', sub: 'Tự điền Âm lịch, checklist mâm lễ, đọc hành lễ & xuất PNG', kw: 'van khan nghi le gia le mam le cung gio giao thua ram', icon: 'scroll-text', run: () => { if (typeof setPrayerHubOpen === 'function') setPrayerHubOpen(true); } },
-        { id: 'act-gallery', title: 'Mở Thư viện 140 Ảnh Di sản', sub: 'Ảnh 3:2 toàn quốc lọc theo vùng miền & cận cảnh', kw: 'thu vien anh hinh anh gallery photo', icon: 'image', run: () => { (document.getElementById('btn-open-gallery') || document.querySelector('[data-open-gallery]'))?.click(); } }
+        { id: 'act-gallery', title: 'Mở Thư viện 140 Ảnh Di sản', sub: 'Ảnh 3:2 toàn quốc lọc theo vùng miền & cận cảnh', kw: 'thu vien anh hinh anh gallery photo', icon: 'image', run: () => { document.querySelector('[data-open-gallery]')?.click(); } }
       ];
 
       // Inject scope filter bar right below .cmdk-input-row
@@ -1705,7 +1705,7 @@
     })();
 
   
-    /* === Đợt V (v13.5.0): Trợ lý Văn khấn 2.0 & Nghi thức Gia lễ === */
+    /* === Đợt V (v13.5.5): Trợ lý Văn khấn 2.0 & Nghi thức Gia lễ === */
     (function () {
       const PRAYER_GROUPS = [
         { id: 'all', label: 'Tất cả' },
@@ -1886,7 +1886,7 @@
         ctx.textAlign = 'center';
         ctx.fillStyle = '#7A6A5E';
         ctx.font = '500 20px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-        ctx.fillText('Biên soạn từ Bách khoa Phong tục Nếp Việt v13.5.0 · Hoạt động 100% ngoại tuyến', 540, 1268);
+        ctx.fillText('Biên soạn từ Bách khoa Phong tục Nếp Việt v13.5.5 · Hoạt động 100% ngoại tuyến', 540, 1268);
 
         try {
           const url = canvas.toDataURL('image/png');
@@ -2237,7 +2237,7 @@
     })();
 
   
-    /* === Đợt X (v13.5.0): Lịch Tháng 3.0 & Sổ tay Gia đình 3.0 wiring === */
+    /* === Đợt X (v13.5.5): Lịch Tháng 3.0 & Sổ tay Gia đình 3.0 wiring === */
     (function () {
       document.addEventListener('click', e => {
         const calFBtn = e.target.closest('[data-cal-filter]');
@@ -2284,7 +2284,7 @@
     })();
 
   
-    /* === Đợt Y (v13.5.0): Đấu trí Gia đình 2–4 người (Pass-and-Play) === */
+    /* === Đợt Y (v13.5.5): Đấu trí Gia đình 2–4 người (Pass-and-Play) === */
     (function () {
       const PARTY_NAMES_KEY = 'nepviet_party_names_v1';
       function loadPartyNames() {
@@ -2439,7 +2439,7 @@
         ctx.textAlign = 'center';
         ctx.fillStyle = '#7A6A5E';
         ctx.font = '500 20px -apple-system, sans-serif';
-        ctx.fillText('Nếp Việt v13.5.0 — Bách khoa Phong tục Việt Nam (100% Ngoại tuyến)', 540, 1264);
+        ctx.fillText('Nếp Việt v13.5.5 — Bách khoa Phong tục Việt Nam (100% Ngoại tuyến)', 540, 1264);
 
         try {
           const a = document.createElement('a');
@@ -2687,7 +2687,7 @@
     })();
 
   
-    /* === Đợt Z (v13.5.0): Thẻ Sức khỏe & Chẩn đoán PWA trong Cài đặt === */
+    /* === Đợt Z (v13.5.5): Thẻ Sức khỏe & Chẩn đoán PWA trong Cài đặt === */
     (function () {
       const settingsBackdrop = document.getElementById('settings-backdrop');
       if (!settingsBackdrop) return;
@@ -2721,7 +2721,7 @@
         const online = typeof navigator !== 'undefined' ? navigator.onLine : true;
         card.innerHTML = `
           <div class="flex items-center justify-between gap-2">
-            <div class="text-[12px] font-bold uppercase tracking-wide" style="color: var(--ios-tint);">Chẩn đoán &amp; Dữ liệu PWA v13.5.0</div>
+            <div class="text-[12px] font-bold uppercase tracking-wide" style="color: var(--ios-tint);">Chẩn đoán &amp; Dữ liệu PWA v13.5.5</div>
             <span class="px-2 py-0.5 rounded-full text-[10.5px] font-semibold" style="background: var(--ios-jade-soft); color: var(--ios-jade);">${online ? 'Sẵn sàng ngoại tuyến' : 'Đang chạy ngoại tuyến'}</span>
           </div>
           <div class="grid grid-cols-2 gap-1.5 text-[11.5px]" style="color: var(--ios-secondary);">

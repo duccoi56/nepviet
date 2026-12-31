@@ -1,6 +1,6 @@
-/* === NẾP VIỆT v13.5.0: MÔ-ĐUN CÔNG CỤ DI SẢN & GIA ĐÌNH (TÁCH TỪ CORE: ĐỢT E–I) === */
+/* === NẾP VIỆT v13.5.5: MÔ-ĐUN CÔNG CỤ DI SẢN & GIA ĐÌNH (TÁCH TỪ CORE: ĐỢT E–I) === */
 // =========================================================================
-    // Đợt E (v13.5.0): Sổ tay Ngày Giỗ & Lễ gia đình Âm lịch + Xuất tệp .ics
+    // Đợt E (v13.5.5): Sổ tay Ngày Giỗ & Lễ gia đình Âm lịch + Xuất tệp .ics
     // =========================================================================
     (function () {
       const STORAGE_KEY = 'nepviet_family_lunar_events';
@@ -281,7 +281,7 @@
 
 
     // =========================================================================
-    // Đợt F (v13.5.0): Chạm tỉnh lọc phong tục địa phương & Hành trình Di sản
+    // Đợt F (v13.5.5): Chạm tỉnh lọc phong tục địa phương & Hành trình Di sản
     // =========================================================================
     (function initWaveF() {
       const expandedTrails = new Set(['trail-unesco']);
@@ -544,7 +544,7 @@
 
 
     // =========================================================================
-    // Đợt G (v13.5.0): Đối chiếu Nếp sống 3 Miền & Xưởng Thẻ Ảnh Ca dao PNG
+    // Đợt G (v13.5.5): Đối chiếu Nếp sống 3 Miền & Xưởng Thẻ Ảnh Ca dao PNG
     // =========================================================================
     (function initWaveG() {
       let activeCompareId = 'cmp-tet';
@@ -603,7 +603,7 @@
         return (window.NEPVIET_DATA && window.NEPVIET_DATA.FOLK_PROVERBS) || [];
       }
 
-      // ---- 1. Bảng Đối chiếu 3 Miền 2.0 (v13.5.0) ----
+      // ---- 1. Bảng Đối chiếu 3 Miền 2.0 (v13.5.5) ----
       let activeComparePair = 'all';
       const CMP_PAIR_OPTS = [
         { id: 'all', label: 'Cả 3 miền', keys: ['bac', 'trung', 'nam'] },
@@ -1005,7 +1005,7 @@
 
 
     // =========================================================================
-    // Đợt H (v13.5.0): Xưng hô 3 Miền, Văn khấn Tự cuộn & Ghi chú cá nhân
+    // Đợt H (v13.5.5): Xưng hô 3 Miền, Văn khấn Tự cuộn & Ghi chú cá nhân
     // =========================================================================
     (function initWaveH() {
       const NOTES_KEY = 'nepviet_custom_notes_v1';
@@ -1332,7 +1332,7 @@
 
 
     // =========================================================================
-    // Đợt I (v13.5.0): Tìm nhanh 34/63 Tỉnh trên Bản đồ & Thẻ Nhắc Lễ Âm lịch
+    // Đợt I (v13.5.5): Tìm nhanh 34/63 Tỉnh trên Bản đồ & Thẻ Nhắc Lễ Âm lịch
     // =========================================================================
     (function initWaveI() {
       function normVi(s) {

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Nếp Việt v13.5.0 — Đợt AK: Tối ưu Tải nhanh (Lazy-Load) & Quản lý Cache
+   Nếp Việt v13.5.5 — Đợt AK: Tối ưu Tải nhanh (Lazy-Load) & Quản lý Cache
    - Tự động gắn loading="lazy" + decoding="async" cho ảnh ngoài màn hình
    - Áp dụng content-visibility: auto cho danh sách dài & Chế độ Tải nhẹ (Lite Mode)
    - Bảng Quản lý Dung lượng Cache Ngoại tuyến trong Cài đặt (SW Cache API + localStorage)
@@ -240,7 +240,7 @@
   async function warmOfflineCache() {
     if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
       navigator.serviceWorker.controller.postMessage({ type: 'WARM_CACHE' });
-      if (typeof showToast === 'function') showToast('Đang đồng bộ toàn bộ 178 tài nguyên ngoại tuyến...');
+      if (typeof showToast === 'function') showToast('Đang đồng bộ toàn bộ 186 tài nguyên ngoại tuyến...');
       setTimeout(() => refreshCachePanel(), 700);
       return { mode: 'sw' };
     }
@@ -296,7 +296,7 @@
             </span>
             <div class="min-w-0">
               <div id="pc-status-title" class="text-[13px] font-bold truncate" style="color: var(--ios-label);">Đang kiểm tra bộ nhớ ngoại tuyến...</div>
-              <div id="pc-status-sub" class="text-[11px] truncate" style="color: var(--ios-secondary);">Lazy-Load ảnh &amp; Service Worker v13.5.0</div>
+              <div id="pc-status-sub" class="text-[11px] truncate" style="color: var(--ios-secondary);">Lazy-Load ảnh &amp; Service Worker v13.5.5</div>
             </div>
           </div>
           <button type="button" id="btn-cache-refresh" class="pc-btn shrink-0" title="Làm mới thống kê">

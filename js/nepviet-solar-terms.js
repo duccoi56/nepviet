@@ -1,4 +1,4 @@
-/* === ĐỢT AD (v13.5.0): 24 TIẾT KHÍ VIỆT NAM & BẢN ĐỒ DI SẢN UNESCO 2.0 === */
+/* === ĐỢT AD (v13.5.5): 24 TIẾT KHÍ VIỆT NAM & BẢN ĐỒ DI SẢN UNESCO 2.0 === */
 (function () {
   'use strict';
 
@@ -43,7 +43,7 @@
       id: 'thanh-minh', idx: 4, name: 'Thanh Minh', han: '清明', season: 'xuan', month: 4, day: 4, deg: 15,
       climate: 'Trời trong sáng, không khí quang đãng, cây cỏ xanh mướt khắp đồng nội.',
       living: 'Tảo mộ gia tiên, sửa sang phần mộ, làm bánh trôi bánh chay (Tết Hàn Thực 3/3 Âm lịch).',
-      proverb: '“Thanh Minh trong tiết tháng Ba, lễ là tảo mộ hội là đạp thanh.”',
+      proverb: '“Thanh Minh trong tiết tháng Ba, lễ là tảo mộ hội là đạp thanh.” (Nguyễn Du — Truyện Kiều)',
       customId: 'tet-thanh-minh'
     },
     {
@@ -57,7 +57,7 @@
       id: 'lap-ha', idx: 6, name: 'Lập Hạ', han: '立夏', season: 'ha', month: 5, day: 5, deg: 45,
       climate: 'Bước vào mùa hạ, nắng gắt dần ở Bắc – Trung Bộ, Nam Bộ xuất hiện mưa chuyển mùa.',
       living: 'Dưỡng tâm, uống trà sen, ăn chè đậu đen, canh rau đay mồng tơi giải nhiệt.',
-      proverb: '“Đêm tháng Năm chưa nằm đã sáng, ngày tháng Mười chưa cười đã tối.”',
+      proverb: '“Lập Hạ nắng sớm trải sân, lúa chiêm uốn câu đón mùa gặt.”',
       customId: 'tet-doan-ngo'
     },
     {
@@ -78,7 +78,7 @@
       id: 'ha-chi', idx: 9, name: 'Hạ Chí', han: '夏至', season: 'ha', month: 6, day: 21, deg: 90,
       climate: 'Ngày dài nhất và đêm ngắn nhất trong năm; miền Trung chịu gió Lào khô nóng.',
       living: 'Nghỉ trưa ngắn dưỡng tim, uống nước mía, nước sắn dây, ăn canh chua cá giải thử.',
-      proverb: '“Hạ Chí nắng đổ lửa, giữ nước đồng cho lúa mùa.”',
+      proverb: '“Đêm tháng Năm chưa nằm đã sáng, ngày tháng Mười chưa cười đã tối.”',
       customId: 'le-hoi-ba-chua-xu-nui-sam'
     },
     {
@@ -181,24 +181,152 @@
     }
   ];
 
-  /* 16 Di sản Văn hóa Phi vật thể UNESCO của Việt Nam cho Bản đồ Di sản 2.0 */
+  /* 18 Di sản Văn hóa Phi vật thể UNESCO của Việt Nam (cập nhật đến 12/2026) */
   const UNESCO_HERITAGE_VN = [
-    { id: 'u1', year: 2003, name: 'Nhã nhạc Cung đình Huế', region: 'trung', province: 'TP. Huế', customId: 'nha-nhac-cung-dinh-hue' },
-    { id: 'u2', year: 2005, name: 'Không gian văn hóa Cồng chiêng Tây Nguyên', region: 'trung', province: 'Gia Lai · Đắk Lắk · Lâm Đồng', customId: 'cong-chieng-tay-nguyen' },
-    { id: 'u3', year: 2009, name: 'Dân ca Quan họ Bắc Ninh', region: 'bac', province: 'Bắc Ninh · Bắc Giang', customId: 'quan-ho-bac-ninh' },
-    { id: 'u4', year: 2009, name: 'Ca trù Việt Nam', region: 'bac', province: 'Hà Nội & 14 tỉnh Bắc – Trung', customId: 'ca-tru-hat-a-dao' },
-    { id: 'u5', year: 2010, name: 'Hội Gióng ở đền Phù Đổng và đền Sóc', region: 'bac', province: 'Hà Nội', customId: 'le-hoi-giong-phu-dong' },
-    { id: 'u6', year: 2011, name: 'Hát Xoan Phú Thọ', region: 'bac', province: 'Phú Thọ', customId: 'hat-xoan-phu-tho' },
-    { id: 'u7', year: 2012, name: 'Tín ngưỡng thờ cúng Hùng Vương', region: 'bac', province: 'Phú Thọ', customId: 'tin-nguong-hung-vuong' },
-    { id: 'u8', year: 2013, name: 'Nghệ thuật Đờn ca tài tử Nam Bộ', region: 'nam', province: '21 tỉnh thành Nam Bộ', customId: 'don-ca-tai-tu-nam-bo' },
-    { id: 'u9', year: 2014, name: 'Dân ca Ví, Giặm Nghệ Tĩnh', region: 'trung', province: 'Nghệ An · Hà Tĩnh', customId: 'hat-vi-giam-nghe-tinh' },
-    { id: 'u10', year: 2015, name: 'Nghi lễ và trò chơi Kéo co', region: 'bac', province: 'Hà Nội · Bắc Ninh · Lào Cai · Vĩnh Phúc', customId: 'keo-co-truyen-thong' },
-    { id: 'u11', year: 2016, name: 'Thực hành Tín ngưỡng thờ Mẫu Tam phủ', region: 'bac', province: 'Nam Định · Hà Nội & cả nước', customId: 'tin-nguong-tho-mau' },
-    { id: 'u12', year: 2017, name: 'Nghệ thuật Bài Chòi Trung Bộ', region: 'trung', province: 'Quảng Bình đến Khánh Hòa', customId: 'hoi-bai-choi-trung-bo' },
-    { id: 'u13', year: 2019, name: 'Thực hành Then của người Tày, Nùng, Thái', region: 'bac', province: 'Cao Bằng · Lạng Sơn · Tuyên Quang', customId: 'thuc-hanh-then-tay-nung-thai' },
-    { id: 'u14', year: 2021, name: 'Nghệ thuật Xòe Thái', region: 'bac', province: 'Sơn La · Điện Biên · Lai Châu · Yên Bái', customId: 'nghe-thuat-xoe-thai' },
-    { id: 'u15', year: 2022, name: 'Nghệ thuật làm gốm của người Chăm', region: 'trung', province: 'Ninh Thuận · Bình Thuận', customId: 'nghe-gom-bau-truc-cham' },
-    { id: 'u16', year: 2024, name: 'Lễ hội Vía Bà Chúa Xứ núi Sam', region: 'nam', province: 'An Giang', customId: 'le-hoi-ba-chua-xu-nui-sam' }
+    {
+      "id": "u1",
+      "year": 2003,
+      "name": "Nhã nhạc Cung đình Huế",
+      "region": "trung",
+      "province": "TP. Huế",
+      "customId": "nha-nhac-cung-dinh-hue"
+    },
+    {
+      "id": "u2",
+      "year": 2005,
+      "name": "Không gian văn hóa Cồng chiêng Tây Nguyên",
+      "region": "trung",
+      "province": "Gia Lai · Đắk Lắk · Lâm Đồng · Quảng Ngãi (gồm Kon Tum cũ)",
+      "customId": "cong-chieng-tay-nguyen"
+    },
+    {
+      "id": "u3",
+      "year": 2009,
+      "name": "Dân ca Quan họ Bắc Ninh",
+      "region": "bac",
+      "province": "Bắc Ninh (gồm cả Bắc Giang cũ)",
+      "customId": "quan-ho-bac-ninh"
+    },
+    {
+      "id": "u4",
+      "year": 2009,
+      "name": "Ca trù Việt Nam",
+      "region": "bac",
+      "province": "Hà Nội & các tỉnh Bắc – Trung Bộ (14 tỉnh thành cũ)",
+      "customId": "ca-tru-hat-a-dao"
+    },
+    {
+      "id": "u5",
+      "year": 2010,
+      "name": "Hội Gióng ở đền Phù Đổng và đền Sóc",
+      "region": "bac",
+      "province": "Hà Nội",
+      "customId": "le-hoi-giong-phu-dong"
+    },
+    {
+      "id": "u7",
+      "year": 2012,
+      "name": "Tín ngưỡng thờ cúng Hùng Vương",
+      "region": "bac",
+      "province": "Phú Thọ",
+      "customId": "tin-nguong-hung-vuong"
+    },
+    {
+      "id": "u8",
+      "year": 2013,
+      "name": "Nghệ thuật Đờn ca tài tử Nam Bộ",
+      "region": "nam",
+      "province": "Các tỉnh thành Nam Bộ (21 tỉnh thành cũ)",
+      "customId": "don-ca-tai-tu-nam-bo"
+    },
+    {
+      "id": "u9",
+      "year": 2014,
+      "name": "Dân ca Ví, Giặm Nghệ Tĩnh",
+      "region": "trung",
+      "province": "Nghệ An · Hà Tĩnh",
+      "customId": "hat-vi-giam-nghe-tinh"
+    },
+    {
+      "id": "u10",
+      "year": 2015,
+      "name": "Nghi lễ và trò chơi Kéo co",
+      "region": "bac",
+      "province": "Hà Nội · Bắc Ninh · Lào Cai · Phú Thọ (gồm Vĩnh Phúc cũ)",
+      "customId": "keo-co-truyen-thong"
+    },
+    {
+      "id": "u11",
+      "year": 2016,
+      "name": "Thực hành Tín ngưỡng thờ Mẫu Tam phủ",
+      "region": "bac",
+      "province": "Ninh Bình (gồm Nam Định cũ) · Hà Nội & cả nước",
+      "customId": "tin-nguong-tho-mau"
+    },
+    {
+      "id": "u6",
+      "year": 2017,
+      "name": "Hát Xoan Phú Thọ (2011 → Đại diện 2017)",
+      "region": "bac",
+      "province": "Phú Thọ",
+      "customId": "hat-xoan-phu-tho"
+    },
+    {
+      "id": "u12",
+      "year": 2017,
+      "name": "Nghệ thuật Bài Chòi Trung Bộ",
+      "region": "trung",
+      "province": "Quảng Trị (gồm Quảng Bình cũ) đến Khánh Hòa",
+      "customId": "hoi-bai-choi-trung-bo"
+    },
+    {
+      "id": "u13",
+      "year": 2019,
+      "name": "Thực hành Then của người Tày, Nùng, Thái",
+      "region": "bac",
+      "province": "Cao Bằng · Lạng Sơn · Tuyên Quang · Thái Nguyên (gồm Bắc Kạn cũ) & Tây Bắc",
+      "customId": "thuc-hanh-then-tay-nung-thai"
+    },
+    {
+      "id": "u14",
+      "year": 2021,
+      "name": "Nghệ thuật Xòe Thái",
+      "region": "bac",
+      "province": "Sơn La · Điện Biên · Lai Châu · Lào Cai (gồm Yên Bái cũ)",
+      "customId": "nghe-thuat-xoe-thai"
+    },
+    {
+      "id": "u15",
+      "year": 2022,
+      "name": "Nghệ thuật làm gốm của người Chăm",
+      "region": "trung",
+      "province": "Khánh Hòa (gồm Ninh Thuận cũ) · Lâm Đồng (gồm Bình Thuận cũ)",
+      "customId": "nghe-gom-bau-truc-cham"
+    },
+    {
+      "id": "u16",
+      "year": 2024,
+      "name": "Lễ hội Vía Bà Chúa Xứ núi Sam",
+      "region": "nam",
+      "province": "An Giang",
+      "customId": "le-hoi-ba-chua-xu-nui-sam"
+    },
+    {
+      "id": "u17",
+      "year": 2025,
+      "name": "Nghề làm tranh dân gian Đông Hồ",
+      "region": "bac",
+      "province": "Bắc Ninh",
+      "customId": "tranh-dan-gian-dong-ho"
+    },
+    {
+      "id": "u18",
+      "year": 2026,
+      "name": "Mo Mường",
+      "region": "bac",
+      "province": "Phú Thọ (gồm Hòa Bình cũ) · Thanh Hóa · Sơn La",
+      "customId": ""
+    }
   ];
 
   function getDayOfYear(m, d) {
@@ -468,7 +596,7 @@
     ctx.fillStyle = '#78716C';
     ctx.font = '16px system-ui, -apple-system, sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('Nếp Việt v13.5.0 · Bách khoa Phong tục Tập quán Việt Nam', 540, 1280);
+    ctx.fillText('Nếp Việt v13.5.5 · Bách khoa Phong tục Tập quán Việt Nam', 540, 1280);
 
     try {
       const a = document.createElement('a');
@@ -491,7 +619,7 @@
     if (bd) bd.classList.remove('open');
   }
 
-  /* === BẢN ĐỒ DI SẢN 2.0: 16 DI SẢN UNESCO PHI VẬT THỂ TÍCH HỢP VÀO MÀN HÌNH BẢN ĐỒ === */
+  /* === BẢN ĐỒ DI SẢN 2.0: 18 DI SẢN UNESCO PHI VẬT THỂ TÍCH HỢP VÀO MÀN HÌNH BẢN ĐỒ === */
   const CRAFT_VILLAGES_VN = [
   {
     "name": "Tranh dân gian Đông Hồ",
@@ -525,7 +653,7 @@
   },
   {
     "name": "Sơn mài Hạ Thái & Cát Đằng",
-    "province": "Hà Nội · Nam Định",
+    "province": "Hà Nội · Nam Định (nay thuộc Ninh Bình)",
     "region": "bac",
     "customId": "nghe-son-mai-ha-thai"
   },
@@ -537,7 +665,7 @@
   },
   {
     "name": "Gốm hoa lam Chu Đậu",
-    "province": "Hải Dương",
+    "province": "Hải Dương (nay thuộc TP. Hải Phòng)",
     "region": "bac",
     "customId": "gom-chu-dau-hai-duong"
   },
@@ -555,7 +683,7 @@
   },
   {
     "name": "Chạm bạc Đồng Xâm",
-    "province": "Thái Bình",
+    "province": "Thái Bình (nay thuộc Hưng Yên)",
     "region": "bac",
     "customId": "nghe-cham-bac-dong-xam"
   },
@@ -567,13 +695,13 @@
   },
   {
     "name": "Nón lá bài thơ xứ Huế",
-    "province": "Thừa Thiên Huế",
+    "province": "TP. Huế",
     "region": "trung",
     "customId": "nghe-non-la-bai-tho-hue"
   },
   {
     "name": "Hương trầm Thủy Xuân",
-    "province": "Thừa Thiên Huế",
+    "province": "TP. Huế",
     "region": "trung",
     "customId": "lang-huong-thuy-xuan-hue"
   },
@@ -585,19 +713,19 @@
   },
   {
     "name": "Nón ngựa Phú Gia",
-    "province": "Bình Định",
+    "province": "Bình Định (nay thuộc Gia Lai)",
     "region": "trung",
     "customId": "nghe-non-ngua-phu-gia"
   },
   {
     "name": "Gốm Chăm Bàu Trúc (UNESCO)",
-    "province": "Ninh Thuận",
+    "province": "Ninh Thuận (nay thuộc Khánh Hòa)",
     "region": "trung",
     "customId": "nghe-gom-bau-truc-cham"
   },
   {
     "name": "Nước mắm Phú Quốc & Phan Thiết",
-    "province": "Kiên Giang · Bình Thuận",
+    "province": "Phú Quốc (An Giang) · Phan Thiết (Lâm Đồng)",
     "region": "nam",
     "customId": "nghe-nuoc-mam-phu-quoc"
   },
@@ -615,7 +743,7 @@
   },
   {
     "name": "Gói Bánh tét Trà Cuôn",
-    "province": "Trà Vinh",
+    "province": "Trà Vinh (nay thuộc Vĩnh Long)",
     "region": "nam",
     "customId": "nghe-banh-tet-tra-cuon"
   }
@@ -627,14 +755,14 @@
     "date": "1–3/1 ÂL",
     "name": "Tết Nguyên Đán & Mừng tuổi đầu xuân",
     "province": "Toàn quốc",
-    "region": "bac",
+    "region": "all",
     "customId": "tet-nguyen-dan"
   },
   {
     "month": 1,
     "date": "4–15/1 ÂL",
     "name": "Lễ hội Lồng Tồng (Xuống đồng Tày – Nùng)",
-    "province": "Cao Bằng · Tuyên Quang · Bắc Kạn",
+    "province": "Cao Bằng · Tuyên Quang · Thái Nguyên (gồm Bắc Kạn cũ)",
     "region": "bac",
     "customId": "le-hoi-long-tong-tay-nung"
   },
@@ -658,7 +786,7 @@
     "month": 1,
     "date": "14–15/1 ÂL",
     "name": "Lễ hội Đền Trần & Khai ấn đầu xuân",
-    "province": "Nam Định",
+    "province": "Ninh Bình (Nam Định cũ)",
     "region": "bac",
     "customId": "le-hoi-den-tran-khai-an"
   },
@@ -667,16 +795,32 @@
     "date": "15/1 ÂL",
     "name": "Tết Nguyên Tiêu (Rằm tháng Giêng)",
     "province": "Toàn quốc",
-    "region": "nam",
+    "region": "all",
     "customId": "tet-nguyen-tieu"
   },
   {
     "month": 1,
     "date": "Tháng Giêng",
     "name": "Lễ hội Gầu Tào của người Mông",
-    "province": "Hà Giang · Lào Cai · Yên Bái",
+    "province": "Tuyên Quang (Hà Giang cũ) · Lào Cai (gồm Yên Bái cũ)",
     "region": "bac",
     "customId": "le-hoi-gau-tao-nguoi-mong"
+  },
+  {
+    "month": 1,
+    "date": "12–13/1 ÂL",
+    "name": "Hội Lim & Hát Quan họ Bắc Ninh",
+    "province": "Bắc Ninh (gồm Bắc Giang cũ)",
+    "region": "bac",
+    "customId": "quan-ho-bac-ninh"
+  },
+  {
+    "month": 1,
+    "date": "Đầu tháng Giêng ÂL",
+    "name": "Hội Hát Xoan cửa đình Phú Thọ",
+    "province": "Phú Thọ · Bắc Bộ",
+    "region": "bac",
+    "customId": "hat-xoan-phu-tho"
   },
   {
     "month": 2,
@@ -689,14 +833,6 @@
   {
     "month": 2,
     "date": "Tháng 2 ÂL",
-    "name": "Lễ Khao lề thế lính Hoàng Sa",
-    "province": "Lý Sơn (Quảng Ngãi)",
-    "region": "trung",
-    "customId": "le-khao-le-the-linh-hoang-sa"
-  },
-  {
-    "month": 2,
-    "date": "Tháng 2 ÂL",
     "name": "Lễ cúng Bến nước người Ê Đê",
     "province": "Đắk Lắk (Tây Nguyên)",
     "region": "trung",
@@ -704,25 +840,41 @@
   },
   {
     "month": 2,
-    "date": "Tháng 2–3 ÂL",
-    "name": "Hội Làng & Hát Quan họ Bắc Ninh",
-    "province": "Bắc Ninh · Bắc Giang",
+    "date": "Tháng 3 DL (~Tháng 2 ÂL)",
+    "name": "Lễ cúng sức khỏe voi & Hội Buôn Đôn",
+    "province": "Đắk Lắk (Tây Nguyên)",
+    "region": "trung",
+    "customId": "le-hoi-dua-voi-buon-don"
+  },
+  {
+    "month": 2,
+    "date": "Tháng Giêng – Tháng Hai ÂL",
+    "name": "Lễ hội Đình làng & Đấu vật xuân",
+    "province": "Bắc Bộ (Hà Nội, Bắc Ninh, Ninh Bình…)",
     "region": "bac",
-    "customId": "quan-ho-bac-ninh"
+    "customId": "le-hoi-dinh-lang"
+  },
+  {
+    "month": 3,
+    "date": "18–20/3 ÂL",
+    "name": "Lễ Khao lề thế lính Hoàng Sa",
+    "province": "Lý Sơn (Quảng Ngãi)",
+    "region": "trung",
+    "customId": "le-khao-le-the-linh-hoang-sa"
   },
   {
     "month": 3,
     "date": "3/3 ÂL",
     "name": "Tết Hàn Thực (Bánh trôi – Bánh chay)",
     "province": "Bắc Bộ & Toàn quốc",
-    "region": "bac",
+    "region": "all",
     "customId": "tet-han-thuc"
   },
   {
     "month": 3,
     "date": "3–8/3 ÂL",
     "name": "Lễ hội Phủ Dầy (Quốc Mẫu Liễu Hạnh)",
-    "province": "Nam Định",
+    "province": "Ninh Bình (Nam Định cũ)",
     "region": "bac",
     "customId": "le-hoi-phu-day-nam-dinh"
   },
@@ -731,7 +883,7 @@
     "date": "10/3 ÂL",
     "name": "Giỗ Tổ Hùng Vương (Đền Hùng)",
     "province": "Phú Thọ & Toàn quốc",
-    "region": "bac",
+    "region": "all",
     "customId": "tin-nguong-hung-vuong"
   },
   {
@@ -739,14 +891,14 @@
     "date": "Đầu tháng 3 ÂL",
     "name": "Tết Thanh Minh & Tục Tảo mộ",
     "province": "Toàn quốc",
-    "region": "bac",
+    "region": "all",
     "customId": "tet-thanh-minh"
   },
   {
     "month": 3,
     "date": "27/3 ÂL",
     "name": "Lễ hội Chợ tình Khâu Vai",
-    "province": "Hà Giang",
+    "province": "Tuyên Quang (Hà Giang cũ)",
     "region": "bac",
     "customId": "le-hoi-cho-tinh-khau-vai"
   },
@@ -775,28 +927,12 @@
     "customId": "le-hoi-ba-chua-xu-nui-sam"
   },
   {
-    "month": 4,
-    "date": "Tháng 4 ÂL",
-    "name": "Lễ cúng sức khỏe voi & Hội Buôn Đôn",
-    "province": "Đắk Lắk (Tây Nguyên)",
-    "region": "trung",
-    "customId": "le-hoi-dua-voi-buon-don"
-  },
-  {
     "month": 5,
     "date": "5/5 ÂL",
     "name": "Tết Đoan Ngọ (Giết sâu bọ)",
     "province": "Toàn quốc",
-    "region": "trung",
+    "region": "all",
     "customId": "tet-doan-ngo"
-  },
-  {
-    "month": 5,
-    "date": "Tháng 5–6 ÂL",
-    "name": "Lễ hội Đình làng & Kỳ Yên mùa hạ",
-    "province": "Miền Trung · Nam Bộ",
-    "region": "nam",
-    "customId": "le-hoi-dinh-lang"
   },
   {
     "month": 6,
@@ -807,19 +943,11 @@
     "customId": "tet-khu-cu-te-ha-nhi"
   },
   {
-    "month": 6,
-    "date": "1 & 15/6 ÂL",
-    "name": "Lễ cúng Sóc Vọng & Hát Xoan – Ca trù",
-    "province": "Phú Thọ · Bắc Bộ",
-    "region": "bac",
-    "customId": "hat-xoan-phu-tho"
-  },
-  {
     "month": 7,
     "date": "15/7 ÂL",
     "name": "Đại lễ Vu Lan báo hiếu & Rằm tháng Bảy",
     "province": "Toàn quốc",
-    "region": "trung",
+    "region": "all",
     "customId": "le-vu-lan-ram-thang-bay"
   },
   {
@@ -835,7 +963,7 @@
     "date": "15/8 ÂL",
     "name": "Tết Trung Thu (Rước đèn & Trông trăng)",
     "province": "Toàn quốc",
-    "region": "bac",
+    "region": "all",
     "customId": "tet-trung-thu"
   },
   {
@@ -858,23 +986,15 @@
     "month": 9,
     "date": "Đầu tháng 7 Chăm (~tháng 9 ÂL)",
     "name": "Lễ hội Katê của người Chăm",
-    "province": "Ninh Thuận · Bình Thuận",
+    "province": "Khánh Hòa (Ninh Thuận cũ) · Lâm Đồng (Bình Thuận cũ)",
     "region": "trung",
     "customId": "le-hoi-kate-nguoi-cham"
   },
   {
     "month": 9,
     "date": "Tháng 9 ÂL",
-    "name": "Lễ Mừng lúa mới (Káp Ka) người Xơ Đăng",
-    "province": "Kon Tum · Quảng Nam",
-    "region": "trung",
-    "customId": "le-mung-lua-moi-xo-dang"
-  },
-  {
-    "month": 9,
-    "date": "Tháng 9 ÂL",
     "name": "Mùa Hò khoan Lệ Thủy & Đua thuyền Kiến Giang",
-    "province": "Quảng Bình",
+    "province": "Quảng Trị (Quảng Bình cũ)",
     "region": "trung",
     "customId": "ho-khoan-le-thuy"
   },
@@ -883,14 +1003,14 @@
     "date": "10/10 & 15/10 ÂL",
     "name": "Tết Hạ Nguyên & Lễ Cơm mới",
     "province": "Toàn quốc",
-    "region": "bac",
+    "region": "all",
     "customId": "tet-ha-nguyen-com-moi"
   },
   {
     "month": 10,
     "date": "14–15/10 ÂL",
     "name": "Lễ hội Ok Om Bok (Cúng Trăng & Đua ghe Ngo)",
-    "province": "Sóc Trăng · Trà Vinh",
+    "province": "Cần Thơ (Sóc Trăng cũ) · Vĩnh Long (Trà Vinh cũ)",
     "region": "nam",
     "customId": "le-hoi-ok-om-bok-khmer"
   },
@@ -898,32 +1018,40 @@
     "month": 10,
     "date": "Tháng 10 ÂL",
     "name": "Mùa Lễ hội Đua ghe Ngo Khmer Nam Bộ",
-    "province": "Sóc Trăng · Bạc Liêu",
+    "province": "Cần Thơ (Sóc Trăng cũ) · Cà Mau (Bạc Liêu cũ)",
     "region": "nam",
     "customId": "le-hoi-dua-ghe-ngo-khmer"
   },
   {
     "month": 11,
-    "date": "Tháng 11–Chạp",
-    "name": "Lễ Cấp sắc của người Dao",
-    "province": "Hà Giang · Tuyên Quang · Quảng Ninh",
-    "region": "bac",
-    "customId": "le-cap-sac-nguoi-dao"
+    "date": "Tháng 11 ÂL",
+    "name": "Lễ Mừng lúa mới (Káp Ka) người Xơ Đăng",
+    "province": "Quảng Ngãi (Kon Tum cũ) · Đà Nẵng (Quảng Nam cũ)",
+    "region": "trung",
+    "customId": "le-mung-lua-moi-xo-dang"
   },
   {
     "month": 11,
     "date": "Tháng 11–Chạp",
     "name": "Lễ Bỏ mả (Pơ thi) Gia Rai – Ba Na",
-    "province": "Gia Lai · Kon Tum",
+    "province": "Gia Lai · Quảng Ngãi (Kon Tum cũ)",
     "region": "trung",
     "customId": "le-bo-ma-po-thi-gia-rai-ba-na"
+  },
+  {
+    "month": 12,
+    "date": "Tháng 11 – Chạp ÂL",
+    "name": "Lễ Cấp sắc của người Dao",
+    "province": "Tuyên Quang (gồm Hà Giang cũ) · Quảng Ninh",
+    "region": "bac",
+    "customId": "le-cap-sac-nguoi-dao"
   },
   {
     "month": 12,
     "date": "15–25/12 ÂL",
     "name": "Lễ Tạ đất cuối năm & Chạp mộ",
     "province": "Toàn quốc",
-    "region": "bac",
+    "region": "all",
     "customId": "le-ta-dat-cuoi-nam"
   },
   {
@@ -931,7 +1059,7 @@
     "date": "23/12 ÂL",
     "name": "Lễ cúng Ông Công Ông Táo",
     "province": "Toàn quốc",
-    "region": "bac",
+    "region": "all",
     "customId": "ong-cong-ong-tao"
   },
   {
@@ -939,7 +1067,7 @@
     "date": "25–30/12 ÂL",
     "name": "Chợ Tết cổ truyền & Lễ cúng Giao thừa",
     "province": "Toàn quốc",
-    "region": "nam",
+    "region": "all",
     "customId": "le-cung-giao-thua"
   }
 ];
@@ -985,7 +1113,7 @@
     });
     const festItems = LUNAR_FESTIVALS_BY_MONTH.filter(f => {
       if (atlasLunarMonth !== 0 && f.month !== atlasLunarMonth) return false;
-      if (atlasRegFilter !== 'all' && f.region !== atlasRegFilter) return false;
+      if (atlasRegFilter !== 'all' && f.region !== 'all' && f.region !== atlasRegFilter) return false;
       if (q && !(f.name.toLowerCase().includes(q) || f.province.toLowerCase().includes(q) || f.date.toLowerCase().includes(q))) return false;
       return true;
     });
@@ -997,7 +1125,7 @@
     ];
 
     const headerTitle = atlasLayer === 'unesco'
-      ? '16 Di sản Văn hóa Phi vật thể Việt Nam'
+      ? '18 Di sản Văn hóa Phi vật thể Việt Nam'
       : (atlasLayer === 'festivals'
         ? `Lễ hội ${atlasLunarMonth === 0 ? 'cả 12 tháng Âm lịch' : LUNAR_MONTH_LABELS[atlasLunarMonth - 1]}`
         : '21 Làng nghề Cổ truyền & Di sản Quốc gia');
@@ -1043,12 +1171,13 @@
     let gridHtml = '';
     if (atlasLayer === 'unesco') {
       gridHtml = unescoItems.map(u => `
-        <button type="button" data-atlas-open-custom="${esc(u.customId)}" class="text-left rounded-xl p-2.5 transition" style="background:var(--ios-fill-secondary); border:0.5px solid var(--ios-separator);">
+        <button type="button" ${u.customId ? `data-atlas-open-custom="${esc(u.customId)}"` : `data-atlas-unesco-info="${esc(u.name)} — UNESCO ${u.year} (${esc(u.province)}): ${esc(u.summary || 'Di sản văn hóa phi vật thể cần bảo vệ khẩn cấp của UNESCO')}. Bài chuyên khảo riêng đang được biên soạn."` } class="text-left rounded-xl p-2.5 transition" style="background:var(--ios-fill-secondary); border:0.5px solid var(--ios-separator);">
           <div class="flex items-center justify-between gap-1 text-[11px] font-semibold">
             <span style="color:var(--ios-tint);">UNESCO ${u.year}</span>
             <span style="color:var(--ios-secondary);">${esc(u.province)}</span>
           </div>
           <div class="text-[12.5px] font-semibold mt-0.5 leading-snug" style="color:var(--ios-label);">${esc(u.name)}</div>
+          ${!u.customId ? '<div class="text-[10.5px] mt-0.5" style="color:var(--ios-secondary);">Hồ sơ UNESCO mới ghi danh · Chạm xem tóm tắt</div>' : ''}
         </button>
       `).join('');
     } else if (atlasLayer === 'festivals') {

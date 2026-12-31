@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Nếp Việt v13.5.0 — Đợt AJ: Kho Ca dao Tục ngữ 2.0 & Mini-game Ghép câu
+   Nếp Việt v13.5.5 — Đợt AJ: Kho Ca dao Tục ngữ 2.0 & Mini-game Ghép câu
    - Mở rộng FOLK_PROVERBS từ 240 -> 360 câu (thêm 120 câu đặc sắc có giải nghĩa)
    - Chuẩn hóa 12 chủ đề, thể loại & vùng miền cho toàn bộ 360 câu
    - Thẻ "Mỗi ngày 1 câu tục ngữ" có xuất ảnh PNG 1080x1350 & lưu yêu thích
@@ -28,150 +28,987 @@
 
   // 120 câu Ca dao - Tục ngữ chọn lọc bổ sung (10 câu x 12 chủ đề -> 240 + 120 = 360 câu)
   const EXTRA_PROVERBS_120 = [
-    // 1. Hiếu nghĩa & Cội nguồn (10)
-    { id: 'cd-241', theme: 'hieu-nghia', type: 'Ca dao', region: 'Toàn quốc', customId: 'tho-cung-to-tien', verse: 'Công cha như núi Thái Sơn,\nNghĩa mẹ như nước trong nguồn chảy ra.', meaning: 'Ngợi ca công ơn sinh thành, dưỡng dục bao la bất tận của cha mẹ, nhắc nhở con cháu giữ tròn đạo hiếu.' },
-    { id: 'cd-242', theme: 'hieu-nghia', type: 'Ca dao', region: 'Toàn quốc', customId: 'le-vu-lan-ram-thang-bay', verse: 'Một lòng thờ mẹ kính cha,\nCho tròn chữ hiếu mới là đạo con.', meaning: 'Chữ hiếu là gốc rễ của đạo làm người; sự kính trọng và phụng dưỡng cha mẹ phải xuất phát từ tấm lòng chân thành.' },
-    { id: 'cd-243', theme: 'hieu-nghia', type: 'Tục ngữ', region: 'Toàn quốc', customId: 'tho-cung-to-tien', verse: 'Uống nước nhớ nguồn,\nĂn quả nhớ kẻ trồng cây.', meaning: 'Lời răn dạy truyền thống về lòng biết ơn đối với tổ tiên và những người đi trước đã tạo dựng thành quả.' },
-    { id: 'cd-244', theme: 'hieu-nghia', type: 'Ca dao', region: 'Toàn quốc', customId: 'le-vu-lan-ram-thang-bay', verse: 'Đêm đêm con thắp đèn trời,\nCầu cho cha mẹ sống đời với con.', meaning: 'Tình cảm tha thiết, lòng hiếu thảo mộc mạc của người con luôn mong cha mẹ bình an, trường thọ.' },
-    { id: 'cd-245', theme: 'hieu-nghia', type: 'Ca dao', region: 'Bắc Bộ', customId: 'le-vu-lan-ram-thang-bay', verse: 'Chiều chiều ra đứng ngõ sau,\nTrông về quê mẹ ruột đau chín chiều.', meaning: 'Nỗi nhớ thương da diết của người con gái lấy chồng xa mỗi khi hướng lòng về cha mẹ và quê nhà.' },
-    { id: 'cd-246', theme: 'hieu-nghia', type: 'Ca dao', region: 'Toàn quốc', customId: 'tho-cung-to-tien', verse: 'Cây có cội mới trổ cành xanh ngọn,\nNước có nguồn mới bể rộng sông sâu.', meaning: 'Nhấn mạnh giá trị nền tảng của cội nguồn dòng tộc; có gốc rễ vững bền thì hậu thế mới hưng thịnh.' },
-    { id: 'cd-247', theme: 'hieu-nghia', type: 'Tục ngữ', region: 'Toàn quốc', customId: 'tho-cung-to-tien', verse: 'Chim có tổ, người có tông,\nNhư cây có cội, như sông có nguồn.', meaning: 'Ai sinh ra cũng có nguồn gốc gia tộc và quê hương để trân trọng, quay về và gìn giữ.' },
-    { id: 'cd-248', theme: 'hieu-nghia', type: 'Ca dao', region: 'Trung Bộ', customId: 'le-vu-lan-ram-thang-bay', verse: 'Mẹ già như chuối ba hương,\nNhư xôi nếp một, như đường mía lau.', meaning: 'Hình ảnh ví von ngọt ngào, trân quý sự dịu hiền, thơm thảo và ấm áp của người mẹ trong gia đình.' },
-    { id: 'cd-249', theme: 'hieu-nghia', type: 'Ca dao', region: 'Nam Bộ', customId: 'le-vu-lan-ram-thang-bay', verse: 'Đi khắp thế gian không ai tốt bằng mẹ,\nGánh nặng cuộc đời không ai khổ bằng cha.', meaning: 'Tôn vinh đức hy sinh thầm lặng và tình thương vô điều kiện của đấng sinh thành suốt cuộc đời.' },
-    { id: 'cd-250', theme: 'hieu-nghia', type: 'Tục ngữ', region: 'Toàn quốc', customId: 'tho-cung-to-tien', verse: 'Đói lòng ăn hạt chà là,\nĐể cơm nuôi mẹ, mẹ già yếu răng.', meaning: 'Đề cao tấm lòng nhường nhịn, chăm lo miếng ăn giấc ngủ cho cha mẹ khi tuổi cao sức yếu.' },
-
-    // 2. Gia đình & Vợ chồng (10)
-    { id: 'cd-251', theme: 'gia-dinh', type: 'Ca dao', region: 'Toàn quốc', customId: 'cuoi-hoi-truyen-thong', verse: 'Thuận vợ thuận chồng,\nTát Biển Đông cũng cạn.', meaning: 'Khi vợ chồng đồng lòng, hòa thuận và sẻ chia thì khó khăn lớn đến mấy cũng có thể vượt qua.' },
-    { id: 'cd-252', theme: 'gia-dinh', type: 'Ca dao', region: 'Toàn quốc', verse: 'Anh em như thể tay chân,\nRách lành đùm bọc, dở hay đỡ đần.', meaning: 'Khuyên anh chị em ruột thịt phải thương yêu, nâng đỡ nhau lúc hoạn nạn cũng như khi sung túc.' },
-    { id: 'cd-253', theme: 'gia-dinh', type: 'Ca dao', region: 'Toàn quốc', verse: 'Khôn ngoan đối đáp người ngoài,\nGà cùng một mẹ chớ hoài đá nhau.', meaning: 'Nhắc nhở người trong cùng một nhà, cùng cộng đồng không nên chia rẽ, hơn thua mà hãy đoàn kết.' },
-    { id: 'cd-254', theme: 'gia-dinh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Chị ngã em nâng,\nMáu chảy ruột mềm.', meaning: 'Tình thân ruột thịt luôn gắn bó mật thiết; khi một người gặp trắc trở, người thân sẽ lập tức chở che.' },
-    { id: 'cd-255', theme: 'gia-dinh', type: 'Ca dao', region: 'Bắc Bộ', customId: 'cuoi-hoi-truyen-thong', verse: 'Râu tôm nấu với ruột bầu,\nChồng chan vợ húp gật đầu khen ngon.', meaning: 'Hạnh phúc gia đình không nằm ở mâm cao cỗ đầy mà ở sự hòa thuận, trân trọng nhau trong bữa cơm giản dị.' },
-    { id: 'cd-256', theme: 'gia-dinh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Chồng giận thì vợ bớt lời,\nCơm sôi nhỏ lửa một đời không khê.', meaning: 'Bí quyết giữ lửa hôn nhân: biết nhường nhịn, hạ giọng đúng lúc để tránh xung đột leo thang.' },
-    { id: 'cd-257', theme: 'gia-dinh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Con có cha như nhà có nóc,\nCon không cha như nòng nọc đứt đuôi.', meaning: 'Khẳng định vai trò trụ cột, che chở và định hướng vững chắc của người cha trong mái ấm.' },
-    { id: 'cd-258', theme: 'gia-dinh', type: 'Ca dao', region: 'Nam Bộ', verse: 'Tay bưng chén muối đĩa gừng,\nGừng cay muối mặn xin đừng quên nhau.', meaning: 'Lời nhắn nhủ thủy chung son sắt giữa vợ chồng, cùng nhau đi qua những ngày gian khó.' },
-    { id: 'cd-259', theme: 'gia-dinh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Một giọt máu đào,\nHơn ao nước lã.', meaning: 'Đề cao tình nghĩa huyết thống bền chặt trong gia tộc so với những mối quan hệ xã giao thoáng qua.' },
-    { id: 'cd-260', theme: 'gia-dinh', type: 'Ca dao', region: 'Trung Bộ', verse: 'Nhà sạch thì mát,\nBát sạch ngon cơm.', meaning: 'Nếp sống gọn gàng, sạch sẽ giúp không gian gia đình dễ chịu, ấm cúng và nuôi dưỡng sức khỏe.' },
-
-    // 3. Đối nhân xử thế (10)
-    { id: 'cd-261', theme: 'doi-nhan', type: 'Ca dao', region: 'Toàn quốc', verse: 'Bầu ơi thương lấy bí cùng,\nTuy rằng khác giống nhưng chung một giàn.', meaning: 'Biểu tượng của tinh thần tương thân tương ái, đoàn kết giữa mọi người dân Việt Nam.' },
-    { id: 'cd-262', theme: 'doi-nhan', type: 'Ca dao', region: 'Toàn quốc', verse: 'Nhiễu điều phủ lấy giá gương,\nNgười trong một nước phải thương nhau cùng.', meaning: 'Khẳng định tình đồng bào sâu nặng, gắn kết và đùm bọc lẫn nhau trong cộng đồng dân tộc.' },
-    { id: 'cd-263', theme: 'doi-nhan', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Lời nói chẳng mất tiền mua,\nLựa lời mà nói cho vừa lòng nhau.', meaning: 'Khuyên con người biết giữ phép lịch sự, chọn cách diễn đạt tinh tế, ôn hòa trong giao tiếp.' },
-    { id: 'cd-264', theme: 'doi-nhan', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Ở hiền gặp lành,\nÁc giả ác báo.', meaning: 'Triết lý nhân quả dân gian khuyến khích sống lương thiện, chân thành để gặt hái điều tốt đẹp.' },
-    { id: 'cd-265', theme: 'doi-nhan', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Một miếng khi đói,\nBằng một gói khi no.', meaning: 'Sự giúp đỡ đúng lúc khó khăn, hoạn nạn tuy nhỏ nhưng quý giá gấp bội lần lúc dư dả.' },
-    { id: 'cd-266', theme: 'doi-nhan', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Bán anh em xa,\nMua láng giềng gần.', meaning: 'Đề cao tình làng nghĩa xóm; hàng xóm gần gũi là người đầu tiên hỗ trợ nhau lúc tắt lửa tối đèn.' },
-    { id: 'cd-267', theme: 'doi-nhan', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Lá lành đùm lá rách,\nLá rách ít đùm lá rách nhiều.', meaning: 'Truyền thống sẻ chia, tương trợ những mảnh đời kém may mắn hơn mình trong xã hội.' },
-    { id: 'cd-268', theme: 'doi-nhan', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Thương người như thể thương thân,\nMình vì mọi người, mọi người vì mình.', meaning: 'Lấy lòng trắc ẩn và sự đồng cảm làm chuẩn mực ứng xử giữa người với người.' },
-    { id: 'cd-269', theme: 'doi-nhan', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Một cây làm chẳng nên non,\nBa cây chụm lại nên hòn núi cao.', meaning: 'Ca ngợi sức mạnh tập thể; sự hợp lực của nhiều người sẽ tạo nên thành quả to lớn.' },
-    { id: 'cd-270', theme: 'doi-nhan', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Giấy rách phải giữ lấy lề,\nĐói cho sạch, rách cho thơm.', meaning: 'Dù hoàn cảnh nghèo khó hay túng thiếu vẫn phải giữ trọn phẩm giá, liêm chính và nề nếp.' },
-
-    // 4. Học hành & Tôn sư (10)
-    { id: 'cd-271', theme: 'hoc-hanh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Không thầy đố mày làm nên,\nHọc thầy không tày học bạn.', meaning: 'Vừa khẳng định vai trò dẫn dắt không thể thiếu của người thầy, vừa đề cao tinh thần học hỏi bạn bè.' },
-    { id: 'cd-272', theme: 'hoc-hanh', type: 'Ca dao', region: 'Toàn quốc', verse: 'Muốn sang thì bắc cầu kiều,\nMuốn con hay chữ thì yêu lấy thầy.', meaning: 'Truyền thống tôn sư trọng đạo lâu đời của cha mẹ Việt khi gửi gắm con em theo học.' },
-    { id: 'cd-273', theme: 'hoc-hanh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Đi một ngày đàng,\nHọc một sàng khôn.', meaning: 'Khuyến khích đi đây đi đó, trải nghiệm thực tế để mở mang tri thức và vốn sống.' },
-    { id: 'cd-274', theme: 'hoc-hanh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Tiên học lễ,\nHậu học văn.', meaning: 'Triết lý giáo dục cổ truyền: trước hết phải rèn đạo đức, lễ phép, sau đó mới trau dồi kiến thức.' },
-    { id: 'cd-275', theme: 'hoc-hanh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Học ăn, học nói,\nHọc gói, học mở.', meaning: 'Việc học diễn ra suốt đời từ những kỹ năng ứng xử, sinh hoạt tinh tế nhất hằng ngày.' },
-    { id: 'cd-276', theme: 'hoc-hanh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Một chữ cũng là thầy,\nNửa chữ cũng là thầy.', meaning: 'Bất cứ ai truyền dạy cho ta dù chỉ một điều nhỏ bé có ích đều xứng đáng được kính trọng.' },
-    { id: 'cd-277', theme: 'hoc-hanh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Có công mài sắt,\nCó ngày nên kim.', meaning: 'Sự kiên trì, bền bỉ rèn luyện từng ngày chắc chắn sẽ dẫn tới thành công.' },
-    { id: 'cd-278', theme: 'hoc-hanh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Học đi đôi với hành,\nVăn ôn võ luyện.', meaning: 'Tri thức chỉ thật sự vững chắc khi được thường xuyên ôn luyện và áp dụng vào thực tiễn.' },
-    { id: 'cd-279', theme: 'hoc-hanh', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Ngọc không mài không sáng,\nNgười không học không khôn.', meaning: 'Tài năng thiên bẩm cũng cần học tập và rèn giũa mới có thể tỏa sáng và trưởng thành.' },
-    { id: 'cd-280', theme: 'hoc-hanh', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Chẳng tham ruộng cả ao liền,\nTham vì cái bút cái nghiên anh đồ.', meaning: 'Trọng chữ nghĩa, tri thức và nhân cách người học trò hơn của cải vật chất.' },
-
-    // 5. Lao động & Cần cù (10)
-    { id: 'cd-281', theme: 'lao-dong', type: 'Ca dao', region: 'Toàn quốc', verse: 'Ai ơi bưng bát cơm đầy,\nDẻo thơm một hạt, đắng cay muôn phần.', meaning: 'Nhắc nhở trân trọng hạt gạo và công sức vất vả một nắng hai sương của người nông dân.' },
-    { id: 'cd-282', theme: 'lao-dong', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Cày đồng đang buổi ban trưa,\nMồ hôi thánh thót như mưa ruộng cày.', meaning: 'Khắc họa chân thực nỗi nhọc nhằn giữa trưa hè của nhà nông để làm ra mùa màng no ấm.' },
-    { id: 'cd-283', theme: 'lao-dong', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Có làm thì mới có ăn,\nKhông dưng ai dễ đem phần đến cho.', meaning: 'Đề cao tinh thần tự lực cánh sinh, lao động chân chính để tạo dựng cuộc sống ấm no.' },
-    { id: 'cd-284', theme: 'lao-dong', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Tấc đất tấc vàng,\nNgười sống đống vàng.', meaning: 'Khẳng định giá trị vô giá của đất đai canh tác và sức lao động sáng tạo của con người.' },
-    { id: 'cd-285', theme: 'lao-dong', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Tay làm hàm nhai,\nTay quai miệng trễ.', meaning: 'Siêng năng làm việc thì có cuộc sống đủ đầy; lười biếng ỷ lại ắt sẽ lâm vào thiếu thốn.' },
-    { id: 'cd-286', theme: 'lao-dong', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Kiến tha lâu cũng đầy tổ,\nTích tiểu thành đại.', meaning: 'Biết chắt chiu, cần mẫn tích lũy từ những việc nhỏ sẽ tạo nên cơ nghiệp vững bền.' },
-    { id: 'cd-287', theme: 'lao-dong', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Nhất nghệ tinh,\nNhất thân vinh.', meaning: 'Chỉ cần tinh thông xuất sắc một nghề cũng đủ lập thân, được xã hội trọng vọng và sống sung túc.' },
-    { id: 'cd-288', theme: 'lao-dong', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Trên đồng cạn, dưới đồng sâu,\nChồng cày vợ cấy, con trâu đi bừa.', meaning: 'Bức tranh lao động đồng quê yên bình, đầm ấm và nhịp nhàng của gia đình nông dân Việt.' },
-    { id: 'cd-289', theme: 'lao-dong', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Năng nhặt chặt bị,\nKhéo ăn thì no, khéo co thì ấm.', meaning: 'Khuyên chăm chỉ làm lụng kết hợp chi tiêu tiết kiệm, biết liệu cơm gắp mắm.' },
-    { id: 'cd-290', theme: 'lao-dong', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Nhất nước, nhì phân,\nTam cần, tứ giống.', meaning: 'Đúc kết bốn yếu tố cốt lõi quyết định năng suất lúa nước của nền nông nghiệp truyền thống Việt Nam.' },
-
-    // 6. Thời tiết & Nông lịch (10)
-    { id: 'cd-291', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Đêm tháng Năm chưa nằm đã sáng,\nNgày tháng Mười chưa cười đã tối.', meaning: 'Quan sát thiên văn chính xác về hiện tượng ngày dài đêm ngắn mùa hạ và ngày ngắn đêm dài mùa đông.' },
-    { id: 'cd-292', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Chuồn chuồn bay thấp thì mưa,\nBay cao thì nắng, bay vừa thì râm.', meaning: 'Kinh nghiệm dự báo thời tiết tài tình qua độ cao bay của chuồn chuồn theo độ ẩm không khí.' },
-    { id: 'cd-293', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Mau sao thì nắng,\nVắng sao thì mưa.', meaning: 'Nhìn bầu trời đêm nhiều sao hay ít sao mây phủ để đoán thời tiết nắng mưa ngày hôm sau.' },
-    { id: 'cd-294', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Ráng mỡ gà,\nCó nhà thì giữ.', meaning: 'Khi chân trời xuất hiện sắc ráng vàng đục như mỡ gà là dấu hiệu sắp có gió bão lớn cần phòng bị.' },
-    { id: 'cd-295', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Bắc Bộ', verse: 'Tháng Bảy kiến bò,\nChỉ lo lại lụt.', meaning: 'Đàn kiến di chuyển lên cao vào tháng 7 âm lịch là tín hiệu thiên nhiên báo trước mưa lớn, ngập lụt.' },
-    { id: 'cd-296', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Bắc Bộ', verse: 'Trăng quầng thì hạn,\nTrăng tán thì mưa.', meaning: 'Quan sát quầng sáng quanh mặt trăng để dự đoán thời tiết khô hanh hay sắp đổ mưa.' },
-    { id: 'cd-297', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Bắc Bộ', verse: 'Én bay thấp mưa ngập bờ ao,\nÉn bay cao mưa rào lại tạnh.', meaning: 'Dựa vào tầm bay săn côn trùng của chim én để đoán trời sắp mưa lớn hay sắp quang đãng.' },
-    { id: 'cd-298', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Bắc Bộ', verse: 'Bao giờ cho đến tháng Ba,\nẾch cắn cổ rắn tha ra ngoài đồng.', meaning: 'Mùa xuân ấm áp tháng 3 âm lịch khi muôn loài hồi sinh sau kỳ ngủ đông, bắt đầu mùa mưa rào.' },
-    { id: 'cd-299', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Bắc Bộ', verse: 'Lúa chiêm lấp ló đầu bờ,\nHễ nghe tiếng sấm phất cờ mà lên.', meaning: 'Mưa dông kèm sấm xuân cung cấp đạm tự nhiên giúp lúa chiêm trổ đòng nhanh và xanh tốt.' },
-    { id: 'cd-300', theme: 'thoi-tiet', type: 'Tục ngữ', region: 'Bắc Bộ', verse: 'Tháng Giêng rét đài,\nTháng Hai rét lộc, tháng Ba rét nàng Bân.', meaning: 'Tổng kết ba đợt rét muộn đặc trưng của mùa xuân miền Bắc gắn với mùa hoa nở và truyền thuyết nàng Bân.' },
-
-    // 7. Ẩm thực & Đời sống (10)
-    { id: 'cd-301', theme: 'am-thuc', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Anh đi anh nhớ quê nhà,\nNhớ canh rau muống, nhớ cà dầm tương.', meaning: 'Bữa cơm đạm bạc với canh rau muống, cà pháo chấm tương là ký ức quê hương sâu đậm nhất của người xa xứ.' },
-    { id: 'cd-302', theme: 'am-thuc', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Con gà cục tác lá chanh,\nCon lợn ủn ỉn mua hành cho tôi.', meaning: 'Quy tắc phối hợp gia vị kinh điển trong ẩm thực Việt: thịt gà đi với lá chanh, thịt lợn hợp với hành.' },
-    { id: 'cd-303', theme: 'am-thuc', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Con chó khóc đứng khóc ngồi,\nBà ơi đi chợ mua tôi đồng riềng.', meaning: 'Vế tiếp nối bài đồng dao ẩm thực dân gian về cách phối hợp gia vị đặc trưng theo từng nguyên liệu.' },
-    { id: 'cd-304', theme: 'am-thuc', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Ăn trông nồi,\nNgồi trông hướng.', meaning: 'Phép lịch sự trên mâm cơm Việt: ăn uống ý tứ, biết nhường nhịn và chọn chỗ ngồi đúng tôn ti trật tự.' },
-    { id: 'cd-305', theme: 'am-thuc', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Cơm tẻ mẹ ruột,\nĐói ăn rau, đau uống thuốc.', meaning: 'Cơm gạo tẻ là nguồn sống bền bỉ hằng ngày không gì thay thế được, nhấn mạnh lối ăn uống thuận tự nhiên.' },
-    { id: 'cd-306', theme: 'am-thuc', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Cốm Vòng, gạo tám Mễ Trì,\nTương Bần, húng Láng còn gì ngon hơn.', meaning: 'Ca ngợi bốn đặc sản ẩm thực trứ danh vùng Thăng Long – Hà Nội xưa.' },
-    { id: 'cd-307', theme: 'am-thuc', type: 'Ca dao', region: 'Nam Bộ', verse: 'Muốn ăn bông súng mắm kho,\nThì vô Đồng Tháp ăn cho đã thèm.', meaning: 'Nhắc đến món ngon dân dã đậm đà hương vị mùa nước nổi của vùng đất Đồng Tháp Mười.' },
-    { id: 'cd-308', theme: 'am-thuc', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Thứ nhất canh cua,\nThứ nhì cà pháo.', meaning: 'Cặp đôi món ăn giải nhiệt bình dị mà khó cưỡng của mùa hè đồng quê Việt Nam.' },
-    { id: 'cd-309', theme: 'am-thuc', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Mùa nào thức nấy,\nĂn kỹ no lâu, cày sâu tốt lúa.', meaning: 'Kinh nghiệm ẩm thực dưỡng sinh: dùng thực phẩm đúng mùa vụ và ăn chậm nhai kỹ tốt cho sức khỏe.' },
-    { id: 'cd-310', theme: 'am-thuc', type: 'Ca dao', region: 'Trung Bộ', verse: 'Đêm khuya ăn bát cháo hành,\nGặp cơn gió lạnh ấm lòng người thương.', meaning: 'Gợi nhớ bát cháo giải cảm dân gian mộc mạc chứa đựng sự quan tâm, chăm sóc ân cần.' },
-
-    // 8. Tình yêu & Giao duyên (10)
-    { id: 'cd-311', theme: 'tinh-yeu', type: 'Ca dao', region: 'Toàn quốc', verse: 'Yêu nhau mấy núi cũng trèo,\nMấy sông cũng lội, mấy đèo cũng qua.', meaning: 'Tình yêu chân thành và mãnh liệt giúp con người vượt qua mọi cách trở địa lý và thử thách.' },
-    { id: 'cd-312', theme: 'tinh-yeu', type: 'Ca dao', region: 'Toàn quốc', verse: 'Khăn thương nhớ ai,\nKhăn rơi xuống đất, khăn thương nhớ ai.', meaning: 'Bài ca dao nỗi nhớ kinh điển mượn chiếc khăn, ngọn đèn, đôi mắt để giãi bày tâm trạng tương tư.' },
-    { id: 'cd-313', theme: 'tinh-yeu', type: 'Ca dao', region: 'Toàn quốc', verse: 'Trèo lên cây bưởi hái hoa,\nBước xuống vườn cà hái nụ tầm xuân.', meaning: 'Lời tỏ tình duyên dáng, kín đáo xen lẫn chút tiếc nuối trong ca dao giao duyên xưa.' },
-    { id: 'cd-314', theme: 'tinh-yeu', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Hôm qua tát nước đầu đình,\nBỏ quên chiếc áo trên cành hoa sen.', meaning: 'Cách mở lời làm quen khéo léo, hóm hỉnh và đầy thi vị của chàng trai làng quê Bắc Bộ.' },
-    { id: 'cd-315', theme: 'tinh-yeu', type: 'Ca dao', region: 'Toàn quốc', verse: 'Thuyền về có nhớ bến chăng,\nBến thì một dạ khăng khăng đợi thuyền.', meaning: 'Hình ảnh ẩn dụ thuyền – bến thể hiện lòng chung thủy sắt son, kiên nhẫn chờ đợi người thương.' },
-    { id: 'cd-316', theme: 'tinh-yeu', type: 'Ca dao', region: 'Bắc Bộ', customId: 'van-hoa-trau-cau-giao-tiep', verse: 'Miếng trầu là đầu câu chuyện,\nTrầu này trầu quế, trầu quyện lòng anh.', meaning: 'Miếng trầu têm cánh phượng là cầu nối mở đầu nhân duyên, gửi gắm tình cảm ý nhị của đôi lứa.' },
-    { id: 'cd-317', theme: 'tinh-yeu', type: 'Ca dao', region: 'Trung Bộ', verse: 'Đêm trăng thanh anh mới hỏi nàng,\nTre non đủ lá đan sàng nên chăng.', meaning: 'Lời ướm hỏi chuyện trăm năm tế nhị qua hình ảnh nghề đan lát quen thuộc ở làng quê.' },
-    { id: 'cd-318', theme: 'tinh-yeu', type: 'Ca dao', region: 'Nam Bộ', verse: 'Đèn Sài Gòn ngọn xanh ngọn đỏ,\nĐèn Mỹ Tho ngọn tỏ ngọn lu.', meaning: 'Mượn ánh đèn sông nước Nam Bộ để bày tỏ nỗi nhớ thương và sự băn khoăn trong tình yêu.' },
-    { id: 'cd-319', theme: 'tinh-yeu', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Ước gì sông rộng một gang,\nBắc cầu dải yếm để chàng sang chơi.', meaning: 'Khát khao gần gũi táo bạo, hồn nhiên và lãng mạn của cô gái Việt trong ca dao cổ.' },
-    { id: 'cd-320', theme: 'tinh-yeu', type: 'Ca dao', region: 'Toàn quốc', verse: 'Đôi ta như thể con tằm,\nCùng ăn một lá, cùng nằm một nong.', meaning: 'Ví sự gắn bó keo sơn, đồng cam cộng khổ của đôi lứa như tằm ăn chung lá dâu.' },
-
-    // 9. Lễ Tết & Hội làng (10)
-    { id: 'cd-321', theme: 'le-tet', type: 'Ca dao', region: 'Bắc Bộ', customId: 'tet-nguyen-dan', verse: 'Thịt mỡ, dưa hành, câu đối đỏ,\nCây nêu, tràng pháo, bánh chưng xanh.', meaning: 'Bức tranh cô đọng nhất những biểu tượng không thể thiếu của ngày Tết Nguyên đán cổ truyền.' },
-    { id: 'cd-322', theme: 'le-tet', type: 'Ca dao', region: 'Toàn quốc', customId: 'tin-nguong-hung-vuong', verse: 'Dù ai đi ngược về xuôi,\nNhớ ngày Giỗ Tổ mùng Mười tháng Ba.', meaning: 'Lời nhắc thiêng liêng về ngày Quốc giỗ Đền Hùng, kết nối lòng hướng về cội nguồn của người Việt.' },
-    { id: 'cd-323', theme: 'le-tet', type: 'Ca dao', region: 'Bắc Bộ', customId: 'tet-nguyen-dan', verse: 'Mùng Một Tết cha, mùng Hai Tết mẹ,\nMùng Ba Tết thầy.', meaning: 'Phong tục chúc Tết đầu xuân thể hiện trọn vẹn đạo hiếu với hai bên nội ngoại và lòng tôn sư trọng đạo.' },
-    { id: 'cd-324', theme: 'le-tet', type: 'Tục ngữ', region: 'Bắc Bộ', customId: 'tet-nguyen-dan', verse: 'Tháng Giêng là tháng ăn chơi,\nTháng Hai trồng đậu, tháng Ba trồng cà.', meaning: 'Phản ánh nhịp điệu nông nhàn hội xuân đầu năm trước khi bước vào vụ mùa bận rộn.' },
-    { id: 'cd-325', theme: 'le-tet', type: 'Ca dao', region: 'Bắc Bộ', customId: 'tet-han-thuc', verse: 'Mùng Ba tháng Ba ăn bánh trôi bánh chay,\nLòng son giữ trọn tháng ngày chẳng phai.', meaning: 'Nhắc tục làm bánh trôi, bánh chay dâng tổ tiên ngày Tết Hàn thực thanh tao.' },
-    { id: 'cd-326', theme: 'le-tet', type: 'Ca dao', region: 'Toàn quốc', customId: 'tet-doan-ngo', verse: 'Tháng Năm ngày tết Đoan dương,\nLà ngày giết sâu bọ, vấn vương rượu nếp.', meaning: 'Phong tục ăn cơm rượu nếp, trái cây đầu mùa sáng mùng 5 tháng 5 âm lịch cầu khỏe mạnh.' },
-    { id: 'cd-327', theme: 'le-tet', type: 'Ca dao', region: 'Toàn quốc', customId: 'tet-trung-thu', verse: 'Tết Trung thu rước đèn đi chơi,\nEm rước đèn đi khắp phố phường.', meaning: 'Không khí rộn ràng, trong trẻo của đêm hội trăng rằm tháng Tám dành cho thiếu nhi và đoàn viên.' },
-    { id: 'cd-328', theme: 'le-tet', type: 'Ca dao', region: 'Bắc Bộ', customId: 'ong-cong-ong-tao', verse: 'Hai mươi ba tháng Chạp tiễn ông Công,\nCá chép hóa rồng vượt vũ môn lên trời.', meaning: 'Lễ cúng tiễn Táo quân về chầu trời, mở đầu không khí rộn ràng chuẩn bị đón Tết.' },
-    { id: 'cd-329', theme: 'le-tet', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Bơi Đăm, rước Giá, hội Thầy,\nVui thì vui vậy chẳng tày Giã La.', meaning: 'Kể tên những hội làng lớn nổi tiếng vùng xứ Đoài – Hà Nội xưa với nghi thức đặc sắc.' },
-    { id: 'cd-330', theme: 'le-tet', type: 'Tục ngữ', region: 'Toàn quốc', customId: 'tet-nguyen-dan', verse: 'Đói ngày giỗ cha,\nNo ba ngày Tết.', meaning: 'Dù quanh năm tằn tiện, người Việt vẫn chăm chút mâm cỗ ngày Tết tươm tất để cầu một năm mới đủ đầy.' },
-
-    // 10. Quê hương & Non sông (10)
-    { id: 'cd-331', theme: 'que-huong', type: 'Ca dao', region: 'Trung Bộ', verse: 'Đường vô xứ Nghệ quanh quanh,\nNon xanh nước biếc như tranh họa đồ.', meaning: 'Ca ngợi vẻ đẹp sơn thủy hữu tình của vùng đất Nghệ An – Hà Tĩnh giàu truyền thống.' },
-    { id: 'cd-332', theme: 'que-huong', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Đồng Đăng có phố Kỳ Lừa,\nCó nàng Tô Thị, có chùa Tam Thanh.', meaning: 'Giới thiệu những thắng cảnh và di tích nổi tiếng vùng biên cương xứ Lạng.' },
-    { id: 'cd-333', theme: 'que-huong', type: 'Ca dao', region: 'Nam Bộ', verse: 'Cần Thơ gạo trắng nước trong,\nAi đi đến đó lòng không muốn về.', meaning: 'Tôn vinh sự trù phú, hiền hòa và mến khách của vùng đất Tây Đô bên dòng sông Hậu.' },
-    { id: 'cd-334', theme: 'que-huong', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Rủ nhau xem cảnh Kiếm Hồ,\nXem cầu Thê Húc, xem chùa Ngọc Sơn.', meaning: 'Gợi nhắc biểu tượng văn hóa – lịch sử trái tim của Thủ đô Hà Nội ngàn năm văn hiến.' },
-    { id: 'cd-335', theme: 'que-huong', type: 'Ca dao', region: 'Trung Bộ', verse: 'Đất Quảng Nam chưa mưa đã thấm,\nRượu Hồng Đào chưa nhấm đã say.', meaning: 'Ca ngợi tấm lòng nồng hậu, chân tình và đặc sản rượu Hồng Đào xứ Quảng.' },
-    { id: 'cd-336', theme: 'que-huong', type: 'Ca dao', region: 'Nam Bộ', verse: 'Nhà Bè nước chảy chia hai,\nAi về Gia Định, Đồng Nai thì về.', meaning: 'Dấu ấn địa danh sông nước gắn liền với hành trình mở cõi phương Nam của cha ông.' },
-    { id: 'cd-337', theme: 'que-huong', type: 'Ca dao', region: 'Nam Bộ', verse: 'Tháp Mười đẹp nhất bông sen,\nViệt Nam đẹp nhất có tên Bác Hồ.', meaning: 'Câu ca dao hiện đại quen thuộc ca ngợi vẻ đẹp thanh cao của sen Đồng Tháp và lòng kính yêu Bác Hồ.' },
-    { id: 'cd-338', theme: 'que-huong', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Đứng bên ni đồng, ngó bên tê đồng mênh mông bát ngát,\nĐứng bên tê đồng, ngó bên ni đồng bát ngát mênh mông.', meaning: 'Vẻ đẹp trù phú, rộng lớn của cánh đồng lúa quê hương tràn đầy sức sống.' },
-    { id: 'cd-339', theme: 'que-huong', type: 'Ca dao', region: 'Trung Bộ', verse: 'Chiều chiều mây phủ Hải Vân,\nChim kêu ghềnh đá gẫm thân thêm buồn.', meaning: 'Khung cảnh hùng vĩ mà trầm lắng của đèo Hải Vân – ranh giới khí hậu và địa lý miền Trung.' },
-    { id: 'cd-340', theme: 'que-huong', type: 'Ca dao', region: 'Toàn quốc', verse: 'Quê hương là chùm khế ngọt,\nCho con trèo hái mỗi ngày.', meaning: 'Hình ảnh thơ – dân gian đi vào lòng bao thế hệ, gắn quê hương với những ký ức tuổi thơ êm đềm.' },
-
-    // 11. Làng nghề & Nghệ thuật (10)
-    { id: 'cd-341', theme: 'lang-nghe', type: 'Ca dao', region: 'Bắc Bộ', customId: 'tranh-dan-gian-dong-ho', verse: 'Hỡi cô thắt lưng bao xanh,\nCó về làng Mái với anh thì về.', meaning: 'Lời mời gọi tự hào về làng Mái (Đông Hồ, Bắc Ninh) – cái nôi của dòng tranh khắc gỗ dân gian.' },
-    { id: 'cd-342', theme: 'lang-nghe', type: 'Ca dao', region: 'Bắc Bộ', customId: 'nghe-gom-bat-trang', verse: 'Ước gì anh lấy được nàng,\nĐể anh mua gạch Bát Tràng về xây.', meaning: 'Ca ngợi chất lượng bền đẹp nổi tiếng nhiều thế kỷ của gạch và gốm làng Bát Tràng.' },
-    { id: 'cd-343', theme: 'lang-nghe', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Chiếu Nga Sơn, gạch Bát Tràng,\nVải tơ Nam Định, lụa hàng Hà Đông.', meaning: 'Điểm danh bốn sản vật thủ công tinh hoa lừng danh của các làng nghề truyền thống Bắc Bộ.' },
-    { id: 'cd-344', theme: 'lang-nghe', type: 'Ca dao', region: 'Trung Bộ', verse: 'Ai về Phú Lộc, Phước Tích,\nMua nồi đất nung nấu cơm thơm lừng.', meaning: 'Tôn vinh nghề gốm cổ Phước Tích (Huế) từng nổi danh tiến vua với độ bền và giữ nhiệt tuyệt vời.' },
-    { id: 'cd-345', theme: 'lang-nghe', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Bán buôn giữ lấy chữ tín,\nKhéo tay hay làm, trăm nghề đều vinh.', meaning: 'Đạo đức nghề nghiệp của nghệ nhân xưa: coi trọng chữ tín và sự tinh xảo trong từng sản phẩm.' },
-    { id: 'cd-346', theme: 'lang-nghe', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Tiếng chày giã cốm đêm trăng,\nHương đồng gió nội gói bằng lá sen.', meaning: 'Gợi vẻ đẹp thi vị của nghề làm cốm cổ truyền mỗi độ thu về đất Bắc.' },
-    { id: 'cd-347', theme: 'lang-nghe', type: 'Ca dao', region: 'Trung Bộ', verse: 'Nón bài thơ gửi người thương,\nSoi lên ánh nắng vấn vương câu hò.', meaning: 'Nghề chằm nón bài thơ xứ Huế kết tinh sự khéo léo thủ công với hồn thơ sông Hương.' },
-    { id: 'cd-348', theme: 'lang-nghe', type: 'Ca dao', region: 'Nam Bộ', verse: 'Đờn kìm, đờn cò hòa nhịp,\nTài tử Nam Bộ đêm trăng giao tình.', meaning: 'Khắc họa không gian sinh hoạt văn hóa Đờn ca tài tử tao nhã của cư dân miệt vườn Nam Bộ.' },
-    { id: 'cd-349', theme: 'lang-nghe', type: 'Ca dao', region: 'Bắc Bộ', verse: 'Người ơi người ở đừng về,\nCâu quan họ đọng tình quê Kinh Bắc.', meaning: 'Giai điệu lưu luyến đặc trưng của Dân ca Quan họ Bắc Ninh trong những canh hát giao duyên.' },
-    { id: 'cd-350', theme: 'lang-nghe', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Sinh nghề tử nghiệp,\nĂn cây nào rào cây ấy.', meaning: 'Lòng thủy chung, tận tâm gắn bó và bảo vệ nghề truyền thống của cha ông.' },
-
-    // 12. Trào phúng & Kinh nghiệm sống (10)
-    { id: 'cd-351', theme: 'trao-phung', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Cái khó ló cái khôn,\nTrong cái rủi có cái may.', meaning: 'Khích lệ tinh thần lạc quan và óc sáng tạo vượt nghịch cảnh khi gặp khó khăn.' },
-    { id: 'cd-352', theme: 'trao-phung', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Chớ thấy sóng cả mà ngã tay chèo,\nThua keo này ta bày keo khác.', meaning: 'Khuyên giữ bản lĩnh vững vàng, không bỏ cuộc trước thất bại tạm thời.' },
-    { id: 'cd-353', theme: 'trao-phung', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Đi hỏi già,\nVề nhà hỏi trẻ.', meaning: 'Người cao tuổi giàu kinh nghiệm từng trải, còn trẻ nhỏ lại hồn nhiên trung thực — biết lắng nghe đúng đối tượng.' },
-    { id: 'cd-354', theme: 'trao-phung', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Gần mực thì đen,\nGần đèn thì rạng.', meaning: 'Môi trường sống và bạn bè có sức ảnh hưởng rất lớn tới nhân cách và sự tiến bộ của mỗi người.' },
-    { id: 'cd-355', theme: 'trao-phung', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Tốt gỗ hơn tốt nước sơn,\nXấu người đẹp nết còn hơn đẹp người.', meaning: 'Đề cao phẩm chất, giá trị cốt lõi bên trong hơn vẻ hào nhoáng bề ngoài.' },
-    { id: 'cd-356', theme: 'trao-phung', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Uốn cây từ thuở còn non,\nDạy con từ thuở còn thơ mới nên.', meaning: 'Nhấn mạnh tầm quan trọng của việc giáo dục, rèn nếp sống tốt ngay từ lứa tuổi nhỏ.' },
-    { id: 'cd-357', theme: 'trao-phung', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Trăm nghe không bằng một thấy,\nTrăm thấy không bằng một làm.', meaning: 'Đề cao sự kiểm chứng trực tiếp và thực hành trải nghiệm hơn lời đồn đoán.' },
-    { id: 'cd-358', theme: 'trao-phung', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Thất bại là mẹ thành công,\nĐường đi khó không khó vì ngăn sông cách núi.', meaning: 'Mỗi lần vấp ngã là một bài học quý để rút kinh nghiệm và vươn tới thành quả bền vững.' },
-    { id: 'cd-359', theme: 'trao-phung', type: 'Ca dao', region: 'Toàn quốc', verse: 'Con mèo mà trèo cây cau,\nHỏi thăm chú chuột đi đâu vắng nhà.', meaning: 'Câu ca dao trào phúng hóm hỉnh chế giễu sự giả vờ ân cần nhưng ẩn giấu ý đồ.' },
-    { id: 'cd-360', theme: 'trao-phung', type: 'Tục ngữ', region: 'Toàn quốc', verse: 'Một nụ cười bằng mười thang thuốc bổ,\nSống vui sống khỏe trẻ mãi không già.', meaning: 'Khẳng định giá trị kỳ diệu của tinh thần lạc quan, vui vẻ đối với sức khỏe thể chất và tâm hồn.' }
-  ];
+  {
+    "id": "cd-241",
+    "theme": "hieu-nghia",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "customId": "tho-cung-to-tien",
+    "verse": "Chim có tổ, người có tông.",
+    "meaning": "Khẳng định mỗi con người đều có cội nguồn dòng tộc, nhắc nhở giữ gìn đạo hiếu và lòng biết ơn tổ tiên."
+  },
+  {
+    "id": "cd-242",
+    "theme": "hieu-nghia",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "customId": "le-vu-lan-ram-thang-bay",
+    "verse": "Một lòng thờ mẹ kính cha,\nCho tròn chữ hiếu mới là đạo con.",
+    "meaning": "Chữ hiếu là gốc rễ của đạo làm người; sự kính trọng và phụng dưỡng cha mẹ phải xuất phát từ tấm lòng chân thành."
+  },
+  {
+    "id": "cd-243",
+    "theme": "hieu-nghia",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "customId": "tho-cung-to-tien",
+    "verse": "Uống nước nhớ nguồn,\nĂn quả nhớ kẻ trồng cây.",
+    "meaning": "Lời răn dạy truyền thống về lòng biết ơn đối với tổ tiên và những người đi trước đã tạo dựng thành quả."
+  },
+  {
+    "id": "cd-244",
+    "theme": "hieu-nghia",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "customId": "le-vu-lan-ram-thang-bay",
+    "verse": "Đêm đêm con thắp đèn trời,\nCầu cho cha mẹ sống đời với con.",
+    "meaning": "Tình cảm tha thiết, lòng hiếu thảo mộc mạc của người con luôn mong cha mẹ bình an, trường thọ."
+  },
+  {
+    "id": "cd-245",
+    "theme": "hieu-nghia",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "customId": "le-vu-lan-ram-thang-bay",
+    "verse": "Chiều chiều ra đứng ngõ sau,\nTrông về quê mẹ ruột đau chín chiều.",
+    "meaning": "Nỗi nhớ thương da diết của người con gái lấy chồng xa mỗi khi hướng lòng về cha mẹ và quê nhà."
+  },
+  {
+    "id": "cd-246",
+    "theme": "hieu-nghia",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "customId": "tho-cung-to-tien",
+    "verse": "Cây có cội mới trổ cành xanh ngọn,\nNước có nguồn mới bể rộng sông sâu.",
+    "meaning": "Nhấn mạnh giá trị nền tảng của cội nguồn dòng tộc; có gốc rễ vững bền thì hậu thế mới hưng thịnh."
+  },
+  {
+    "id": "cd-247",
+    "theme": "hieu-nghia",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "customId": "tho-cung-to-tien",
+    "verse": "Đói cho sạch, rách cho thơm,\nGiữ gìn gia đạo chớ sờn lòng son.",
+    "meaning": "Lời răn về khí tiết và gia phong: dù hoàn cảnh khó khăn vẫn giữ trọn phẩm giá, thanh bạch để xứng với nếp nhà tổ tiên."
+  },
+  {
+    "id": "cd-248",
+    "theme": "hieu-nghia",
+    "type": "Ca dao",
+    "region": "Trung Bộ",
+    "customId": "le-vu-lan-ram-thang-bay",
+    "verse": "Mẹ già như chuối ba hương,\nNhư xôi nếp một, như đường mía lau.",
+    "meaning": "Hình ảnh ví von ngọt ngào, trân quý sự dịu hiền, thơm thảo và ấm áp của người mẹ trong gia đình."
+  },
+  {
+    "id": "cd-249",
+    "theme": "hieu-nghia",
+    "type": "Ca dao",
+    "region": "Nam Bộ",
+    "customId": "le-vu-lan-ram-thang-bay",
+    "verse": "Còn cha gót đỏ như son,\nĐến khi cha mất gót con đen sì.",
+    "meaning": "Nỗi lòng xót xa khi mất đi điểm tựa của đấng sinh thành, nhắc con cháu trân trọng và báo hiếu cha mẹ khi còn sống."
+  },
+  {
+    "id": "cd-250",
+    "theme": "hieu-nghia",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "customId": "tho-cung-to-tien",
+    "verse": "Đói lòng ăn hạt chà là,\nĐể cơm nuôi mẹ, mẹ già yếu răng.",
+    "meaning": "Đề cao tấm lòng nhường nhịn, chăm lo miếng ăn giấc ngủ cho cha mẹ khi tuổi cao sức yếu."
+  },
+  {
+    "id": "cd-251",
+    "theme": "gia-dinh",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "customId": "cuoi-hoi-truyen-thong",
+    "verse": "Của chồng công vợ,\nĐồng lòng dựng xây nên cửa nên nhà.",
+    "meaning": "Tôn vinh sự chung sức đồng lòng của vợ chồng trong việc gây dựng kinh tế và giữ gìn hạnh phúc gia đình."
+  },
+  {
+    "id": "cd-252",
+    "theme": "gia-dinh",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Anh em như thể tay chân,\nRách lành đùm bọc, dở hay đỡ đần.",
+    "meaning": "Khuyên anh chị em ruột thịt phải thương yêu, nâng đỡ nhau lúc hoạn nạn cũng như khi sung túc."
+  },
+  {
+    "id": "cd-253",
+    "theme": "gia-dinh",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Khôn ngoan đối đáp người ngoài,\nGà cùng một mẹ chớ hoài đá nhau.",
+    "meaning": "Nhắc nhở người trong cùng một nhà, cùng cộng đồng không nên chia rẽ, hơn thua mà hãy đoàn kết."
+  },
+  {
+    "id": "cd-254",
+    "theme": "gia-dinh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Chị ngã em nâng,\nMáu chảy ruột mềm.",
+    "meaning": "Tình thân ruột thịt luôn gắn bó mật thiết; khi một người gặp trắc trở, người thân sẽ lập tức chở che."
+  },
+  {
+    "id": "cd-255",
+    "theme": "gia-dinh",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "customId": "cuoi-hoi-truyen-thong",
+    "verse": "Râu tôm nấu với ruột bầu,\nChồng chan vợ húp gật đầu khen ngon.",
+    "meaning": "Hạnh phúc gia đình không nằm ở mâm cao cỗ đầy mà ở sự hòa thuận, trân trọng nhau trong bữa cơm giản dị."
+  },
+  {
+    "id": "cd-256",
+    "theme": "gia-dinh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Chồng giận thì vợ bớt lời,\nCơm sôi nhỏ lửa một đời không khê.",
+    "meaning": "Bí quyết giữ lửa hôn nhân: biết nhường nhịn, hạ giọng đúng lúc để tránh xung đột leo thang."
+  },
+  {
+    "id": "cd-257",
+    "theme": "gia-dinh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Chị ngã em nâng, anh em thuận hòa.",
+    "meaning": "Đề cao tình ruột thịt đùm bọc, nâng đỡ nhau vượt qua hoạn nạn trong gia đình Việt."
+  },
+  {
+    "id": "cd-258",
+    "theme": "gia-dinh",
+    "type": "Ca dao",
+    "region": "Nam Bộ",
+    "verse": "Tay bưng chén muối đĩa gừng,\nGừng cay muối mặn xin đừng quên nhau.",
+    "meaning": "Lời nhắn nhủ thủy chung son sắt giữa vợ chồng, cùng nhau đi qua những ngày gian khó."
+  },
+  {
+    "id": "cd-259",
+    "theme": "gia-dinh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Một giọt máu đào,\nHơn ao nước lã.",
+    "meaning": "Đề cao tình nghĩa huyết thống bền chặt trong gia tộc so với những mối quan hệ xã giao thoáng qua."
+  },
+  {
+    "id": "cd-260",
+    "theme": "gia-dinh",
+    "type": "Ca dao",
+    "region": "Trung Bộ",
+    "verse": "Khéo ăn thì no,\nKhéo co thì ấm.",
+    "meaning": "Khuyên nếp sống vun vén, biết liệu cơm gắp mắm và tiết kiệm hợp lý để giữ gia đình luôn đủ đầy, bình an."
+  },
+  {
+    "id": "cd-261",
+    "theme": "doi-nhan",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Bầu ơi thương lấy bí cùng,\nTuy rằng khác giống nhưng chung một giàn.",
+    "meaning": "Biểu tượng của tinh thần tương thân tương ái, đoàn kết giữa mọi người dân Việt Nam."
+  },
+  {
+    "id": "cd-262",
+    "theme": "doi-nhan",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Nhiễu điều phủ lấy giá gương,\nNgười trong một nước phải thương nhau cùng.",
+    "meaning": "Khẳng định tình đồng bào sâu nặng, gắn kết và đùm bọc lẫn nhau trong cộng đồng dân tộc."
+  },
+  {
+    "id": "cd-263",
+    "theme": "doi-nhan",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Lời nói chẳng mất tiền mua,\nLựa lời mà nói cho vừa lòng nhau.",
+    "meaning": "Khuyên con người biết giữ phép lịch sự, chọn cách diễn đạt tinh tế, ôn hòa trong giao tiếp."
+  },
+  {
+    "id": "cd-264",
+    "theme": "doi-nhan",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Ở hiền gặp lành,\nÁc giả ác báo.",
+    "meaning": "Triết lý nhân quả dân gian khuyến khích sống lương thiện, chân thành để gặt hái điều tốt đẹp."
+  },
+  {
+    "id": "cd-265",
+    "theme": "doi-nhan",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Một miếng khi đói,\nBằng một gói khi no.",
+    "meaning": "Sự giúp đỡ đúng lúc khó khăn, hoạn nạn tuy nhỏ nhưng quý giá gấp bội lần lúc dư dả."
+  },
+  {
+    "id": "cd-266",
+    "theme": "doi-nhan",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Hàng xóm tối lửa tắt đèn có nhau.",
+    "meaning": "Đề cao tình làng nghĩa xóm gắn bó, sẵn lòng tương trợ nhau lúc hoạn nạn, khó khăn."
+  },
+  {
+    "id": "cd-267",
+    "theme": "doi-nhan",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Lá lành đùm lá rách,\nLá rách ít đùm lá rách nhiều.",
+    "meaning": "Truyền thống sẻ chia, tương trợ những mảnh đời kém may mắn hơn mình trong xã hội."
+  },
+  {
+    "id": "cd-268",
+    "theme": "doi-nhan",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Thương người như thể thương thân,\nMình vì mọi người, mọi người vì mình.",
+    "meaning": "Lấy lòng trắc ẩn và sự đồng cảm làm chuẩn mực ứng xử giữa người với người."
+  },
+  {
+    "id": "cd-269",
+    "theme": "doi-nhan",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Ở hiền thì lại gặp lành,\nNhững người nhân đức trời dành phúc cho.",
+    "meaning": "Đúc kết triết lý nhân quả và sống thiện lương của người Việt: sống ngay thẳng, nhân hậu tất sẽ đón nhận bình an, phúc đức."
+  },
+  {
+    "id": "cd-270",
+    "theme": "doi-nhan",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Giấy rách phải giữ lấy lề,\nĐói cho sạch, rách cho thơm.",
+    "meaning": "Dù hoàn cảnh nghèo khó hay túng thiếu vẫn phải giữ trọn phẩm giá, liêm chính và nề nếp."
+  },
+  {
+    "id": "cd-271",
+    "theme": "hoc-hanh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Không thầy đố mày làm nên,\nHọc thầy không tày học bạn.",
+    "meaning": "Vừa khẳng định vai trò dẫn dắt không thể thiếu của người thầy, vừa đề cao tinh thần học hỏi bạn bè."
+  },
+  {
+    "id": "cd-272",
+    "theme": "hoc-hanh",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Dốt đến đâu học lâu cũng biết.",
+    "meaning": "Khích lệ tinh thần kiên trì học tập suốt đời: bất kỳ ai chăm chỉ rèn luyện cũng sẽ thông suốt."
+  },
+  {
+    "id": "cd-273",
+    "theme": "hoc-hanh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Đi một ngày đàng,\nHọc một sàng khôn.",
+    "meaning": "Khuyến khích đi đây đi đó, trải nghiệm thực tế để mở mang tri thức và vốn sống."
+  },
+  {
+    "id": "cd-274",
+    "theme": "hoc-hanh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Ngọc không mài không sáng,\nNgười không học không biết lý.",
+    "meaning": "Đề cao việc tự rèn luyện và học hỏi suốt đời để trau dồi trí tuệ, phẩm hạnh và hiểu rõ đạo lý làm người."
+  },
+  {
+    "id": "cd-275",
+    "theme": "hoc-hanh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Học ăn, học nói,\nHọc gói, học mở.",
+    "meaning": "Việc học diễn ra suốt đời từ những kỹ năng ứng xử, sinh hoạt tinh tế nhất hằng ngày."
+  },
+  {
+    "id": "cd-276",
+    "theme": "hoc-hanh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Một chữ cũng là thầy,\nNửa chữ cũng là thầy.",
+    "meaning": "Bất cứ ai truyền dạy cho ta dù chỉ một điều nhỏ bé có ích đều xứng đáng được kính trọng."
+  },
+  {
+    "id": "cd-277",
+    "theme": "hoc-hanh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Có công mài sắt,\nCó ngày nên kim.",
+    "meaning": "Sự kiên trì, bền bỉ rèn luyện từng ngày chắc chắn sẽ dẫn tới thành công."
+  },
+  {
+    "id": "cd-278",
+    "theme": "hoc-hanh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Học đi đôi với hành,\nVăn ôn võ luyện.",
+    "meaning": "Tri thức chỉ thật sự vững chắc khi được thường xuyên ôn luyện và áp dụng vào thực tiễn."
+  },
+  {
+    "id": "cd-279",
+    "theme": "hoc-hanh",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Lửa thử vàng, gian nan thử sức.",
+    "meaning": "Nhấn mạnh giá trị của rèn luyện và thử thách trong hành trình học tập, trưởng thành."
+  },
+  {
+    "id": "cd-280",
+    "theme": "hoc-hanh",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Chẳng tham ruộng cả ao liền,\nTham vì cái bút cái nghiên anh đồ.",
+    "meaning": "Trọng chữ nghĩa, tri thức và nhân cách người học trò hơn của cải vật chất."
+  },
+  {
+    "id": "cd-281",
+    "theme": "lao-dong",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Ai ơi bưng bát cơm đầy,\nDẻo thơm một hạt, đắng cay muôn phần.",
+    "meaning": "Nhắc nhở trân trọng hạt gạo và công sức vất vả một nắng hai sương của người nông dân."
+  },
+  {
+    "id": "cd-282",
+    "theme": "lao-dong",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Cày đồng đang buổi ban trưa,\nMồ hôi thánh thót như mưa ruộng cày.",
+    "meaning": "Khắc họa chân thực nỗi nhọc nhằn giữa trưa hè của nhà nông để làm ra mùa màng no ấm."
+  },
+  {
+    "id": "cd-283",
+    "theme": "lao-dong",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Có làm thì mới có ăn,\nKhông dưng ai dễ đem phần đến cho.",
+    "meaning": "Đề cao tinh thần tự lực cánh sinh, lao động chân chính để tạo dựng cuộc sống ấm no."
+  },
+  {
+    "id": "cd-284",
+    "theme": "lao-dong",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Tấc đất tấc vàng,\nNgười sống đống vàng.",
+    "meaning": "Khẳng định giá trị vô giá của đất đai canh tác và sức lao động sáng tạo của con người."
+  },
+  {
+    "id": "cd-285",
+    "theme": "lao-dong",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Tay làm hàm nhai,\nTay quai miệng trễ.",
+    "meaning": "Siêng năng làm việc thì có cuộc sống đủ đầy; lười biếng ỷ lại ắt sẽ lâm vào thiếu thốn."
+  },
+  {
+    "id": "cd-286",
+    "theme": "lao-dong",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Kiến tha lâu cũng đầy tổ,\nTích tiểu thành đại.",
+    "meaning": "Biết chắt chiu, cần mẫn tích lũy từ những việc nhỏ sẽ tạo nên cơ nghiệp vững bền."
+  },
+  {
+    "id": "cd-287",
+    "theme": "lao-dong",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Nước chảy đá mòn.",
+    "meaning": "Sức mạnh của sự kiên trì bền bỉ: việc khó đến đâu, làm đều đặn lâu ngày cũng sẽ thành công."
+  },
+  {
+    "id": "cd-288",
+    "theme": "lao-dong",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Trên đồng cạn, dưới đồng sâu,\nChồng cày vợ cấy, con trâu đi bừa.",
+    "meaning": "Bức tranh lao động đồng quê yên bình, đầm ấm và nhịp nhàng của gia đình nông dân Việt."
+  },
+  {
+    "id": "cd-289",
+    "theme": "lao-dong",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Năng nhặt chặt bị.",
+    "meaning": "Khuyên biết cần kiệm, tích lũy từng chút nhỏ bé mỗi ngày để xây dựng cơ nghiệp vững bền."
+  },
+  {
+    "id": "cd-290",
+    "theme": "lao-dong",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Nhất nước, nhì phân,\nTam cần, tứ giống.",
+    "meaning": "Đúc kết bốn yếu tố cốt lõi quyết định năng suất lúa nước của nền nông nghiệp truyền thống Việt Nam."
+  },
+  {
+    "id": "cd-291",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Đêm tháng Năm chưa nằm đã sáng,\nNgày tháng Mười chưa cười đã tối.",
+    "meaning": "Quan sát thiên văn chính xác về hiện tượng ngày dài đêm ngắn mùa hạ và ngày ngắn đêm dài mùa đông."
+  },
+  {
+    "id": "cd-292",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Chuồn chuồn bay thấp thì mưa,\nBay cao thì nắng, bay vừa thì râm.",
+    "meaning": "Kinh nghiệm dự báo thời tiết tài tình qua độ cao bay của chuồn chuồn theo độ ẩm không khí."
+  },
+  {
+    "id": "cd-293",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Mau sao thì nắng,\nVắng sao thì mưa.",
+    "meaning": "Nhìn bầu trời đêm nhiều sao hay ít sao mây phủ để đoán thời tiết nắng mưa ngày hôm sau."
+  },
+  {
+    "id": "cd-294",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Ráng mỡ gà,\nCó nhà thì giữ.",
+    "meaning": "Khi chân trời xuất hiện sắc ráng vàng đục như mỡ gà là dấu hiệu sắp có gió bão lớn cần phòng bị."
+  },
+  {
+    "id": "cd-295",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Bắc Bộ",
+    "verse": "Tháng Bảy kiến bò,\nChỉ lo lại lụt.",
+    "meaning": "Đàn kiến di chuyển lên cao vào tháng 7 âm lịch là tín hiệu thiên nhiên báo trước mưa lớn, ngập lụt."
+  },
+  {
+    "id": "cd-296",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Bắc Bộ",
+    "verse": "Trăng quầng thì hạn,\nTrăng tán thì mưa.",
+    "meaning": "Quan sát quầng sáng quanh mặt trăng để dự đoán thời tiết khô hanh hay sắp đổ mưa."
+  },
+  {
+    "id": "cd-297",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Bắc Bộ",
+    "verse": "Én bay thấp mưa ngập bờ ao,\nÉn bay cao mưa rào lại tạnh.",
+    "meaning": "Dựa vào tầm bay săn côn trùng của chim én để đoán trời sắp mưa lớn hay sắp quang đãng."
+  },
+  {
+    "id": "cd-298",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Bắc Bộ",
+    "verse": "Bao giờ cho đến tháng Ba,\nẾch cắn cổ rắn tha ra ngoài đồng.",
+    "meaning": "Mùa xuân ấm áp tháng 3 âm lịch khi muôn loài hồi sinh sau kỳ ngủ đông, bắt đầu mùa mưa rào."
+  },
+  {
+    "id": "cd-299",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Bắc Bộ",
+    "verse": "Cơn đằng Đông vừa trông vừa chạy,\nCơn đằng Nam vừa làm vừa chơi.",
+    "meaning": "Kinh nghiệm dự báo mưa bão sắc bén của cư dân nông nghiệp Việt Nam qua hướng mây kéo đến."
+  },
+  {
+    "id": "cd-300",
+    "theme": "thoi-tiet",
+    "type": "Tục ngữ",
+    "region": "Bắc Bộ",
+    "verse": "Tháng Giêng rét đài,\nTháng Hai rét lộc, tháng Ba rét nàng Bân.",
+    "meaning": "Tổng kết ba đợt rét muộn đặc trưng của mùa xuân miền Bắc gắn với mùa hoa nở và truyền thuyết nàng Bân."
+  },
+  {
+    "id": "cd-301",
+    "theme": "am-thuc",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Thịt gà cơm nếp đàn bà,\nCả ba thứ ấy thật là khó tiêu.",
+    "meaning": "Lời nhắc hóm hỉnh trong dân gian về việc ăn uống điều độ, biết giữ gìn sức khỏe và tiết chế trong tiệc tùng."
+  },
+  {
+    "id": "cd-302",
+    "theme": "am-thuc",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Con gà cục tác lá chanh,\nCon lợn ủn ỉn mua hành cho tôi.",
+    "meaning": "Quy tắc phối hợp gia vị kinh điển trong ẩm thực Việt: thịt gà đi với lá chanh, thịt lợn hợp với hành."
+  },
+  {
+    "id": "cd-303",
+    "theme": "am-thuc",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Con chó khóc đứng khóc ngồi,\nBà ơi đi chợ mua tôi đồng riềng.",
+    "meaning": "Vế tiếp nối bài đồng dao ẩm thực dân gian về cách phối hợp gia vị đặc trưng theo từng nguyên liệu."
+  },
+  {
+    "id": "cd-304",
+    "theme": "am-thuc",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Miếng ngon nhớ lâu,\nLời đau nhớ đời.",
+    "meaning": "Khuyên giữ lời ăn tiếng nói cẩn trọng, ôn hòa vì sự tử tế hay lời nói tổn thương đều in sâu trong lòng người."
+  },
+  {
+    "id": "cd-305",
+    "theme": "am-thuc",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Cơm tẻ mẹ ruột,\nĐói ăn rau, đau uống thuốc.",
+    "meaning": "Cơm gạo tẻ là nguồn sống bền bỉ hằng ngày không gì thay thế được, nhấn mạnh lối ăn uống thuận tự nhiên."
+  },
+  {
+    "id": "cd-306",
+    "theme": "am-thuc",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Dưa La, húng Láng, ngổ Đầm,\nCá rô Đầm Sét, sâm cầm Hồ Tây.",
+    "meaning": "Ghi nhớ những sản vật trứ danh gắn liền với địa danh kinh kỳ Thăng Long – Hà Nội xưa."
+  },
+  {
+    "id": "cd-307",
+    "theme": "am-thuc",
+    "type": "Ca dao",
+    "region": "Nam Bộ",
+    "verse": "Muốn ăn bông súng mắm kho,\nThì vô Đồng Tháp ăn cho đã thèm.",
+    "meaning": "Nhắc đến món ngon dân dã đậm đà hương vị mùa nước nổi của vùng đất Đồng Tháp Mười."
+  },
+  {
+    "id": "cd-308",
+    "theme": "am-thuc",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Thứ nhất canh cua,\nThứ nhì cà pháo.",
+    "meaning": "Cặp đôi món ăn giải nhiệt bình dị mà khó cưỡng của mùa hè đồng quê Việt Nam."
+  },
+  {
+    "id": "cd-309",
+    "theme": "am-thuc",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Mùa nào thức nấy,\nĂn kỹ no lâu, cày sâu tốt lúa.",
+    "meaning": "Kinh nghiệm ẩm thực dưỡng sinh: dùng thực phẩm đúng mùa vụ và ăn chậm nhai kỹ tốt cho sức khỏe."
+  },
+  {
+    "id": "cd-310",
+    "theme": "am-thuc",
+    "type": "Ca dao",
+    "region": "Trung Bộ",
+    "verse": "Đêm khuya ăn bát cháo hành,\nGặp cơn gió lạnh ấm lòng người thương.",
+    "meaning": "Gợi nhớ bát cháo giải cảm dân gian mộc mạc chứa đựng sự quan tâm, chăm sóc ân cần."
+  },
+  {
+    "id": "cd-311",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Yêu nhau mấy núi cũng trèo,\nMấy sông cũng lội, mấy đèo cũng qua.",
+    "meaning": "Tình yêu chân thành và mãnh liệt giúp con người vượt qua mọi cách trở địa lý và thử thách."
+  },
+  {
+    "id": "cd-312",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Khăn thương nhớ ai,\nKhăn rơi xuống đất, khăn thương nhớ ai.",
+    "meaning": "Bài ca dao nỗi nhớ kinh điển mượn chiếc khăn, ngọn đèn, đôi mắt để giãi bày tâm trạng tương tư."
+  },
+  {
+    "id": "cd-313",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Trèo lên cây bưởi hái hoa,\nBước xuống vườn cà hái nụ tầm xuân.",
+    "meaning": "Lời tỏ tình duyên dáng, kín đáo xen lẫn chút tiếc nuối trong ca dao giao duyên xưa."
+  },
+  {
+    "id": "cd-314",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Hôm qua tát nước đầu đình,\nBỏ quên chiếc áo trên cành hoa sen.",
+    "meaning": "Cách mở lời làm quen khéo léo, hóm hỉnh và đầy thi vị của chàng trai làng quê Bắc Bộ."
+  },
+  {
+    "id": "cd-315",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Thuyền về có nhớ bến chăng,\nBến thì một dạ khăng khăng đợi thuyền.",
+    "meaning": "Hình ảnh ẩn dụ thuyền – bến thể hiện lòng chung thủy sắt son, kiên nhẫn chờ đợi người thương."
+  },
+  {
+    "id": "cd-316",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "customId": "van-hoa-trau-cau-giao-tiep",
+    "verse": "Trầu xanh, cau trắng, chay hồng,\nVôi pha với nghĩa, thuốc nồng với duyên.",
+    "meaning": "Hình ảnh miếng trầu đầy đủ vị cay nồng biểu trưng cho tình nghĩa son sắt, gắn bó của đôi lứa."
+  },
+  {
+    "id": "cd-317",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Trung Bộ",
+    "verse": "Đêm trăng thanh anh mới hỏi nàng,\nTre non đủ lá đan sàng nên chăng.",
+    "meaning": "Lời ướm hỏi chuyện trăm năm tế nhị qua hình ảnh nghề đan lát quen thuộc ở làng quê."
+  },
+  {
+    "id": "cd-318",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Nam Bộ",
+    "verse": "Đèn Sài Gòn ngọn xanh ngọn đỏ,\nĐèn Mỹ Tho ngọn tỏ ngọn lu.",
+    "meaning": "Mượn ánh đèn sông nước Nam Bộ để bày tỏ nỗi nhớ thương và sự băn khoăn trong tình yêu."
+  },
+  {
+    "id": "cd-319",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Nhớ ai bổi hổi bồi hồi,\nNhư đứng đống lửa như ngồi đống than.",
+    "meaning": "Diễn tả nỗi nhớ thương da diết, bồn chồn không yên trong ca dao tình yêu truyền thống."
+  },
+  {
+    "id": "cd-320",
+    "theme": "tinh-yeu",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Đôi ta như thể con tằm,\nCùng ăn một lá, cùng nằm một nong.",
+    "meaning": "Ví sự gắn bó keo sơn, đồng cam cộng khổ của đôi lứa như tằm ăn chung lá dâu."
+  },
+  {
+    "id": "cd-321",
+    "theme": "le-tet",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "customId": "tet-nguyen-dan",
+    "verse": "Tháng Chạp là tháng trồng khoai,\nTháng Giêng trồng đậu, tháng Hai trồng cà.",
+    "meaning": "Ghi nhớ nhịp thời vụ gieo trồng nối tiếp nhau từ cuối đông sang mùa xuân của nhà nông đồng bằng Bắc Bộ."
+  },
+  {
+    "id": "cd-322",
+    "theme": "le-tet",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "customId": "tin-nguong-hung-vuong",
+    "verse": "Tháng Tư đong đậu nấu chè,\nĂn Tết Đoan Ngọ trở về tháng Năm.",
+    "meaning": "Nhắc nhịp lễ tiết nối tiếp trong năm Âm lịch từ vụ thu hoạch đậu tháng Tư đến Tết Đoan Ngọ mùng 5 tháng 5."
+  },
+  {
+      "id": "cd-323",
+      "type": "Tục ngữ",
+      "region": "Bắc Bộ",
+      "theme": "le-tet",
+      "verse": "Tháng Tám nắng rám trái bưởi.",
+      "meaning": "Kinh nghiệm nông lịch cổ truyền: nắng hanh tháng Tám Âm lịch làm vỏ bưởi rám vàng, ruột chín ngọt đúng dịp chuẩn bị mâm cỗ Trung Thu."
+  },
+  {
+      "id": "cd-324",
+      "type": "Ca dao",
+      "region": "Bắc Bộ",
+      "theme": "le-tet",
+      "verse": "Bao giờ cho đến tháng Mười,\nThổi nồi cơm nếp vừa cười vừa ăn.",
+      "meaning": "Ca dao nông lịch thể hiện niềm vui được mùa gặt hái vụ mùa tháng Mười Âm lịch, gắn với Tết Cơm mới (Tết Hạ Nguyên)."
+  },
+  {
+      "id": "cd-325",
+      "type": "Tục ngữ",
+      "region": "Toàn quốc",
+      "theme": "le-tet",
+      "verse": "Một nghề cho chín, còn hơn chín nghề.",
+      "meaning": "Tục ngữ khuyên người làm nghề và học trò phải chuyên tâm, rèn luyện sâu sắc một nghề đến độ tinh thông thay vì làm qua loa nhiều thứ."
+  },
+  {
+    "id": "cd-326",
+    "theme": "le-tet",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "customId": "tet-doan-ngo",
+    "verse": "Tháng Tám gió mát trăng thanh,\nĐêm rằm phá cỗ quây quần vui vầy.",
+    "meaning": "Gợi không khí ấm áp, đoàn viên của đêm rằm Trung thu tháng Tám Âm lịch."
+  },
+  {
+    "id": "cd-327",
+    "theme": "le-tet",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "customId": "tet-trung-thu",
+    "verse": "Tết Trung thu rước đèn đi chơi,\nEm rước đèn đi khắp phố phường.",
+    "meaning": "Không khí rộn ràng, trong trẻo của đêm hội trăng rằm tháng Tám dành cho thiếu nhi và đoàn viên."
+  },
+  {
+      "id": "cd-328",
+      "type": "Tục ngữ",
+      "region": "Toàn quốc",
+      "theme": "le-tet",
+      "verse": "Ăn cơm mới, nói chuyện cũ.",
+      "meaning": "Tục ngữ phản ánh nếp sinh hoạt ấm cúng dịp mùa vụ mới và lễ Tết: quây quần bên mâm cơm để ôn lại kỷ niệm và đạo lý gia đình."
+  },
+  {
+    "id": "cd-329",
+    "theme": "le-tet",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Bơi Đăm, rước Giá, hội Thầy,\nVui thì vui vậy chẳng tày Giã La.",
+    "meaning": "Kể tên những hội làng lớn nổi tiếng vùng xứ Đoài – Hà Nội xưa với nghi thức đặc sắc."
+  },
+  {
+    "id": "cd-330",
+    "theme": "le-tet",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "customId": "tet-nguyen-dan",
+    "verse": "Đói ngày giỗ cha,\nNo ba ngày Tết.",
+    "meaning": "Dù quanh năm tằn tiện, người Việt vẫn chăm chút mâm cỗ ngày Tết tươm tất để cầu một năm mới đủ đầy."
+  },
+  {
+    "id": "cd-331",
+    "theme": "que-huong",
+    "type": "Ca dao",
+    "region": "Trung Bộ",
+    "verse": "Ai về Gia Định thì về,\nNước trong gạo trắng dễ bề làm ăn.",
+    "meaning": "Ca ngợi vùng đất Gia Định – Nam Bộ trù phú, hiền hòa và cởi mở chào đón lưu dân lập nghiệp."
+  },
+  {
+    "id": "cd-332",
+    "theme": "que-huong",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Đồng Đăng có phố Kỳ Lừa,\nCó nàng Tô Thị, có chùa Tam Thanh.",
+    "meaning": "Giới thiệu những thắng cảnh và di tích nổi tiếng vùng biên cương xứ Lạng."
+  },
+  {
+    "id": "cd-333",
+    "theme": "que-huong",
+    "type": "Ca dao",
+    "region": "Nam Bộ",
+    "verse": "Đồng Tháp Mười cò bay thẳng cánh,\nNước Tháp Mười lóng lánh cá tôm.",
+    "meaning": "Khắc họa vẻ đẹp bao la, trù phú của vùng đất ngập nước Đồng Tháp Mười phương Nam."
+  },
+  {
+    "id": "cd-334",
+    "theme": "que-huong",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Rủ nhau xem cảnh Kiếm Hồ,\nXem cầu Thê Húc, xem chùa Ngọc Sơn.",
+    "meaning": "Gợi nhắc biểu tượng văn hóa – lịch sử trái tim của Thủ đô Hà Nội ngàn năm văn hiến."
+  },
+  {
+    "id": "cd-335",
+    "theme": "que-huong",
+    "type": "Ca dao",
+    "region": "Trung Bộ",
+    "verse": "Đất Quảng Nam chưa mưa đã thấm,\nRượu Hồng Đào chưa nhấm đã say.",
+    "meaning": "Ca ngợi tấm lòng nồng hậu, chân tình và đặc sản rượu Hồng Đào xứ Quảng."
+  },
+  {
+    "id": "cd-336",
+    "theme": "que-huong",
+    "type": "Ca dao",
+    "region": "Nam Bộ",
+    "verse": "Nhà Bè nước chảy chia hai,\nAi về Gia Định, Đồng Nai thì về.",
+    "meaning": "Dấu ấn địa danh sông nước gắn liền với hành trình mở cõi phương Nam của cha ông."
+  },
+  {
+    "id": "cd-337",
+    "theme": "que-huong",
+    "type": "Ca dao",
+    "region": "Nam Bộ",
+    "verse": "Tháp Mười đẹp nhất bông sen,\nViệt Nam đẹp nhất có tên Bác Hồ.",
+    "meaning": "Câu ca dao hiện đại quen thuộc ca ngợi vẻ đẹp thanh cao của sen Đồng Tháp và lòng kính yêu Bác Hồ."
+  },
+  {
+    "id": "cd-338",
+    "theme": "que-huong",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Đứng bên ni đồng, ngó bên tê đồng mênh mông bát ngát,\nĐứng bên tê đồng, ngó bên ni đồng bát ngát mênh mông.",
+    "meaning": "Vẻ đẹp trù phú, rộng lớn của cánh đồng lúa quê hương tràn đầy sức sống."
+  },
+  {
+    "id": "cd-339",
+    "theme": "que-huong",
+    "type": "Ca dao",
+    "region": "Trung Bộ",
+    "verse": "Chiều chiều mây phủ Hải Vân,\nChim kêu ghềnh đá gẫm thân thêm buồn.",
+    "meaning": "Khung cảnh hùng vĩ mà trầm lắng của đèo Hải Vân – ranh giới khí hậu và địa lý miền Trung."
+  },
+  {
+      "id": "cd-340",
+      "type": "Ca dao",
+      "region": "Toàn quốc",
+      "theme": "que-huong",
+      "verse": "Chim khôn kêu tiếng rảnh rang,\nNgười khôn nói tiếng dịu dàng dễ nghe.",
+      "meaning": "Ca dao đề cao vẻ đẹp lời ăn tiếng nói ôn hòa, lịch thiệp — cốt cách ứng xử truyền thống của người Việt ở mọi miền quê hương."
+  },
+  {
+    "id": "cd-341",
+    "theme": "lang-nghe",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "customId": "tranh-dan-gian-dong-ho",
+    "verse": "Chẳng thơm cũng thể hoa nhài,\nDẫu không thanh lịch cũng người Tràng An.",
+    "meaning": "Niềm tự hào về cốt cách thanh tao, tinh tế gắn liền với các làng nghề và nếp sống đất kinh kỳ."
+  },
+  {
+    "id": "cd-342",
+    "theme": "lang-nghe",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "customId": "nghe-gom-bat-trang",
+    "verse": "Lụa làng Vạn Phúc mượt mà,\nGốm làng Bát Tràng đậm đà men lam.",
+    "meaning": "Tôn vinh hai làng nghề thủ công tiêu biểu hàng trăm năm tuổi của vùng đất kinh kỳ Hà Nội."
+  },
+  {
+    "id": "cd-343",
+    "theme": "lang-nghe",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Nón Chuông che nắng đường xa,\nTranh Đông Hồ thắm sắc hoa quê mình.",
+    "meaning": "Ngợi ca bàn tay tài hoa của nghệ nhân làng nón Chuông và làng tranh dân gian Đông Hồ."
+  },
+  {
+    "id": "cd-344",
+    "theme": "lang-nghe",
+    "type": "Ca dao",
+    "region": "Trung Bộ",
+    "verse": "Ai về Phú Lộc, Phước Tích,\nMua nồi đất nung nấu cơm thơm lừng.",
+    "meaning": "Tôn vinh nghề gốm cổ Phước Tích (Huế) từng nổi danh tiến vua với độ bền và giữ nhiệt tuyệt vời."
+  },
+  {
+    "id": "cd-345",
+    "theme": "lang-nghe",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Bán buôn giữ lấy chữ tín,\nKhéo tay hay làm, trăm nghề đều vinh.",
+    "meaning": "Đạo đức nghề nghiệp của nghệ nhân xưa: coi trọng chữ tín và sự tinh xảo trong từng sản phẩm."
+  },
+  {
+    "id": "cd-346",
+    "theme": "lang-nghe",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Tiếng chày giã cốm đêm trăng,\nHương đồng gió nội gói bằng lá sen.",
+    "meaning": "Gợi vẻ đẹp thi vị của nghề làm cốm cổ truyền mỗi độ thu về đất Bắc."
+  },
+  {
+    "id": "cd-347",
+    "theme": "lang-nghe",
+    "type": "Ca dao",
+    "region": "Trung Bộ",
+    "verse": "Nón bài thơ gửi người thương,\nSoi lên ánh nắng vấn vương câu hò.",
+    "meaning": "Nghề chằm nón bài thơ xứ Huế kết tinh sự khéo léo thủ công với hồn thơ sông Hương."
+  },
+  {
+    "id": "cd-348",
+    "theme": "lang-nghe",
+    "type": "Ca dao",
+    "region": "Nam Bộ",
+    "verse": "Đờn kìm, đờn cò hòa nhịp,\nTài tử Nam Bộ đêm trăng giao tình.",
+    "meaning": "Khắc họa không gian sinh hoạt văn hóa Đờn ca tài tử tao nhã của cư dân miệt vườn Nam Bộ."
+  },
+  {
+    "id": "cd-349",
+    "theme": "lang-nghe",
+    "type": "Ca dao",
+    "region": "Bắc Bộ",
+    "verse": "Người ơi người ở đừng về,\nCâu quan họ đọng tình quê Kinh Bắc.",
+    "meaning": "Giai điệu lưu luyến đặc trưng của Dân ca Quan họ Bắc Ninh trong những canh hát giao duyên."
+  },
+  {
+    "id": "cd-350",
+    "theme": "lang-nghe",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Sinh nghề tử nghiệp,\nĂn cây nào rào cây ấy.",
+    "meaning": "Lòng thủy chung, tận tâm gắn bó và bảo vệ nghề truyền thống của cha ông."
+  },
+  {
+    "id": "cd-351",
+    "theme": "trao-phung",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Cái khó ló cái khôn,\nTrong cái rủi có cái may.",
+    "meaning": "Khích lệ tinh thần lạc quan và óc sáng tạo vượt nghịch cảnh khi gặp khó khăn."
+  },
+  {
+    "id": "cd-352",
+    "theme": "trao-phung",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Chớ thấy sóng cả mà ngã tay chèo,\nThua keo này ta bày keo khác.",
+    "meaning": "Khuyên giữ bản lĩnh vững vàng, không bỏ cuộc trước thất bại tạm thời."
+  },
+  {
+    "id": "cd-353",
+    "theme": "trao-phung",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Đi hỏi già,\nVề nhà hỏi trẻ.",
+    "meaning": "Người cao tuổi giàu kinh nghiệm từng trải, còn trẻ nhỏ lại hồn nhiên trung thực — biết lắng nghe đúng đối tượng."
+  },
+  {
+    "id": "cd-354",
+    "theme": "trao-phung",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Gần mực thì đen,\nGần đèn thì rạng.",
+    "meaning": "Môi trường sống và bạn bè có sức ảnh hưởng rất lớn tới nhân cách và sự tiến bộ của mỗi người."
+  },
+  {
+    "id": "cd-355",
+    "theme": "trao-phung",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Tốt gỗ hơn tốt nước sơn,\nXấu người đẹp nết còn hơn đẹp người.",
+    "meaning": "Đề cao phẩm chất, giá trị cốt lõi bên trong hơn vẻ hào nhoáng bề ngoài."
+  },
+  {
+    "id": "cd-356",
+    "theme": "trao-phung",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Uốn cây từ thuở còn non,\nDạy con từ thuở còn thơ mới nên.",
+    "meaning": "Nhấn mạnh tầm quan trọng của việc giáo dục, rèn nếp sống tốt ngay từ lứa tuổi nhỏ."
+  },
+  {
+    "id": "cd-357",
+    "theme": "trao-phung",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Trăm nghe không bằng một thấy,\nTrăm thấy không bằng một làm.",
+    "meaning": "Đề cao sự kiểm chứng trực tiếp và thực hành trải nghiệm hơn lời đồn đoán."
+  },
+  {
+    "id": "cd-358",
+    "theme": "trao-phung",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Thất bại là mẹ thành công,\nĐường đi khó không khó vì ngăn sông cách núi.",
+    "meaning": "Mỗi lần vấp ngã là một bài học quý để rút kinh nghiệm và vươn tới thành quả bền vững."
+  },
+  {
+    "id": "cd-359",
+    "theme": "trao-phung",
+    "type": "Ca dao",
+    "region": "Toàn quốc",
+    "verse": "Con mèo mà trèo cây cau,\nHỏi thăm chú chuột đi đâu vắng nhà.",
+    "meaning": "Câu ca dao trào phúng hóm hỉnh chế giễu sự giả vờ ân cần nhưng ẩn giấu ý đồ."
+  },
+  {
+    "id": "cd-360",
+    "theme": "trao-phung",
+    "type": "Tục ngữ",
+    "region": "Toàn quốc",
+    "verse": "Một nụ cười bằng mười thang thuốc bổ,\nSống vui sống khỏe trẻ mãi không già.",
+    "meaning": "Khẳng định giá trị kỳ diệu của tinh thần lạc quan, vui vẻ đối với sức khỏe thể chất và tâm hồn."
+  }
+];
 
   // ---- 1. Enrich & Expand window.NEPVIET_DATA.FOLK_PROVERBS (240 -> 360) ----
   function inferTheme(p) {
@@ -212,11 +1049,15 @@
   function bootstrapProverbsData() {
     const d = window.NEPVIET_DATA;
     if (!d || !Array.isArray(d.FOLK_PROVERBS)) return;
+    const normVerse = (s) => String(s || '').toLowerCase().replace(/[^a-zà-ỹ0-9]/gi, '');
     const existingIds = new Set(d.FOLK_PROVERBS.map(p => p && p.id).filter(Boolean));
+    const existingVerses = new Set(d.FOLK_PROVERBS.map(p => p && normVerse(p.verse)).filter(Boolean));
     for (const item of EXTRA_PROVERBS_120) {
-      if (!existingIds.has(item.id)) {
+      const nv = normVerse(item.verse);
+      if (!existingIds.has(item.id) && (!nv || !existingVerses.has(nv))) {
         d.FOLK_PROVERBS.push(Object.assign({}, item));
         existingIds.add(item.id);
+        if (nv) existingVerses.add(nv);
       }
     }
     for (const p of d.FOLK_PROVERBS) {
@@ -971,7 +1812,7 @@
     ctx.textAlign = 'center';
     ctx.fillStyle = '#6E5F52';
     ctx.font = '400 22px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
-    ctx.fillText('Nếp Việt v13.5.0 · Bách khoa Phong tục & Di sản Việt Nam', 540, 1225);
+    ctx.fillText('Nếp Việt v13.5.5 · Bách khoa Phong tục & Di sản Việt Nam', 540, 1225);
 
     const a = document.createElement('a');
     a.download = 'nepviet-bang-vang-ghep-ca-dao.png';

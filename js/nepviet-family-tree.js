@@ -1,4 +1,4 @@
-/* === ĐỢT AB (v13.5.0): SƠ ĐỒ CÂY GIA PHẢ TƯƠNG TÁC & XƯNG HÔ TRỰC QUAN 3 MIỀN === */
+/* === ĐỢT AB (v13.5.5): SƠ ĐỒ CÂY GIA PHẢ TƯƠNG TÁC & XƯNG HÔ TRỰC QUAN 3 MIỀN === */
 (function () {
   'use strict';
 
@@ -46,7 +46,7 @@
         {
           id: 'ba-noi', x: 432, y: 136, gen: '+2', kind: 'direct',
           relation: 'Mẹ của bố',
-          bac: 'Bà nội', trung: 'Bà nội', nam: 'Bà nội',
+          bac: 'Bà nội', trung: 'Bà nội / Mệ nội', nam: 'Bà nội',
           callThem: 'Bà nội',
           theyCallMe: 'Cháu nội',
           note: 'Ở một số vùng Bắc Bộ xưa có thể gọi thân mật là “đẻ” hoặc “bà”, nay thống nhất gọi Bà nội.',
@@ -73,7 +73,7 @@
         {
           id: 'bo', x: 350, y: 232, gen: '+1', kind: 'direct',
           relation: 'Cha ruột',
-          bac: 'Bố / Thầy', trung: 'Ba / Tía / Cha', nam: 'Ba / Tía',
+          bac: 'Bố / Thầy', trung: 'Ba / Cha / Bọ', nam: 'Ba / Tía',
           callThem: 'Bố (Bắc) · Ba / Cha (Trung) · Ba / Tía (Nam)',
           theyCallMe: 'Con',
           note: 'Từ “Thầy” phổ biến ở Bắc Bộ xưa; “Tía” là nét thân thương đặc trưng của Nam Bộ.',
@@ -100,7 +100,7 @@
         {
           id: 'co', x: 644, y: 232, gen: '+1', kind: 'branch',
           relation: 'Em gái (hoặc chị gái) của bố',
-          bac: 'Cô (em) / Bác gái (chị)', trung: 'Cô', nam: 'Cô',
+          bac: 'Cô (em) / Bác gái (chị)', trung: 'O / Cô', nam: 'Cô',
           callThem: 'Cô (Bắc gọi chị bố là Bác gái)',
           theyCallMe: 'Cháu',
           note: 'Điểm khác biệt quan trọng: miền Bắc phân biệt chị gái bố là Bác, còn Trung – Nam gọi chung là Cô.',
@@ -229,7 +229,7 @@
         {
           id: 'ba-ngoai', x: 432, y: 136, gen: '+2', kind: 'direct',
           relation: 'Mẹ của mẹ',
-          bac: 'Bà ngoại', trung: 'Bà ngoại', nam: 'Bà ngoại',
+          bac: 'Bà ngoại', trung: 'Bà ngoại / Mệ ngoại', nam: 'Bà ngoại',
           callThem: 'Bà ngoại',
           theyCallMe: 'Cháu ngoại',
           note: 'Người gắn bó đặc biệt gần gũi với tuổi thơ nhiều thế hệ người Việt.',
@@ -852,7 +852,7 @@
     const clanTitle = ftProfiles.clanName ? `GIA PHẢ ${ftProfiles.clanName.toUpperCase()} · ${brObj.label.toUpperCase()}` : `SƠ ĐỒ CÂY GIA PHẢ · ${brObj.label.toUpperCase()}`; ctx.fillText(clanTitle, 600, 88);
     ctx.fillStyle = '#57534E';
     ctx.font = '600 18px system-ui, -apple-system, sans-serif';
-    ctx.fillText(`Chuẩn xưng hô: ${regObj.label}  ·  Nếp Việt v13.5.0`, 600, 120);
+    ctx.fillText(`Chuẩn xưng hô: ${regObj.label}  ·  Nếp Việt v13.5.5`, 600, 120);
 
     const sx = 1080 / 700, sy = 670 / 460;
     const ox = 60, oy = 148;

@@ -1,4 +1,4 @@
-/* === ĐỢT AO (v13.5.0): TRỢ LÝ MÂM CỖ 3 MIỀN (18 DỊP · MẶN/CHAY · NGŨ QUẢ 3 MIỀN) === */
+/* === ĐỢT AO (v13.5.5): TRỢ LÝ MÂM CỖ 3 MIỀN (18 DỊP · MẶN/CHAY · NGŨ QUẢ 3 MIỀN) === */
 (function () {
   'use strict';
 
@@ -2278,7 +2278,7 @@
     ctx.fillStyle = '#78716C';
     ctx.font = '16px system-ui, -apple-system, sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('Nếp Việt v13.5.0 · Bách khoa Phong tục Tập quán Việt Nam (Ngoại tuyến)', 540, 1280);
+    ctx.fillText('Nếp Việt v13.5.5 · Bách khoa Phong tục Tập quán Việt Nam (Ngoại tuyến)', 540, 1280);
 
     try {
       const a = document.createElement('a');
@@ -2306,7 +2306,7 @@
   window.openFeastPlanner = openFeastPlanner;
   window.closeFeastPlanner = closeFeastPlanner;
   window.exportFeastCardPng = exportFeastCardPng;
-  window.NEPVIET_FEAST_PLANNER = { FEAST_OCCASIONS, REGIONS, NGU_QUA_GUIDE };
+  window.NEPVIET_FEAST_PLANNER = { FEAST_OCCASIONS, REGIONS, NGU_QUA_GUIDE, open: openFeastPlanner };
 
   document.addEventListener('click', (e) => {
     const openBtn = e.target.closest('[data-open-feast-planner]');

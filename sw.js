@@ -1,5 +1,5 @@
-// Nếp Việt PWA Service Worker — v13.5.0 (Offline-First · 120 Customs · 65 Prayers · 8 Life Events · 18 Feasts · 24 Comparisons · 200 Quizzes · 200 Glossary · 8 Podcasts · 140 Photos · 360 Proverbs)
-const CACHE_NAME = 'nep-viet-v13.5.0';
+// Nếp Việt PWA Service Worker — v13.5.5 (Offline-First · 120 Customs · 65 Prayers · 8 Life Events · 18 Feasts · 24 Comparisons · 200 Quizzes · 200 Glossary · 8 Podcasts · 140 Photos · 360 Proverbs)
+const CACHE_NAME = 'nep-viet-v13.5.5';
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",

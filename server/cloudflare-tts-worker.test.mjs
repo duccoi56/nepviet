@@ -1,3 +1,5 @@
+import { webcrypto } from 'node:crypto';
+if (!globalThis.crypto) globalThis.crypto = webcrypto;
 import test, { beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import worker, {

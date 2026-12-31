@@ -1,4 +1,4 @@
-/* === ĐỢT AF (v13.5.0): CHUẨN TRUY CẬP WCAG AA, BÀN PHÍM & TỐI ƯU PWA === */
+/* === ĐỢT AF (v13.5.5): CHUẨN TRUY CẬP WCAG AA, BÀN PHÍM & TỐI ƯU PWA === */
 (function () {
   'use strict';
 
